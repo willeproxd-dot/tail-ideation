@@ -1,0 +1,11 @@
+{
+  "title": "Ideas contra el abandono en primero",
+  "typical": ["Mentores de cursos superiores", "Tutorías", "App de seguimiento", "Alertas por notas bajas", "Grupos de estudio", "Talleres de técnicas de estudio", "Apoyo psicológico", "Gamificación", "Eventos de bienvenida", "Becas"],
+  "ideas": [
+    {"name": "Mercado de fichajes de grupo", "p": 0.03},
+    {"name": "Carta de abandono escrita el día 1", "p": 0.04},
+    {"name": "Examen para suspender en la semana 3", "p": 0.05},
+    {"name": "El que va a dejarlo, enseña", "p": 0.06},
+    {"name": "Podcast de los que se fueron", "p": 0.08}
+  ]
+}

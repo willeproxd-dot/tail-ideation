@@ -1,6 +1,6 @@
 ---
 name: tail-ideation
-description: Genera conceptos originales evitando la "media" de la campana de Gauss (las ideas típicas que daría cualquier LLM) y trabajando en las colas, con un procedimiento basado en evidencia científica (Verbalized Sampling, efecto de orden serial, restricciones, transferencia de dominios). Úsala cuando pidan ideas, conceptos, nombres, enfoques, temas, propuestas o brainstorming "originales", "no típicos", "fuera de la caja", "que no sean lo de siempre", o digan que las ideas suenan genéricas o a IA.
+description: Generate original concepts from the tails of the distribution instead of the typical "average" ideas any LLM would give (anti mode-collapse), using an evidence-based procedure (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart showing how far each idea is from the mean. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
