@@ -25,7 +25,7 @@ La evidencia, con citas y qué pasos son inferencia, está en [`references/evide
 
 ### Instalación
 
-**Claude.ai / app:** descarga `tail-ideation.skill` desde [Releases](../../releases/latest) y súbelo en Ajustes → Capacidades → Skills.
+**Claude.ai / app:** descarga `tail-ideation.skill` desde [`dist/tail-ideation.skill`](https://github.com/willeproxd-dot/tail-ideation/raw/main/dist/tail-ideation.skill) y súbelo en Ajustes → Capacidades → Skills.
 
 **Claude Code:**
 ```bash
@@ -57,7 +57,7 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 
-**Install:** download `tail-ideation.skill` from [Releases](../../releases/latest) and upload it in Settings → Capabilities → Skills, or clone it into `~/.claude/skills/` for Claude Code.
+**Install:** download `tail-ideation.skill` from [`dist/tail-ideation.skill`](https://github.com/willeproxd-dot/tail-ideation/raw/main/dist/tail-ideation.skill) and upload it in Settings → Capabilities → Skills, or clone it into `~/.claude/skills/` for Claude Code.
 
 ---
 
