@@ -1,0 +1,11 @@
+{
+  "title": "Ideas para una app de pachangas de fútbol",
+  "typical": ["Chat de grupo", "Calendario de partidos", "Pago dividido", "Ranking de jugadores", "Mapa de campos", "Notificaciones", "Equipos aleatorios", "Valoraciones"],
+  "ideas": [
+    {"name": "Fichajes tipo mercado de invierno", "p": 0.04},
+    {"name": "El campo te elige a ti", "p": 0.06},
+    {"name": "Árbitro por turnos con poder de veto", "p": 0.03},
+    {"name": "Partido con normas de otro deporte", "p": 0.08},
+    {"name": "Liga con los vecinos del portal", "p": 0.15}
+  ]
+}

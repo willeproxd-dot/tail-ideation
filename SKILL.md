@@ -75,6 +75,20 @@ Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
 Opcional, en una línea al final: "Ideas típicas descartadas: …" para que el usuario vea
 el contraste. Si el usuario pide más, repite desde el paso 3 excluyendo todo lo anterior.
 
+### 8. Campana: cuánto te has alejado de la media
+Después de la lista, muestra una **campana de Gauss** con las ideas típicas en el centro
+y cada idea final colocada según su p (z = Φ⁻¹(1 − p/2): p = 0,10 → 1,6σ; p = 0,03 → 2,2σ).
+1. Escribe un `ideas.json`:
+   `{"title": "...", "typical": [ideas del paso 2], "ideas": [{"name": "...", "p": 0.04}, ...]}`
+2. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg` (solo librería estándar).
+3. Enseña la imagen en su sitio, debajo de la lista: si puedes, conviértela a PNG
+   (`rsvg-convert` o `cairosvg`) y envíala, o incrusta el SVG en la respuesta/artefacto.
+   Ejemplo de resultado: `assets/example.png`.
+
+La imagen resume la distancia media en σ y cuántas ideas quedan en las colas (p < 0,10).
+Recuerda al usuario que p es una estimación del modelo, no una medida.
+Sin forma de ejecutar código, describe la posición en texto (p. ej. "2,1σ, cola derecha").
+
 ## Ajustes
 
 - **Modo rápido** (petición casual): pasos 2, 3 y 7 en una sola respuesta.

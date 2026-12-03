@@ -11,6 +11,13 @@ Los LLM alineados sufren *mode collapse*: devuelven siempre las ideas más típi
 5. **Más audaz y todo distinto**: cadena de pasos de Meincke, Mollick y Terwiesch (2024)
 6. **Reparar la utilidad**: puntuar novedad y utilidad por separado
 7. **Entregar** 3–7 ideas con su distancia respecto a la media
+8. **Campana**: dibuja una campana de Gauss con cada idea según su probabilidad, para ver cuánto se ha alejado de la media
+
+![Ejemplo de campana](assets/example.png)
+
+```bash
+python scripts/bell_curve.py assets/example.json campana.svg
+```
 
 La evidencia completa, con citas y qué pasos son inferencia, está en [`references/evidence.md`](references/evidence.md).
 
