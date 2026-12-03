@@ -1,11 +1,22 @@
 {
   "title": "Ideas contra el abandono en primero",
-  "typical": ["Mentores de cursos superiores", "Tutorías", "App de seguimiento", "Alertas por notas bajas", "Grupos de estudio", "Talleres de técnicas de estudio", "Apoyo psicológico", "Gamificación", "Eventos de bienvenida", "Becas"],
+  "typical": [
+    "Mentores de cursos superiores que acompañan a los alumnos de primero",
+    "Tutorías personalizadas con profesores para alumnos con dificultades",
+    "App de seguimiento del progreso académico del alumno",
+    "Alertas tempranas cuando un alumno saca notas bajas",
+    "Grupos de estudio entre compañeros de clase",
+    "Talleres de técnicas de estudio y gestión del tiempo",
+    "Servicio de apoyo psicológico para estudiantes",
+    "Gamificación del aprendizaje con puntos y retos",
+    "Eventos de bienvenida para conocer a los compañeros",
+    "Becas y ayudas económicas para estudiantes"
+  ],
   "ideas": [
-    {"name": "Mercado de fichajes de grupo", "p": 0.03},
-    {"name": "Carta de abandono escrita el día 1", "p": 0.04},
-    {"name": "Examen para suspender en la semana 3", "p": 0.05},
-    {"name": "El que va a dejarlo, enseña", "p": 0.06},
-    {"name": "Podcast de los que se fueron", "p": 0.08}
+    {"name": "Mercado de fichajes de grupo", "desc": "Ventana a mitad de cuatrimestre para cambiarse de grupo o de compañeros de proyecto, como en el fútbol", "p": 0.03},
+    {"name": "Carta de abandono escrita el día 1", "desc": "Cada uno escribe por qué lo dejaría y se la devuelven en noviembre para ver si el motivo era real", "p": 0.04},
+    {"name": "Examen para suspender en la semana 3", "desc": "Prueba sin nota diseñada para que casi todos fallen, así el primer suspenso llega cuando no duele", "p": 0.05},
+    {"name": "El que va a dejarlo, enseña", "desc": "Al alumno en riesgo se le asigna un tema que domina para explicarlo a otros", "p": 0.06},
+    {"name": "Podcast de los que se fueron", "desc": "Entrevistas a quienes dejaron la carrera el curso pasado sobre qué les faltó", "p": 0.08}
   ]
 }

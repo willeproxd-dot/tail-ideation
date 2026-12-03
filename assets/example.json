@@ -1,11 +1,40 @@
 {
   "title": "Ideas para una app de pachangas de fútbol",
-  "typical": ["Chat de grupo", "Calendario de partidos", "Pago dividido", "Ranking de jugadores", "Mapa de campos", "Notificaciones", "Equipos aleatorios", "Valoraciones"],
+  "typical": [
+    "Chat de grupo para organizar el partido",
+    "Calendario de partidos y horarios",
+    "Pago dividido del alquiler del campo",
+    "Ranking de jugadores por goles",
+    "Mapa de campos de fútbol cercanos",
+    "Notificaciones de recordatorio del partido",
+    "Equipos aleatorios equilibrados",
+    "Valoraciones de jugadores después del partido"
+  ],
   "ideas": [
-    {"name": "Fichajes tipo mercado de invierno", "p": 0.04},
-    {"name": "El campo te elige a ti", "p": 0.06},
-    {"name": "Árbitro por turnos con poder de veto", "p": 0.03},
-    {"name": "Partido con normas de otro deporte", "p": 0.08},
-    {"name": "Liga con los vecinos del portal", "p": 0.15}
+    {
+      "name": "Fichajes tipo mercado de invierno",
+      "p": 0.04,
+      "desc": "Los jugadores se traspasan entre equipos fijos con un presupuesto ficticio"
+    },
+    {
+      "name": "El campo te elige a ti",
+      "p": 0.06,
+      "desc": "La app propone el sitio y la hora y los jugadores solo aceptan o no"
+    },
+    {
+      "name": "Árbitro por turnos con poder de veto",
+      "p": 0.03,
+      "desc": "Cada semana uno arbitra y puede anular una norma"
+    },
+    {
+      "name": "Partido con normas de otro deporte",
+      "p": 0.08,
+      "desc": "Cada partido toma prestada una regla del baloncesto, rugby o waterpolo"
+    },
+    {
+      "name": "Liga con los vecinos del portal",
+      "p": 0.15,
+      "desc": "Equipos formados por los vecinos de cada edificio del barrio"
+    }
   ]
 }

@@ -2,7 +2,7 @@
 
 **[English](#english) · [Castellano](#castellano)**
 
-Skill para Claude que genera **conceptos originales** desde las colas de la campana de Gauss, en vez de las ideas "de la media" que daría cualquier IA. Incluye una campana que muestra cuánto se ha alejado cada idea.
+Skill para Claude que genera **conceptos distintos** a las ideas "de la media" que daría cualquier IA (no necesariamente mejores). Incluye una campana que **mide** cuánto se ha alejado cada idea de lo típico.
 
 ![Ejemplo de campana](assets/example.png)
 
@@ -19,7 +19,7 @@ Los LLM alineados sufren *mode collapse*: devuelven siempre las ideas más típi
 5. **Más audaz y todo distinto** (Meincke, Mollick y Terwiesch 2024)
 6. **Reparar la utilidad**: novedad y utilidad se puntúan por separado
 7. **Entregar** 3–7 ideas con su distancia respecto a la media
-8. **Campana**: cada idea colocada según su p (z = Φ⁻¹(1 − p/2))
+8. **Campana medida**: el script calcula la distancia de cada idea a las típicas (TF-IDF de palabras y trigramas) y la expresa en σ de la variación entre ideas típicas. No usa la p del modelo para colocarla.
 
 La evidencia, con citas y qué pasos son inferencia, está en [`references/evidence.md`](references/evidence.md).
 
@@ -53,7 +53,7 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 5. **Bolder and all different**
 6. **Repair usefulness**: score novelty and usefulness separately
 7. **Deliver** 3–7 ideas with their distance from the mean
-8. **Bell curve chart** placing each idea by its p
+8. **Measured bell curve**: the script computes each idea's lexical distance to the typical ones, in σ of how much typical ideas differ among themselves; the model's own p is shown only for contrast
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 
@@ -61,7 +61,7 @@ The skill's instructions are in Spanish; Claude follows them in any language and
 
 ---
 
-**Límites / Limits:** p is the model's own estimate, not a measurement. Most cited studies use one model and one domain. See `references/evidence.md`.
+**Límites / Limits:** the chart measures vocabulary distance, not meaning; the model's p is an estimate. The goal is *different* ideas, not *better* ones. Most cited studies use one model and one domain. See `references/evidence.md`.
 
 ## Licencia / License
 MIT

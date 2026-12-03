@@ -1,13 +1,14 @@
 ---
 name: tail-ideation
-description: Generate original concepts from the tails of the distribution instead of the typical "average" ideas any LLM would give (anti mode-collapse), using an evidence-based procedure (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart showing how far each idea is from the mean. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas originales, fuera de la caja, que no sean lo de siempre.
+description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures how far each idea is from the typical ones. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
 
 Los LLM alineados tienden a la moda de la distribución (*mode collapse*): devuelven
 siempre las ideas más típicas, y distintos modelos devuelven casi las mismas.
-Esta skill fuerza a generar desde las **colas** sin perder utilidad.
+Esta skill fuerza a generar desde las **colas**: el objetivo es que las ideas sean
+**distintas** a lo típico, no necesariamente mejores, sin caer en lo absurdo.
 La evidencia de cada paso está en `references/evidence.md`.
 
 ## Principios
@@ -75,19 +76,29 @@ Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
 Opcional, en una línea al final: "Ideas típicas descartadas: …" para que el usuario vea
 el contraste. Si el usuario pide más, repite desde el paso 3 excluyendo todo lo anterior.
 
-### 8. Campana: cuánto te has alejado de la media
-Después de la lista, muestra una **campana de Gauss** con las ideas típicas en el centro
-y cada idea final colocada según su p (z = Φ⁻¹(1 − p/2): p = 0,10 → 1,6σ; p = 0,03 → 2,2σ).
-1. Escribe un `ideas.json`:
-   `{"title": "...", "typical": [ideas del paso 2], "ideas": [{"name": "...", "p": 0.04}, ...]}`
+### 8. Campana: cuánto te has alejado de lo típico (medido)
+Después de la lista, muestra una **campana de Gauss**. La posición de cada idea la
+**calcula el script**, no la eliges tú: así la imagen puede salir mal y, por tanto, significa algo.
+1. Escribe un `ideas.json` con **descripciones de una frase** (sin ellas mide peor):
+   ```json
+   {"title": "...",
+    "typical": ["idea típica + de qué va", ...],
+    "ideas": [{"name": "...", "desc": "de qué va", "p": 0.04}, ...]}
+   ```
+   Las `typical` son las del paso 2 (mínimo 4). Si tienes subagentes, mejor pídeselas
+   a uno nuevo con un prompt normal ("dame 10 ideas para…"), para que no las elijas tú.
 2. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg` (solo librería estándar).
-3. Enseña la imagen en su sitio, debajo de la lista: si puedes, conviértela a PNG
-   (`rsvg-convert` o `cairosvg`) y envíala, o incrusta el SVG en la respuesta/artefacto.
-   Ejemplo de resultado: `assets/example.png`.
+   - Convierte cada texto en un vector (palabras y trigramas) y mide su distancia a la
+     idea típica más parecida. Las típicas medidas entre sí forman la campana (media 0, σ 1).
+   - z > 1,6σ = cola. La p que estimaste se muestra al lado solo como contraste.
+3. Enseña la imagen en su sitio, debajo de la lista (PNG con `rsvg-convert`/`cairosvg`,
+   o el SVG incrustado). Ejemplo: `assets/example.png`.
+4. **Sé honesto con el resultado.** Si una idea cae cerca de lo típico, dilo y, si el
+   usuario quiere, sustitúyela repitiendo el paso 3. No toques la descripción para "subirla".
 
-La imagen resume la distancia media en σ y cuántas ideas quedan en las colas (p < 0,10).
-Recuerda al usuario que p es una estimación del modelo, no una medida.
-Sin forma de ejecutar código, describe la posición en texto (p. ej. "2,1σ, cola derecha").
+Límite: mide distancia de **vocabulario**. La misma idea con otras palabras puede salir
+lejos, y una idea nueva que usa palabras del tema puede salir cerca. Dilo si pasa.
+Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es una estimación.
 
 ## Ajustes
 
@@ -97,7 +108,8 @@ Sin forma de ejecutar código, describe la posición en texto (p. ej. "2,1σ, co
 - Nombres, eslóganes o diseño visual: aplica igual; el "mecanismo central" es la metáfora o idea de fondo.
 
 ## Límites honestos
-- Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales.
+- Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales; por eso la campana usa una medida externa.
+- No hay comparación A/B que pruebe que el procedimiento completo da ideas más distintas que un prompt simple; la campana sirve para comprobarlo caso a caso.
 - La mayoría de estudios usan un modelo y un dominio y miden con embeddings o jueces IA.
 - Pasos 1, 2, 5-reparación y la combinación concreta de palancas son inferencias a partir de
   la evidencia, no un método probado en bloque.

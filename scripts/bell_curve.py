@@ -1,157 +1,205 @@
 #!/usr/bin/env python3
-"""Dibuja una campana de Gauss con las ideas colocadas segun su probabilidad.
+"""Campana de Gauss: cuanto se alejan las ideas de lo tipico.
 
-Solo usa la libreria estandar y genera un SVG.
+Solo libreria estandar. Genera un SVG.
 
 Uso:
     python bell_curve.py ideas.json salida.svg
 
 ideas.json:
 {
-  "title": "Ideas para ...",            (opcional)
-  "typical": ["idea obvia 1", ...],      (ideas de la media, paso 2)
-  "ideas": [{"name": "Idea", "p": 0.04}, ...]   (ideas finales con su p)
+  "title": "...",                                          (opcional)
+  "typical": ["idea tipica 1 con su descripcion", ...],   (minimo 4)
+  "ideas": [{"name": "Idea", "desc": "de que va", "p": 0.04}, ...]
 }
 
-Posicion: una idea con probabilidad p de que la propusiera un LLM tipico
-se coloca en z = Phi^-1(1 - p/2) (dos colas). p=1 -> centro; p=0.05 -> z~1.96.
-Las ideas se reparten a izquierda y derecha solo para que no se pisen.
+Modo MEDIDO (por defecto si hay >= 4 tipicas):
+  Cada texto se convierte en un vector TF-IDF (palabras + trigramas de letras).
+  Distancia de un texto a lo tipico = 1 - su maxima similitud coseno con las
+  ideas tipicas. Las tipicas tambien se miden entre si (dejando una fuera) y
+  forman la campana: media 0, desviacion 1. Cada idea se coloca en
+      z = (distancia_idea - media_tipicas) / desviacion_tipicas
+  z > 0: mas lejos de lo tipico que lo tipico entre si. El modelo no elige z.
+  Limite: es distancia de VOCABULARIO; la misma idea con otras palabras
+  puntua lejos. Por eso se muestra tambien la p estimada, como contraste.
+
+Modo ESTIMADO (menos de 4 tipicas): usa la p que estimo el modelo,
+  z = Phi^-1(1 - p/2), y lo dice en el subtitulo.
 """
 import json
 import math
+import re
 import sys
-from statistics import NormalDist
+import unicodedata
+from collections import Counter
+from statistics import NormalDist, mean, pstdev
 from xml.sax.saxutils import escape
 
 N = NormalDist()
-W, H = 900, 520
-X0, X1 = 60, W - 60          # eje x
-Y_BASE = 400                 # linea base de la curva
-Y_TOP = 90                   # altura del pico
+W = 900
+X0, X1 = 60, W - 60
+Y_BASE, Y_TOP = 400, 90
 Z_MAX = 3.6
-Z_TAIL = NormalDist().inv_cdf(1 - 0.10 / 2)   # p < 0.10 (umbral de la skill)
+Z_TAIL = N.inv_cdf(1 - 0.10 / 2)   # 1,64: misma frontera que p < 0,10
+STOP = set("""a al algo con de del el en es esta este la las lo los mas o para
+por que se sin su sus un una uno y the of and to in for with on""".split())
 
 
-def zx(z):
-    return X0 + (z + Z_MAX) / (2 * Z_MAX) * (X1 - X0)
+def fmt(x, d=2):
+    return f"{x:.{d}f}".replace(".", ",")
 
 
-def zy(z):
-    return Y_BASE - (N.pdf(z) / N.pdf(0)) * (Y_BASE - Y_TOP)
-
-
-def p_to_z(p):
-    p = min(max(float(p), 1e-4), 1.0)
-    if p >= 1.0:
-        return 0.0
-    return min(N.inv_cdf(1 - p / 2), Z_MAX - 0.1)
-
-
-def zone_color(az):
-    return "#15803d" if az >= Z_TAIL else ("#b45309" if az >= 1 else "#4b5563")
-
-
-def short(text, n=26):
+def short(text, n=40):
     text = str(text)
     return text if len(text) <= n else text[: n - 1] + "…"
 
 
+def parse_p(value, name):
+    try:
+        p = float(str(value).replace(",", "."))
+    except (TypeError, ValueError):
+        sys.exit(f"Error: la idea '{name}' tiene p='{value}', que no es un número entre 0 y 1.")
+    if not 0 <= p <= 1:
+        sys.exit(f"Error: la idea '{name}' tiene p={p}; debe estar entre 0 y 1.")
+    return max(p, 1e-4)
+
+
+def norm(text):
+    text = unicodedata.normalize("NFKD", text.lower())
+    return "".join(c for c in text if not unicodedata.combining(c))
+
+
+def features(text):
+    words = [w for w in re.findall(r"[a-z0-9]+", norm(text)) if w not in STOP and len(w) > 2]
+    feats = Counter(f"w:{w}" for w in words)
+    for w in words:
+        padded = f"_{w}_"
+        for i in range(len(padded) - 2):
+            feats[f"c:{padded[i:i+3]}"] += 0.3
+    return feats
+
+
+def tfidf(docs):
+    feats = [features(d) for d in docs]
+    df = Counter(k for f in feats for k in f)
+    n = len(docs)
+    vecs = []
+    for f in feats:
+        # sin el +1 habitual: las palabras del tema (en casi todos los textos) pesan ~0
+        v = {k: c * math.log((1 + n) / (1 + df[k])) for k, c in f.items()}
+        size = math.sqrt(sum(x * x for x in v.values())) or 1.0
+        vecs.append({k: x / size for k, x in v.items()})
+    return vecs
+
+
+def cos(a, b):
+    if len(a) > len(b):
+        a, b = b, a
+    return sum(x * b.get(k, 0.0) for k, x in a.items())
+
+
+def measured_z(typical, ideas):
+    texts = list(typical) + [f"{i.get('name', '')}. {i.get('desc', '')}" for i in ideas]
+    vecs = tfidf(texts)
+    tv, iv = vecs[: len(typical)], vecs[len(typical):]
+    typ_d = [1 - max(cos(tv[j], tv[k]) for k in range(len(tv)) if k != j) for j in range(len(tv))]
+    mu, sd = mean(typ_d), max(pstdev(typ_d), 0.05)
+    idea_d = [1 - max(cos(v, t) for t in tv) for v in iv]
+    return [(d - mu) / sd for d in idea_d], [(d - mu) / sd for d in typ_d]
+
+
+def zx(z):
+    z = max(-Z_MAX + 0.15, min(Z_MAX - 0.15, z))
+    return X0 + (z + Z_MAX) / (2 * Z_MAX) * (X1 - X0)
+
+
+def zy(z):
+    z = max(-Z_MAX + 0.15, min(Z_MAX - 0.15, z))
+    return Y_BASE - (N.pdf(z) / N.pdf(0)) * (Y_BASE - Y_TOP)
+
+
+def color(z):
+    return "#15803d" if z >= Z_TAIL else ("#b45309" if z >= 1 else "#4b5563")
+
+
 def build(data):
-    title = data.get("title", "¿Cuánto te has alejado de la media?")
-    typical = data.get("typical", [])
-    ideas = sorted(data.get("ideas", []), key=lambda i: float(i.get("p", 1)))
+    typical = [str(t) for t in data.get("typical", [])]
+    ideas = list(data.get("ideas", []))
+    for i in ideas:
+        i["_p"] = parse_p(i.get("p", 1), i.get("name", "?"))
+    mode = "medido" if len(typical) >= 4 and ideas else "estimado"
 
-    out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
-        f'font-family="system-ui, -apple-system, Segoe UI, sans-serif">',
-        f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
-        f'<text x="{W/2}" y="40" text-anchor="middle" font-size="22" '
-        f'font-weight="600" fill="#1f2937">{escape(title)}</text>',
-    ]
-
-    # Zonas: centro (|z|<1), intermedia (1-2), colas (>2)
-    def band(z_a, z_b, color):
-        pts = [(zx(z_a), Y_BASE)]
-        steps = 60
-        for k in range(steps + 1):
-            z = z_a + (z_b - z_a) * k / steps
-            pts.append((zx(z), zy(z)))
-        pts.append((zx(z_b), Y_BASE))
-        d = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-        return f'<polygon points="{d}" fill="{color}"/>'
-
-    out.append(band(-1, 1, "#e5e7eb"))
-    for a, b in ((-Z_TAIL, -1), (1, Z_TAIL)):
-        out.append(band(a, b, "#fde68a"))
-    for a, b in ((-Z_MAX, -Z_TAIL), (Z_TAIL, Z_MAX)):
-        out.append(band(a, b, "#86efac"))
-
-    # Curva
-    pts = " ".join(
-        f"{zx(z):.1f},{zy(z):.1f}"
-        for z in [(-Z_MAX + 2 * Z_MAX * k / 300) for k in range(301)]
-    )
-    out.append(f'<polyline points="{pts}" fill="none" stroke="#374151" stroke-width="2.5"/>')
-    out.append(f'<line x1="{X0}" y1="{Y_BASE}" x2="{X1}" y2="{Y_BASE}" stroke="#374151" stroke-width="1.5"/>')
-
-    # Etiquetas de zona
-    for z, label in ((0, "La media (lo típico)"), (-1.32, "Raro"), (1.32, "Raro"),
-                     (-2.6, "Cola (p&lt;0,10)"), (2.6, "Cola (p&lt;0,10)")):
-        out.append(f'<text x="{zx(z):.1f}" y="{Y_BASE + 22}" text-anchor="middle" '
-                   f'font-size="13" fill="#4b5563">{label}</text>')
-    for z in (-3, -2, -1, 0, 1, 2, 3):
-        out.append(f'<line x1="{zx(z):.1f}" y1="{Y_BASE}" x2="{zx(z):.1f}" y2="{Y_BASE + 5}" stroke="#374151"/>')
-
-    # Ideas tipicas: puntos grises en el centro
-    for k, _ in enumerate(typical[:10]):
-        z = (k - (min(len(typical), 10) - 1) / 2) * 0.12
-        out.append(f'<circle cx="{zx(z):.1f}" cy="{zy(z) + 14 + (k % 2) * 10:.1f}" r="5" '
-                   f'fill="#9ca3af"><title>{escape(str(typical[k]))}</title></circle>')
+    if mode == "medido":
+        zs, typ_z = measured_z(typical, ideas)
+        sub = "Distancia medida por vocabulario respecto a las ideas típicas (no la elige el modelo)"
+        if not all(i.get("desc") for i in ideas):
+            sub = "Distancia medida por vocabulario · añade 'desc' a cada idea para medir mejor"
+    else:
+        zs = [N.inv_cdf(1 - i["_p"] / 2) for i in ideas]
+        typ_z = [0.0] * len(typical)
+        sub = "Posición según la p que estimó el propio modelo (no es una medida)"
+    title = data.get("title", "¿Cuánto se alejan las ideas de lo típico?")
     if typical:
-        out.append(f'<text x="{zx(0):.1f}" y="{zy(0) - 10:.1f}" text-anchor="middle" font-size="12" '
-                   f'fill="#6b7280">{len(typical)} ideas típicas descartadas</text>')
+        sub += f" · {len(typical)} ideas típicas en gris"
+    order = sorted(range(len(ideas)), key=lambda k: -zs[k])
+    out = []
 
-    # Ideas finales: puntos numerados (alternan lados) + leyenda debajo
-    legend = []
-    for k, idea in enumerate(ideas):
-        side = 1 if k % 2 == 0 else -1
-        z = p_to_z(idea.get("p", 1)) * side
-        x, y = zx(z), zy(z)
-        color = zone_color(abs(z))
-        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11" fill="{color}" stroke="#fff" stroke-width="2"/>')
-        out.append(f'<text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" font-size="12" '
-                   f'font-weight="700" fill="#fff">{k + 1}</text>')
-        legend.append((k + 1, idea, abs(z), color))
+    def band(a, b, fill):
+        pts = [(zx(a), Y_BASE)] + [(zx(a + (b - a) * s / 50), zy(a + (b - a) * s / 50)) for s in range(51)] + [(zx(b), Y_BASE)]
+        return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{fill}"/>'
 
-    cols = 2
-    rows = math.ceil(len(legend) / cols) if legend else 0
-    for i, (num, idea, az, color) in enumerate(legend):
-        col, row = i // rows if rows else 0, i % rows if rows else 0
-        lx = 70 + col * (W / 2 - 20)
-        ly = Y_BASE + 62 + row * 26
-        name = escape(short(idea.get("name", f"Idea {num}"), 34))
-        out.append(f'<circle cx="{lx:.1f}" cy="{ly - 4:.1f}" r="9" fill="{color}"/>')
-        out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="11" '
-                   f'font-weight="700" fill="#fff">{num}</text>')
-        out.append(f'<text x="{lx + 16:.1f}" y="{ly:.1f}" font-size="14" fill="#1f2937">{name} '
-                   f'<tspan fill="#6b7280" font-size="12">p≈{float(idea.get("p", 1)):.2f} · {az:.1f}σ</tspan></text>')
-    legend_h = rows * 26
+    out.append(f'<text x="{W/2}" y="38" text-anchor="middle" font-size="22" font-weight="600" fill="#1f2937">{escape(title)}</text>')
+    out.append(f'<text x="{W/2}" y="62" text-anchor="middle" font-size="13" fill="#6b7280">{escape(sub)}</text>')
+    out.append(band(-Z_MAX + 0.15, 1, "#e5e7eb"))
+    out.append(band(1, Z_TAIL, "#fde68a"))
+    out.append(band(Z_TAIL, Z_MAX - 0.15, "#86efac"))
+    curve = " ".join(f"{zx(-Z_MAX + 2*Z_MAX*k/200):.1f},{zy(-Z_MAX + 2*Z_MAX*k/200):.1f}" for k in range(201))
+    out.append(f'<polyline points="{curve}" fill="none" stroke="#374151" stroke-width="2.5"/>')
+    out.append(f'<line x1="{X0}" y1="{Y_BASE}" x2="{X1}" y2="{Y_BASE}" stroke="#374151" stroke-width="1.5"/>')
+    for z, lab in ((-2.0, "Más típico aún"), (0, "Lo típico"), (1.32, "Distinto"), (2.6, "Muy distinto (cola)")):
+        out.append(f'<text x="{zx(z):.1f}" y="{Y_BASE+22}" text-anchor="middle" font-size="13" fill="#4b5563">{lab}</text>')
 
-    # Resumen
-    total_h = Y_BASE + 60 + legend_h + 70
+    for k, z in enumerate(typ_z):
+        out.append(f'<circle cx="{zx(z):.1f}" cy="{zy(z) + 10:.1f}" r="5" fill="#9ca3af"><title>{escape(typical[k])}</title></circle>')
+
+    placed = []
+    for rank, k in enumerate(order):
+        x, y0 = zx(zs[k]), zy(zs[k])
+        y = y0
+        step = 26 if y0 < Y_BASE - 150 else -26  # cerca del pico, hacia dentro; en las colas, hacia arriba
+        while any(abs(x - px) < 26 and abs(y - py) < 26 for px, py in placed):
+            y += step
+        placed.append((x, y))
+        c = color(zs[k])
+        if y != y0:
+            out.append(f'<line x1="{x:.1f}" y1="{y0:.1f}" x2="{x:.1f}" y2="{y:.1f}" stroke="{c}" stroke-width="1.5"/>')
+        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{c}" stroke="#fff" stroke-width="2"/>')
+        out.append(f'<text x="{x:.1f}" y="{y+4:.1f}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">{rank+1}</text>')
+
+    rows = math.ceil(len(order) / 2)
+    for rank, k in enumerate(order):
+        col, row = rank // rows, rank % rows
+        lx, ly = 70 + col * (W / 2 - 20), Y_BASE + 62 + row * 26
+        c = color(zs[k])
+        extra = f"{fmt(zs[k], 1)}σ · p≈{fmt(ideas[k]['_p'])}"
+        out.append(f'<circle cx="{lx:.1f}" cy="{ly-4:.1f}" r="9" fill="{c}"/>')
+        out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">{rank+1}</text>')
+        out.append(f'<text x="{lx+16:.1f}" y="{ly:.1f}" font-size="14" fill="#1f2937">{escape(short(ideas[k].get("name", "Idea")))} '
+                   f'<tspan fill="#6b7280" font-size="12">{extra}</tspan></text>')
+
+    total_h = Y_BASE + 60 + rows * 26 + 70
     if ideas:
-        zs = [p_to_z(i.get("p", 1)) for i in ideas]
-        tails = sum(1 for z in zs if z >= Z_TAIL)
-        avg = sum(zs) / len(zs)
-        out.append(f'<text x="{W/2}" y="{total_h - 40}" text-anchor="middle" font-size="15" fill="#1f2937">'
-                   f'Distancia media a la media: {avg:.1f}σ · {tails}/{len(ideas)} ideas en las colas (p&lt;0,10)</text>')
-    out.append(f'<text x="{W/2}" y="{total_h - 18}" text-anchor="middle" font-size="11" fill="#9ca3af">'
-               'p = probabilidad estimada de que un LLM típico la propusiera (estimación, no medida)</text>')
-    out.append("</svg>")
-    svg = "\n".join(out)
-    svg = svg.replace(f'viewBox="0 0 {W} {H}"', f'viewBox="0 0 {W} {total_h}"', 1)
-    svg = svg.replace(f'<rect width="{W}" height="{H}"', f'<rect width="{W}" height="{total_h}"', 1)
-    return svg
+        tails = sum(z >= Z_TAIL for z in zs)
+        out.append(f'<text x="{W/2}" y="{total_h-40}" text-anchor="middle" font-size="15" fill="#1f2937">'
+                   f'Distancia media: {fmt(mean(zs), 1)}σ · {tails}/{len(zs)} ideas en la cola (≥{fmt(Z_TAIL, 1)}σ)</text>')
+    note = ("σ = cuánto se diferencian las ideas típicas entre sí · p = estimación del modelo, solo como contraste"
+            if mode == "medido" else "p = probabilidad estimada por el modelo de que un LLM típico la propusiera")
+    out.append(f'<text x="{W/2}" y="{total_h-18}" text-anchor="middle" font-size="11" fill="#9ca3af">{escape(note)}</text>')
+
+    head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {total_h}" '
+            f'font-family="system-ui, -apple-system, Segoe UI, sans-serif">'
+            f'<rect width="{W}" height="{total_h}" fill="#ffffff"/>')
+    return head + "\n".join(out) + "</svg>", mode, zs
 
 
 def main():
@@ -159,9 +207,10 @@ def main():
         sys.exit("Uso: python bell_curve.py ideas.json salida.svg")
     with open(sys.argv[1], encoding="utf-8") as f:
         data = json.load(f)
+    svg, mode, zs = build(data)
     with open(sys.argv[2], "w", encoding="utf-8") as f:
-        f.write(build(data))
-    print(sys.argv[2])
+        f.write(svg)
+    print(f"{sys.argv[2]} (modo {mode}; z = {', '.join(fmt(z, 1) for z in zs)})")
 
 
 if __name__ == "__main__":
