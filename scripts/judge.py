@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Juez ciego: similitud por SIGNIFICADO sin embeddings.
 
-1) python judge.py prompt ideas.json > prompt.txt
+1) python judge.py prompt ideas.json > prompt.txt   (parecido de mecanismo + utilidad 1-5)
    Baraja todos los textos (tipicas + ideas), los numera sin decir cual es cual
    y guarda el orden en ideas.json ("_judge_order"). Pasa prompt.txt a un modelo
    NUEVO (subagente o chat aparte) que no haya visto la generacion.
@@ -36,7 +36,12 @@ Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECAN
 
 {lines}
 
-Responde SOLO con JSON: {{"pairs": [[i, j, puntuación], ...]}} con los {len(items) * (len(items) - 1) // 2} pares.""")
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {{"pairs": [[i, j, puntuación], ...], "util": {{"1": u, "2": u, ...}}}}
+con los {len(items) * (len(items) - 1) // 2} pares y las {len(items)} utilidades.""")
 
 
 def merge(path, answer_path):
@@ -58,6 +63,14 @@ def merge(path, answer_path):
     if missing:
         sys.exit(f"Faltan {missing // 2} pares en la respuesta del juez.")
     data["sim"] = sim
+    util = json.loads(match.group(0)).get("util")
+    if util:
+        u = [None] * n
+        for pos, val in util.items():
+            u[order[int(pos) - 1]] = float(val)
+        if None in u:
+            sys.exit("Faltan utilidades en la respuesta del juez.")
+        data["util"] = u
     data.pop("_judge_order", None)
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Matriz {n}x{n} guardada en {path}")

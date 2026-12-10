@@ -23,7 +23,7 @@ def per_idea(topic, judge):
     d["method"] = "juez"
     for i in d["ideas"]:
         i["_p"] = 0.5
-    zs, _, _ = bc.measured_z(d["typical"], d["ideas"], d)
+    zs, _, _, _ = bc.measured_z(d["typical"], d["ideas"], d)
     for o, z in zip(out, zs):
         o["z"] = z
     return out

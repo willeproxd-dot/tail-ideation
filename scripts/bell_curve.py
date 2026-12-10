@@ -141,8 +141,37 @@ def measured_z(typical, ideas, data):
         sims, used = lexical_sims(texts), "palabras"
     typ_d = [1 - max(sims[j][k] for k in range(nt) if k != j) for j in range(nt)]
     mu, sd = mean(typ_d), max(pstdev(typ_d), 0.05)
-    idea_d = [1 - max(sims[nt + i][j] for j in range(nt)) for i in range(len(ideas))]
-    return [(d - mu) / sd for d in idea_d], [(d - mu) / sd for d in typ_d], used
+    idea_max = [max(sims[nt + i][j] for j in range(nt)) for i in range(len(ideas))]
+    idea_d = [1 - m for m in idea_max]
+    return [(d - mu) / sd for d in idea_d], [(d - mu) / sd for d in typ_d], used, idea_max
+
+
+def ratings(ideas, data, idea_max, used, zs):
+    """Nota 0-10 = media geométrica de Distinción y Utilidad (una idea copia o absurda saca nota baja).
+    Distinción = 10 * (1 - parecido con la típica más cercana); en modo palabras, 5 + 2,5·z.
+    Utilidad = juez ciego ("util", 1-5) si existe; si no, 'u' (1-5) estimada por el modelo."""
+    nt = len(data.get("typical", []))
+    judged = data.get("util")
+    res = []
+    for k, i in enumerate(ideas):
+        if judged and len(judged) == nt + len(ideas):
+            u, src = float(judged[nt + k]), "juez"
+        elif "u" in i:
+            u, src = float(i["u"]), "estimada"
+        else:
+            u, src = None, None
+        if used == "palabras":  # los parecidos léxicos son siempre bajos: se usa la σ (0σ = 5, 2σ = 10)
+            d10 = max(0.0, min(10.0, 5 + 2.5 * zs[k]))
+        else:
+            d10 = max(0.0, min(10.0, 10 * (1 - idea_max[k]))) if idea_max else None
+        u10 = (u - 1) / 4 * 10 if u is not None else None
+        nota = math.sqrt(d10 * u10) if d10 is not None and u10 is not None else None
+        flag = "copia" if idea_max and idea_max[k] >= 0.7 else ("absurda" if u is not None and u <= 1.5 else "")
+        res.append(dict(d=d10, u=u10, nota=nota, src=src, flag=flag))
+    typ_u = None
+    if judged and len(judged) == nt + len(ideas) and nt:
+        typ_u = mean((float(x) - 1) / 4 * 10 for x in judged[:nt])
+    return res, typ_u
 
 
 def zx(z):
@@ -169,7 +198,8 @@ def build(data):
         sys.exit("Error: sin al menos 4 ideas típicas hace falta 'p' en cada idea.")
 
     if mode == "medido":
-        zs, typ_z, used = measured_z(typical, ideas, data)
+        zs, typ_z, used, idea_max = measured_z(typical, ideas, data)
+        rates, typ_u = ratings(ideas, data, idea_max, used, zs)
         mode = f"medido ({used})"
         sub = {"juez": "Distancia por significado, puntuada por un juez ciego (no la elige quien generó las ideas)",
                "embeddings": "Distancia por significado (embeddings multilingües), no la elige el modelo",
@@ -179,11 +209,13 @@ def build(data):
     else:
         zs = [N.inv_cdf(1 - i["_p"] / 2) for i in ideas]
         typ_z = [0.0] * len(typical)
+        rates, typ_u, used = [dict(d=None, u=None, nota=None, src=None, flag="")] * len(ideas), None, None
         sub = "Posición según la p que estimó el propio modelo (no es una medida)"
     title = data.get("title", "¿Cuánto se alejan las ideas de lo típico?")
     if typical:
-        sub += f" · {len(typical)} ideas típicas en gris"
-    order = sorted(range(len(ideas)), key=lambda k: -zs[k])
+        sub += f" · rombos grises = {len(typical)} ideas típicas"
+    has_nota = any(r["nota"] is not None for r in rates)
+    order = sorted(range(len(ideas)), key=(lambda k: -(rates[k]["nota"] or 0)) if has_nota else (lambda k: -zs[k]))
     out = []
 
     def band(a, b, fill):
@@ -201,8 +233,15 @@ def build(data):
     for z, lab in ((-2.0, "Más típico aún"), (0, "Lo típico"), (1.32, "Distinto"), (2.6, "Muy distinto (cola)")):
         out.append(f'<text x="{zx(z):.1f}" y="{Y_BASE+22}" text-anchor="middle" font-size="13" fill="#4b5563">{lab}</text>')
 
+    # ideas típicas: rombos sobre el eje, apilados si coinciden (no se tapan ni se confunden con las tuyas)
+    stack = {}
     for k, z in enumerate(typ_z):
-        out.append(f'<circle cx="{zx(z):.1f}" cy="{zy(z) + 10:.1f}" r="5" fill="#9ca3af"><title>{escape(typical[k])}</title></circle>')
+        x = round(zx(z))
+        n = sum(1 for px in stack if abs(px - x) < 10 for _ in range(stack[px]))
+        stack[x] = stack.get(x, 0) + 1
+        y = Y_BASE - 7 - n * 11
+        out.append(f'<path d="M{x},{y-5} L{x+5},{y} L{x},{y+5} L{x-5},{y} Z" fill="#9ca3af" stroke="#fff" stroke-width="1">'
+                   f'<title>{escape(typical[k])}</title></path>')
 
     placed = []
     for rank, k in enumerate(order):
@@ -218,30 +257,45 @@ def build(data):
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{c}" stroke="#fff" stroke-width="2"/>')
         out.append(f'<text x="{x:.1f}" y="{y+4:.1f}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">{rank+1}</text>')
 
-    rows = math.ceil(len(order) / 2)
+    rows = len(order)
     for rank, k in enumerate(order):
-        col, row = rank // rows, rank % rows
-        lx, ly = 70 + col * (W / 2 - 20), Y_BASE + 62 + row * 26
+        lx, ly = 70, Y_BASE + 62 + rank * 28
         c = color(zs[k])
-        extra = f"{fmt(zs[k], 1)}σ" + (f" · p≈{fmt(ideas[k]['_p'])}" if ideas[k]["_p"] is not None else "")
+        r = rates[k]
+        parts = []
+        if r["nota"] is not None:
+            parts.append(f"distinta {fmt(r['d'], 0)} · útil {fmt(r['u'], 0)}" + (" (est.)" if r["src"] == "estimada" else ""))
+        parts.append(f"{fmt(zs[k], 1)}σ")
+        if ideas[k]["_p"] is not None:
+            parts.append(f"p≈{fmt(ideas[k]['_p'])}")
+        if r["flag"]:
+            parts.append(r["flag"].upper())
         out.append(f'<circle cx="{lx:.1f}" cy="{ly-4:.1f}" r="9" fill="{c}"/>')
         out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">{rank+1}</text>')
-        out.append(f'<text x="{lx+16:.1f}" y="{ly:.1f}" font-size="14" fill="#1f2937">{escape(short(ideas[k].get("name", "Idea")))} '
-                   f'<tspan fill="#6b7280" font-size="12">{extra}</tspan></text>')
-
-    total_h = Y_BASE + 60 + rows * 26 + 70
+        if r["nota"] is not None:
+            out.append(f'<text x="{lx+16:.1f}" y="{ly:.1f}" font-size="15" font-weight="700" fill="#1f2937">{fmt(r["nota"], 1)}</text>')
+        nx = lx + (58 if r["nota"] is not None else 16)
+        out.append(f'<text x="{nx:.1f}" y="{ly:.1f}" font-size="14" fill="#1f2937">{escape(short(ideas[k].get("name", "Idea"), 44))} '
+                   f'<tspan fill="#6b7280" font-size="12">{" · ".join(parts)}</tspan></text>')
+    rows_h = rows * 28
+    total_h = Y_BASE + 60 + rows_h + 70
     if ideas:
         tails = sum(z >= Z_TAIL for z in zs)
-        out.append(f'<text x="{W/2}" y="{total_h-40}" text-anchor="middle" font-size="15" fill="#1f2937">'
-                   f'Distancia media: {fmt(mean(zs), 1)}σ · {tails}/{len(zs)} ideas en la cola (≥{fmt(Z_TAIL, 1)}σ)</text>')
-    note = ("σ = cuánto se diferencian las ideas típicas entre sí · p = estimación del modelo, solo como contraste"
+        copies = sum(r["flag"] == "copia" for r in rates)
+        line = f"{tails}/{len(zs)} en la cola · {copies}/{len(zs)} copias de una típica"
+        if has_nota:
+            line = f"Nota media {fmt(mean(r['nota'] for r in rates if r['nota'] is not None), 1)}/10 · " + line
+            if typ_u is not None:
+                line += f" · utilidad {fmt(mean(r['u'] for r in rates), 1)} vs típicas {fmt(typ_u, 1)}"
+        out.append(f'<text x="{W/2}" y="{total_h-40}" text-anchor="middle" font-size="15" fill="#1f2937">{escape(line)}</text>')
+    note = ("Nota = media geométrica de distinta y útil (0-10) · σ = cuánto se diferencian las típicas entre sí"
             if mode.startswith("medido") else "p = probabilidad estimada por el modelo de que un LLM típico la propusiera")
     out.append(f'<text x="{W/2}" y="{total_h-18}" text-anchor="middle" font-size="11" fill="#9ca3af">{escape(note)}</text>')
 
     head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {total_h}" '
             f'font-family="system-ui, -apple-system, Segoe UI, sans-serif">'
             f'<rect width="{W}" height="{total_h}" fill="#ffffff"/>')
-    return head + "\n".join(out) + "</svg>", mode, zs
+    return head + "\n".join(out) + "</svg>", mode, zs, rates, order, ideas
 
 
 def main():
@@ -249,10 +303,16 @@ def main():
         sys.exit("Uso: python bell_curve.py ideas.json salida.svg")
     with open(sys.argv[1], encoding="utf-8") as f:
         data = json.load(f)
-    svg, mode, zs = build(data)
+    svg, mode, zs, rates, order, ideas = build(data)
     with open(sys.argv[2], "w", encoding="utf-8") as f:
         f.write(svg)
-    print(f"{sys.argv[2]} (modo {mode}; z = {', '.join(fmt(z, 1) for z in zs)})")
+    print(f"{sys.argv[2]} (modo {mode})")
+    for rank, k in enumerate(order):
+        r = rates[k]
+        nota = f"{fmt(r['nota'], 1):>4}" if r["nota"] is not None else "   -"
+        d = fmt(r["d"], 0) if r["d"] is not None else "-"
+        u = (fmt(r["u"], 0) + (" est." if r["src"] == "estimada" else "")) if r["u"] is not None else "-"
+        print(f"{rank+1}. nota {nota} | distinta {d} | útil {u} | {fmt(zs[k], 1)}σ {r['flag']} | {ideas[k].get('name', '')}")
 
 
 if __name__ == "__main__":

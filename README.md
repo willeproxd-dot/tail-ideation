@@ -4,7 +4,7 @@
 
 Skill para Claude que genera **conceptos distintos** a las ideas "de la media" que daría cualquier IA (no necesariamente mejores). Incluye una campana que **mide** cuánto se ha alejado cada idea de lo típico.
 
-![Ejemplo de campana](assets/example.png)
+![Ejemplo: semáforo para 2040, con notas](assets/example.png)
 
 ---
 
@@ -19,7 +19,8 @@ Los LLM alineados sufren *mode collapse*: devuelven siempre las ideas más típi
 5. **Más audaz y todo distinto** (Meincke, Mollick y Terwiesch 2024)
 6. **Reparar la utilidad**: novedad y utilidad se puntúan por separado
 7. **Entregar** 3–7 ideas con su distancia respecto a la media
-8. **Campana medida**: el script calcula la distancia de cada idea a las típicas, por significado (juez ciego o embeddings) o, si no hay otra opción, por palabras, y la expresa en σ de lo que varían las ideas típicas entre sí. No usa la p del modelo para colocarla.
+8. **Nota de 0 a 10 para cada idea**: media geométrica de *distinta* (lo lejos que está de la típica más parecida) y *útil* (utilidad puntuada por el juez ciego). Marca COPIA y ABSURDA.
+9. **Campana medida**: el script calcula la distancia de cada idea a las típicas, por significado (juez ciego o embeddings) o, si no hay otra opción, por palabras, y la expresa en σ de lo que varían las ideas típicas entre sí. No usa la p del modelo para colocarla.
 
 La evidencia, con citas y qué pasos son inferencia, está en [`references/evidence.md`](references/evidence.md).
 

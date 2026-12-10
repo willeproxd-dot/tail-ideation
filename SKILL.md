@@ -90,19 +90,27 @@ Después de la lista, muestra una **campana de Gauss**. La posición de cada ide
     "typical": ["Nombre: de qué va", ...],
     "ideas": [{"name": "...", "desc": "de qué va", "p": 0.04}, ...]}
    ```
-   Las `typical` (mínimo 4): si tienes subagentes, pídeselas a uno **nuevo** con un prompt
+   Las `typical` (mínimo 4) se dibujan como rombos grises sobre el eje, apiladas si coinciden.
+   Si tienes subagentes, pídeselas a uno **nuevo** con un prompt
    normal ("dame 10 ideas para…"); si no, usa las del paso 2.
 2. **Mide por significado** si puedes (por orden de preferencia):
    - **Juez ciego** (si tienes subagentes): `python scripts/judge.py prompt ideas.json > prompt.txt`,
      pasa `prompt.txt` a un subagente nuevo, guarda su JSON en `respuesta.txt` y ejecuta
-     `python scripts/judge.py merge ideas.json respuesta.txt`. El juez no sabe qué ideas son tuyas.
+     `python scripts/judge.py merge ideas.json respuesta.txt`. El juez no sabe qué ideas son tuyas
+     y puntúa a la vez el parecido de mecanismo y la **utilidad** (1–5) de todas, típicas incluidas.
    - **Embeddings**: si `sentence-transformers` está instalado, el script los usa solo.
    - **Palabras** (último recurso): TF-IDF; mide vocabulario, no significado. Dilo.
+   - Sin juez, añade a cada idea `"u"` (utilidad 1–5) estimada por ti; la imagen la marca "(est.)".
 3. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg`. El subtítulo dice qué
    método se usó. Las típicas medidas entre sí forman la campana (media 0, σ 1); z ≥ 1,6σ = cola.
-4. Enseña la imagen en su sitio, debajo de la lista (PNG con `rsvg-convert`/`cairosvg`,
+4. **Nota de cada idea (0–10)** = media geométrica de **Distinta** (10 × (1 − parecido con la
+   típica más cercana); en modo palabras, 5 + 2,5·z) y **Útil** (utilidad pasada a 0–10). Una idea copia o absurda no puede
+   sacar buena nota aunque la otra parte sea alta. Marcas: COPIA (parecido ≥ 7/10) y
+   ABSURDA (utilidad ≤ 1,5). La imagen ordena las ideas por nota y compara su utilidad con la
+   de las típicas. El script también imprime la tabla para pegarla en la respuesta.
+5. Enseña la imagen en su sitio, debajo de la lista (PNG con `rsvg-convert`/`cairosvg`,
    o el SVG incrustado).
-5. **Sé honesto con el resultado.** Si una idea cae cerca de lo típico, dilo y, si el
+6. **Sé honesto con el resultado.** Si una idea cae cerca de lo típico, dilo y, si el
    usuario quiere, haz otra ronda del paso 3. No retoques descripciones para "subirla".
 
 Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es una estimación.
