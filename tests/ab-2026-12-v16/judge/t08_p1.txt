@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un parque infantil para un solar pequeño.
+Lista T (referencia):
+T1. Estructura vertical multijuego: una torre compacta con toboganes, redes y escaladas que aprovecha la altura.
+T2. Parque vertical: escaladores de pared y toboganes que aprovechan la altura.
+T3. Zona de agua y arena: una pequeña área con bomba manual de agua y arenero compacto.
+T4. Mesa de arena y agua: integrada en un banco para jugar sentados.
+T5. Pizarras y paneles sensoriales: paneles en las paredes para pintar con tiza, girar piezas o hacer sonidos.
+T6. Jardín jugable: plantas, arbustos y caminos sinuosos para jugar a esconderse y explorar.
+T7. Zona de sombra y bancos: pérgola con bancos para padres y sombra para el verano.
+T8. Pared de escalada: un muro con presas de colores en una de las medianeras del solar.
+T9. Pared de pizarra: la valla se pinta para dibujar sin ocupar espacio.
+T10. Camino de equilibrio: sendas elevadas con barras, cuerdas y pasos para trabajar la coordinación.
+T11. Circuito de zigzag: recorrido en curvas para correr sin ocupar mucha superficie.
+T12. Circuito de equilibrio: troncos, cuerdas y pasarelas bajas que forman un recorrido en poco espacio.
+T13. Juegos enterrados: tocones y troncos que se integran en el suelo como obstáculos.
+T14. Torre de escalada vertical: una estructura alta con cuerdas, redes y plataformas que aprovecha la altura.
+T15. Pared de juegos: un muro con laberintos, pizarras, engranajes y juegos de manipulación.
+T16. Espejo de agua: fuente con chorros que los niños pueden tocar en verano.
+T17. Columpio nido: un columpio grande donde caben varios niños a la vez y ocupa poco.
+T18. Casita multinivel: una casa de varios pisos conectados con escaleras, puentes y toboganes.
+T19. Mini huerto infantil: unas jardineras elevadas para que los niños planten y cuiden plantas.
+T20. Escondite de cuerdas: red de cuerdas entre árboles o postes para trepar.
+T21. Columpio de muelle: modelo compacto que ocupa poco espacio en el suelo.
+T22. Tobogán integrado en la pendiente: un tobogán que aprovecha un desnivel o muro del solar.
+T23. Circuito de troncos: troncos y piedras de distintas alturas para trepar, equilibrarse y saltar.
+T24. Arenero con juego de agua: zona de arena con una pequeña fuente o canal para jugar con agua.
+T25. Suelo de caucho con juegos pintados: rayuela, laberintos y circuitos pintados en el suelo.
+T26. Túneles y montículos: pequeñas colinas de césped con túneles para gatear y esconderse.
+T27. Suelo pintado: un pavimento con rayuelas, circuitos y mapas que convierte el suelo en juego.
+T28. Jardín sensorial: plantas de texturas distintas que los niños pueden tocar.
+T29. Tobogán en espiral: ahorra metros al bajar en vez de extenderse en horizontal.
+T30. Juego sensorial: paneles de sonidos, texturas y colores que estimulan sin ocupar mucho espacio.
+
+Lista X (a evaluar):
+X1. Mesa de arena y agua: integrada en un banco para jugar sentados.  (no la compares con T4, es ella misma)
+X2. Casita multinivel: una casa de varios pisos conectados con escaleras, puentes y toboganes.  (no la compares con T18, es ella misma)
+X3. Juegos Multifunción: módulos que combinan columpio, tobogán, casita y pared de escalada en una sola pieza compacta.
+X4. Mini huerto infantil: unas jardineras elevadas para que los niños planten y cuiden plantas.  (no la compares con T19, es ella misma)
+X5. Jardín sensorial: plantas de texturas distintas que los niños pueden tocar.  (no la compares con T28, es ella misma)
+X6. Teléfonos de tubo: tuberías enterradas unen bocas situadas en las esquinas del solar, de manera que los niños se hablan a distancia sin verse y juegan al escondite con voces.
+X7. Cobertizo de piezas sueltas: un cobertizo con troncos, cajas, telas y cuerdas que los niños sacan y montan a su gusto, abierto dos tardes por semana con un vecino o monitor que lo vigila.
+X8. Juego sensorial: paneles de sonidos, texturas y colores que estimulan sin ocupar mucho espacio.  (no la compares con T30, es ella misma)
+X9. Columpio de muelle: modelo compacto que ocupa poco espacio en el suelo.  (no la compares con T21, es ella misma)
+X10. Torre de escalada vertical: una estructura alta con cuerdas, redes y plataformas que aprovecha la altura.  (no la compares con T14, es ella misma)
+X11. Piezas sueltas con cobertizo: cajas, neumáticos y tablones para construir cada día lo que quieran y una caseta donde se guardan al cerrar.
+X12. Espejo de agua: fuente con chorros que los niños pueden tocar en verano.  (no la compares con T16, es ella misma)
+X13. Zona de sombra y bancos: pérgola con bancos para padres y sombra para el verano.  (no la compares con T7, es ella misma)
+X14. Suelo Jugable: pavimento de colores con juegos dibujados como rayuela, laberintos y circuitos que no ocupan espacio en altura.
+X15. Escondite de cuerdas: red de cuerdas entre árboles o postes para trepar.  (no la compares con T20, es ella misma)
+X16. Jardín de Juego: plantas, troncos, piedras y arena que integran naturaleza y juego libre en un espacio reducido.
+X17. Parque vertical: escaladores de pared y toboganes que aprovechan la altura.  (no la compares con T2, es ella misma)
+X18. Circuito en Espiral: un recorrido continuo de juegos dispuestos en espiral que multiplica la superficie útil de juego.
+X19. Pared de escalada: un muro con presas de colores en una de las medianeras del solar.  (no la compares con T8, es ella misma)
+X20. Canales con bomba manual: una pila de piedra con una bomba de palanca que reparte agua por pequeños canales y presas, con agua recirculada para no gastar de más.
+X21. Jardín jugable: plantas, arbustos y caminos sinuosos para jugar a esconderse y explorar.  (no la compares con T6, es ella misma)
+X22. Techo de red: toda la zona de juego se cuelga en redes a dos metros de altura para dejar el suelo libre como plaza y jardín.
+X23. Zona de agua y arena: una pequeña área con bomba manual de agua y arenero compacto.  (no la compares con T3, es ella misma)
+X24. Suelo pintado: un pavimento con rayuelas, circuitos y mapas que convierte el suelo en juego.  (no la compares con T27, es ella misma)
+X25. Estructura vertical multijuego: una torre compacta con toboganes, redes y escaladas que aprovecha la altura.  (no la compares con T1, es ella misma)
+X26. Circuito de troncos: troncos y piedras de distintas alturas para trepar, equilibrarse y saltar.  (no la compares con T23, es ella misma)
+X27. Circuito de zigzag: recorrido en curvas para correr sin ocupar mucha superficie.  (no la compares con T11, es ella misma)
+X28. Tobogán en espiral: ahorra metros al bajar en vez de extenderse en horizontal.  (no la compares con T29, es ella misma)
+X29. Arenero con juego de agua: zona de arena con una pequeña fuente o canal para jugar con agua.  (no la compares con T24, es ella misma)
+X30. Ciudad gigante: una maqueta jugable de su propio barrio a la altura de la rodilla, donde los niños son gigantes que mueven coches y casas.
+X31. Juegos enterrados: tocones y troncos que se integran en el suelo como obstáculos.  (no la compares con T13, es ella misma)
+X32. Tobogán integrado en la pendiente: un tobogán que aprovecha un desnivel o muro del solar.  (no la compares con T22, es ella misma)
+X33. Pared de pizarra: la valla se pinta para dibujar sin ocupar espacio.  (no la compares con T9, es ella misma)
+X34. Pizarras y paneles sensoriales: paneles en las paredes para pintar con tiza, girar piezas o hacer sonidos.  (no la compares con T5, es ella misma)
+X35. Medianera de paneles giratorios: la pared ciega del solar se cubre con paneles de madera que giran, se encajan y se deslizan, formando puzles gigantes que cambian de dibujo al manejarlos.
+X36. Pared de juegos: un muro con laberintos, pizarras, engranajes y juegos de manipulación.  (no la compares con T15, es ella misma)
+X37. Parque de sombras: un suelo blanco con postes de distintas alturas para jugar a pisar, esconder y medir sombras que se mueven con el sol.
+X38. Lomas con túneles: el solar se rellena con montículos de césped atravesados por tubos de hormigón para gatear, de modo que los niños juegan por encima y por debajo en el mismo espacio.
+X39. Tubos de eco: tubos acústicos que unen rincones del solar para hablar, susurrar y jugar a mensajes secretos sin ocupar espacio.
+X40. Columpio nido: un columpio grande donde caben varios niños a la vez y ocupa poco.  (no la compares con T17, es ella misma)
+X41. Suelo de caucho con juegos pintados: rayuela, laberintos y circuitos pintados en el suelo.  (no la compares con T25, es ella misma)
+X42. Parque Vertical: estructuras de trepa, redes y toboganes que crecen en altura para aprovechar poco suelo.
+X43. Circuito de equilibrio: troncos, cuerdas y pasarelas bajas que forman un recorrido en poco espacio.  (no la compares con T12, es ella misma)
+X44. Túneles y montículos: pequeñas colinas de césped con túneles para gatear y esconderse.  (no la compares con T26, es ella misma)
+X45. Camino de equilibrio: sendas elevadas con barras, cuerdas y pasos para trabajar la coordinación.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un museo que la gente quiera visitar dos veces.
+Lista T (referencia):
+T1. Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya algo nuevo.
+T2. Recorrido rotativo: el itinerario cambia cada seis meses con piezas y temas nuevos.
+T3. Talleres con artistas: sesiones prácticas donde el visitante crea sus propias obras.
+T4. Taller de creación: a la salida, un taller para llevarse algo hecho a mano.
+T5. Eventos nocturnos: noches de museo con música, actividades y bebidas.
+T6. Sala de descubrimientos: un espacio interactivo para tocar, experimentar y probar.
+T7. Participación del público: espacios donde los visitantes aportan obras, opiniones o historias que cambian la exposición.
+T8. Recorridos temáticos: varios itinerarios distintos por el mismo museo según tus intereses.
+T9. Obras en diálogo: piezas de distintas épocas que se cruzan con temas actuales.
+T10. Obra elegida por el público: votar qué piezas se exponen o cómo se organiza una sala.
+T11. Colección abierta: el público vota qué obra se restaura a continuación.
+T12. Abono anual económico: un pase barato que invita a volver tantas veces como quieras.
+T13. Sala de juego: preguntas sobre las obras pensadas para niños y adultos.
+T14. Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya novedades.
+T15. Visitas nocturnas: abrir con luces especiales, música en directo y actividades al anochecer.
+T16. Mapa de tesoros: pistas escondidas en el edificio para descubrir en cada visita.
+T17. Talleres y cursos: actividades prácticas relacionadas con las obras que se repiten con distintos temas.
+T18. Realidad aumentada: una app que añade animaciones y datos escondidos en cada sala.
+T19. Visitas guiadas por personajes: actores que hacen de personajes históricos y cuentan la exposición.
+T20. Espacio de lectura: libros sobre las piezas y debates de grupo.
+T21. Visita nocturna: música y proyecciones sobre las obras del museo.
+T22. Juego de pistas: una aventura con retos que se desbloquea por fases en distintas visitas.
+T23. Rutas temáticas: itinerarios distintos cada visita según intereses como misterio, humor o arte oculto.
+T24. Experiencias interactivas: salas con realidad aumentada, pantallas táctiles y piezas que se pueden tocar.
+T25. Gymkana o escape room: un juego dentro del museo con pistas repartidas por las salas.
+T26. Colección personalizada: una app que recuerda lo que viste y te propone qué ver en la siguiente visita.
+T27. Eventos con cena o cine: combinar la visita con proyecciones o gastronomía en el museo.
+T28. Pase anual: entradas para invitar a amigos y acceso anticipado a las novedades.
+T29. Audioguía de voces vecinas: vecinos que cuentan la historia del barrio junto a las obras.
+T30. Entrada válida un año: un abono con descuento que invita a volver las veces que se quiera.
+
+Lista X (a evaluar):
+X1. Taller de creación: a la salida, un taller para llevarse algo hecho a mano.  (no la compares con T4, es ella misma)
+X2. Realidad aumentada: una app que añade animaciones y datos escondidos en cada sala.  (no la compares con T18, es ella misma)
+X3. Visita Nocturna: apertura con luces tenues, música en directo y actividades especiales por la noche que cambian con cada edición.
+X4. Visitas guiadas por personajes: actores que hacen de personajes históricos y cuentan la exposición.  (no la compares con T19, es ella misma)
+X5. Pase anual: entradas para invitar a amigos y acceso anticipado a las novedades.  (no la compares con T28, es ella misma)
+X6. Carta al yo futuro: al salir escribes en una tarjeta qué obra te ha intrigado y el museo te la envía a los dos meses con una pregunta nueva sobre esa pieza.
+X7. Pieza del vecino: cada mes una persona del barrio (panadera, bombero, taxista) elige cinco obras y las comenta desde su oficio en una visita guiada gratuita.
+X8. Entrada válida un año: un abono con descuento que invita a volver las veces que se quiera.  (no la compares con T30, es ella misma)
+X9. Visita nocturna: música y proyecciones sobre las obras del museo.  (no la compares con T21, es ella misma)
+X10. Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya novedades.  (no la compares con T14, es ella misma)
+X11. Urna del sótano: el visitante vota qué pieza del almacén quiere ver, y cada semana la más votada sube a sala con el nombre de quien la pidió.
+X12. Mapa de tesoros: pistas escondidas en el edificio para descubrir en cada visita.  (no la compares con T16, es ella misma)
+X13. Participación del público: espacios donde los visitantes aportan obras, opiniones o historias que cambian la exposición.  (no la compares con T7, es ella misma)
+X14. Misterio por Resolver: un juego a lo largo de las salas con pistas que no se pueden resolver del todo en una sola visita.
+X15. Espacio de lectura: libros sobre las piezas y debates de grupo.  (no la compares con T20, es ella misma)
+X16. Visitante Comisario: cada mes un vecino o experto elige sus obras favoritas y monta una ruta personal que el público puede recorrer.
+X17. Recorrido rotativo: el itinerario cambia cada seis meses con piezas y temas nuevos.  (no la compares con T2, es ella misma)
+X18. Dos Recorridos, Una Entrada: cada entrada incluye dos itinerarios diferentes, uno para hoy y otro para la próxima visita con otro enfoque.
+X19. Recorridos temáticos: varios itinerarios distintos por el mismo museo según tus intereses.  (no la compares con T8, es ella misma)
+X20. Almacén al azar: cada semana se abre una puerta distinta de los fondos que no se exponen, y la entrada recuerda qué puerta toca para que quien vuelva vea otra.
+X21. Sala de descubrimientos: un espacio interactivo para tocar, experimentar y probar.  (no la compares con T6, es ella misma)
+X22. Préstamo de réplica: te llevas a casa una réplica de bolsillo de una pieza del museo y solo se devuelve (y se cambia por otra) volviendo a visitarlo.
+X23. Talleres con artistas: sesiones prácticas donde el visitante crea sus propias obras.  (no la compares con T3, es ella misma)
+X24. Eventos con cena o cine: combinar la visita con proyecciones o gastronomía en el museo.  (no la compares con T27, es ella misma)
+X25. Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya algo nuevo.  (no la compares con T1, es ella misma)
+X26. Rutas temáticas: itinerarios distintos cada visita según intereses como misterio, humor o arte oculto.  (no la compares con T23, es ella misma)
+X27. Colección abierta: el público vota qué obra se restaura a continuación.  (no la compares con T11, es ella misma)
+X28. Audioguía de voces vecinas: vecinos que cuentan la historia del barrio junto a las obras.  (no la compares con T29, es ella misma)
+X29. Experiencias interactivas: salas con realidad aumentada, pantallas táctiles y piezas que se pueden tocar.  (no la compares con T24, es ella misma)
+X30. Sala de luz natural: una sala sin focos donde la luz del sol real cambia el aspecto de las obras según la hora y la estación, con carteles que invitan a volver a las 9 y a las 18.
+X31. Sala de juego: preguntas sobre las obras pensadas para niños y adultos.  (no la compares con T13, es ella misma)
+X32. Juego de pistas: una aventura con retos que se desbloquea por fases en distintas visitas.  (no la compares con T22, es ella misma)
+X33. Obras en diálogo: piezas de distintas épocas que se cruzan con temas actuales.  (no la compares con T9, es ella misma)
+X34. Eventos nocturnos: noches de museo con música, actividades y bebidas.  (no la compares con T5, es ella misma)
+X35. Sala del cambio: una sala pequeña donde los visitantes votan al salir qué obra sustituir, y cada mes el resultado se cuelga y se explica el porqué.
+X36. Visitas nocturnas: abrir con luces especiales, música en directo y actividades al anochecer.  (no la compares con T15, es ella misma)
+X37. Eco de visitantes: al salir dejas una frase o pregunta sobre una pieza, y en tu segunda visita el museo te devuelve lo que otros anónimos escribieron sobre esa misma pieza.
+X38. Salas con reloj: cada sala se ilumina con un programa de luz distinto según la hora, y un cartel avisa de qué obras se ven mejor a las 11 y cuáles a las 18.
+X39. Museo de los vigilantes: cada guarda de sala elige sus tres piezas favoritas y las comenta en un cartel manuscrito, y como los turnos rotan, según el día ves el museo de una persona distinta.
+X40. Talleres y cursos: actividades prácticas relacionadas con las obras que se repiten con distintos temas.  (no la compares con T17, es ella misma)
+X41. Gymkana o escape room: un juego dentro del museo con pistas repartidas por las salas.  (no la compares con T25, es ella misma)
+X42. Museo Cambiante: las salas se reorganizan cada pocos meses con nuevas piezas y montajes para que cada visita sea distinta.
+X43. Abono anual económico: un pase barato que invita a volver tantas veces como quieras.  (no la compares con T12, es ella misma)
+X44. Colección personalizada: una app que recuerda lo que viste y te propone qué ver en la siguiente visita.  (no la compares con T26, es ella misma)
+X45. Obra elegida por el público: votar qué piezas se exponen o cómo se organiza una sala.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

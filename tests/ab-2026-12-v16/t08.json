@@ -1,0 +1,112 @@
+{
+ "title": "un parque infantil para un solar pequeño",
+ "typical": [
+  "Parque vertical: escaladores de pared y toboganes que aprovechan la altura.",
+  "Juegos enterrados: tocones y troncos que se integran en el suelo como obstáculos.",
+  "Columpio de muelle: modelo compacto que ocupa poco espacio en el suelo.",
+  "Circuito de zigzag: recorrido en curvas para correr sin ocupar mucha superficie.",
+  "Espejo de agua: fuente con chorros que los niños pueden tocar en verano.",
+  "Mesa de arena y agua: integrada en un banco para jugar sentados.",
+  "Escondite de cuerdas: red de cuerdas entre árboles o postes para trepar.",
+  "Jardín sensorial: plantas de texturas distintas que los niños pueden tocar.",
+  "Pared de pizarra: la valla se pinta para dibujar sin ocupar espacio.",
+  "Tobogán en espiral: ahorra metros al bajar en vez de extenderse en horizontal.",
+  "Torre de escalada vertical: una estructura alta con cuerdas, redes y plataformas que aprovecha la altura.",
+  "Circuito de troncos: troncos y piedras de distintas alturas para trepar, equilibrarse y saltar.",
+  "Tobogán integrado en la pendiente: un tobogán que aprovecha un desnivel o muro del solar.",
+  "Juego sensorial: paneles de sonidos, texturas y colores que estimulan sin ocupar mucho espacio.",
+  "Pared de juegos: un muro con laberintos, pizarras, engranajes y juegos de manipulación.",
+  "Casita multinivel: una casa de varios pisos conectados con escaleras, puentes y toboganes.",
+  "Zona de agua y arena: una pequeña área con bomba manual de agua y arenero compacto.",
+  "Camino de equilibrio: sendas elevadas con barras, cuerdas y pasos para trabajar la coordinación.",
+  "Jardín jugable: plantas, arbustos y caminos sinuosos para jugar a esconderse y explorar.",
+  "Suelo pintado: un pavimento con rayuelas, circuitos y mapas que convierte el suelo en juego.",
+  "Estructura vertical multijuego: una torre compacta con toboganes, redes y escaladas que aprovecha la altura.",
+  "Pared de escalada: un muro con presas de colores en una de las medianeras del solar.",
+  "Arenero con juego de agua: zona de arena con una pequeña fuente o canal para jugar con agua.",
+  "Circuito de equilibrio: troncos, cuerdas y pasarelas bajas que forman un recorrido en poco espacio.",
+  "Pizarras y paneles sensoriales: paneles en las paredes para pintar con tiza, girar piezas o hacer sonidos.",
+  "Suelo de caucho con juegos pintados: rayuela, laberintos y circuitos pintados en el suelo.",
+  "Columpio nido: un columpio grande donde caben varios niños a la vez y ocupa poco.",
+  "Mini huerto infantil: unas jardineras elevadas para que los niños planten y cuiden plantas.",
+  "Túneles y montículos: pequeñas colinas de césped con túneles para gatear y esconderse.",
+  "Zona de sombra y bancos: pérgola con bancos para padres y sombra para el verano."
+ ],
+ "ideas": [
+  {
+   "name": "Parque Vertical",
+   "desc": "estructuras de trepa, redes y toboganes que crecen en altura para aprovechar poco suelo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Circuito en Espiral",
+   "desc": "un recorrido continuo de juegos dispuestos en espiral que multiplica la superficie útil de juego.",
+   "grupo": "A"
+  },
+  {
+   "name": "Juegos Multifunción",
+   "desc": "módulos que combinan columpio, tobogán, casita y pared de escalada en una sola pieza compacta.",
+   "grupo": "A"
+  },
+  {
+   "name": "Suelo Jugable",
+   "desc": "pavimento de colores con juegos dibujados como rayuela, laberintos y circuitos que no ocupan espacio en altura.",
+   "grupo": "A"
+  },
+  {
+   "name": "Jardín de Juego",
+   "desc": "plantas, troncos, piedras y arena que integran naturaleza y juego libre en un espacio reducido.",
+   "grupo": "A"
+  },
+  {
+   "name": "Parque de sombras",
+   "desc": "un suelo blanco con postes de distintas alturas para jugar a pisar, esconder y medir sombras que se mueven con el sol.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Techo de red",
+   "desc": "toda la zona de juego se cuelga en redes a dos metros de altura para dejar el suelo libre como plaza y jardín.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Tubos de eco",
+   "desc": "tubos acústicos que unen rincones del solar para hablar, susurrar y jugar a mensajes secretos sin ocupar espacio.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Ciudad gigante",
+   "desc": "una maqueta jugable de su propio barrio a la altura de la rodilla, donde los niños son gigantes que mueven coches y casas.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Piezas sueltas con cobertizo",
+   "desc": "cajas, neumáticos y tablones para construir cada día lo que quieran y una caseta donde se guardan al cerrar.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Lomas con túneles",
+   "desc": "el solar se rellena con montículos de césped atravesados por tubos de hormigón para gatear, de modo que los niños juegan por encima y por debajo en el mismo espacio.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Cobertizo de piezas sueltas",
+   "desc": "un cobertizo con troncos, cajas, telas y cuerdas que los niños sacan y montan a su gusto, abierto dos tardes por semana con un vecino o monitor que lo vigila.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Canales con bomba manual",
+   "desc": "una pila de piedra con una bomba de palanca que reparte agua por pequeños canales y presas, con agua recirculada para no gastar de más.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Teléfonos de tubo",
+   "desc": "tuberías enterradas unen bocas situadas en las esquinas del solar, de manera que los niños se hablan a distancia sin verse y juegan al escondite con voces.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Medianera de paneles giratorios",
+   "desc": "la pared ciega del solar se cubre con paneles de madera que giran, se encajan y se deslizan, formando puzles gigantes que cambian de dibujo al manejarlos.",
+   "grupo": "B16"
+  }
+ ]
+}

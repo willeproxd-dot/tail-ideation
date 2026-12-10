@@ -1,0 +1,112 @@
+{
+ "title": "una forma de que los niños coman más verdura",
+ "typical": [
+  "Verdura con nombre: platos que llevan el nombre de un héroe infantil.",
+  "Hortaliza a la vista: los niños eligen su verdura en el mercado y la preparan.",
+  "Cocina con tiempo: los niños ayudan a lavar, cortar o mezclar en la cocina.",
+  "Plato de colores: el menú se completa con verduras de tres colores distintos.",
+  "Tabla de pegatinas: cada verdura probada suma una pegatina para premiar el esfuerzo.",
+  "Verdura en forma: pasta, croquetas y tortitas con verdura escondida.",
+  "Huerto en el balcón: plantar tomates o rábanos para comerlos después.",
+  "Menú de la semana: elegido en familia, con una verdura nueva cada día.",
+  "Degustación de sabores: probar verduras con salsas o especias distintas.",
+  "Cuento de verduras: historias que presentan cada verdura como un personaje.",
+  "Verduras disfrazadas: esconder verdura triturada en salsas, tortitas, croquetas o batidos.",
+  "Cocinar juntos: dejar que los niños laven, corten y preparen sus propios platos.",
+  "Platos con formas divertidas: crear caras, animales o paisajes con verduras en el plato.",
+  "Huerto casero: que cuiden sus propias plantas y prueben lo que han cultivado.",
+  "Retos con premio: un calendario de pegatinas por cada verdura probada.",
+  "Nombres atractivos: llamar a los alimentos con nombres de superhéroes o dinosaurios.",
+  "Dips y salsas: ofrecer hummus, yogur o guacamole para mojar bastoncitos de verdura.",
+  "Ejemplo familiar: comer verduras juntos en la mesa para que imiten a los adultos.",
+  "Cuentos y personajes: libros y dibujos donde las verduras son protagonistas.",
+  "Probar sin presión: ofrecer pequeñas cantidades muchas veces sin obligar a terminar.",
+  "Cocinar juntos: que los niños ayuden a preparar los platos con verdura para que tengan más ganas de probarlos.",
+  "Huerto en casa: cultivar verduras en macetas para que coman lo que han plantado.",
+  "Platos divertidos: presentar la verdura con formas de caras, animales o colores.",
+  "Verdura escondida: añadirla triturada en salsas, cremas, hamburguesas o bizcochos.",
+  "Ir al mercado: llevarlos a elegir la verdura en la compra.",
+  "Dips y salsas: ofrecer palitos de verdura con hummus, guacamole o yogur.",
+  "Dar ejemplo: que los adultos coman verdura en la mesa delante de ellos.",
+  "Probar sin obligar: ofrecer pequeñas cantidades muchas veces sin forzar.",
+  "Cuentos y dibujos: usar libros, series o personajes que coman verdura.",
+  "Retos y pegatinas: un calendario donde ganan pegatinas por probar verduras nuevas."
+ ],
+ "ideas": [
+  {
+   "name": "Huerto en Casa",
+   "desc": "dejar que los niños planten y cuiden sus propias verduras para que luego les apetezca comérselas.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cocineros Valientes",
+   "desc": "involucrar a los niños en preparar recetas sencillas con verduras para que se sientan orgullosos de lo que comen.",
+   "grupo": "A"
+  },
+  {
+   "name": "Platos con Cara",
+   "desc": "presentar las verduras en forma de animales o dibujos divertidos que llamen la atención en el plato.",
+   "grupo": "A"
+  },
+  {
+   "name": "Verduras Disfrazadas",
+   "desc": "esconder verduras en salsas, tortillas o croquetas para que se acostumbren al sabor sin darse cuenta.",
+   "grupo": "A"
+  },
+  {
+   "name": "Reto de los Colores",
+   "desc": "un cartel donde se pegan pegatinas por cada verdura de un color distinto que prueban durante la semana.",
+   "grupo": "A"
+  },
+  {
+   "name": "Plato de espera",
+   "desc": "durante los diez minutos antes de la cena, cuando hay más hambre, la única comida sobre la mesa es un plato de verdura cruda o recién hecha, sin presión.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Invitado de honor",
+   "desc": "cada semana un adulto que no es de la familia (vecina, abuelo, tío) cena en casa y come verdura con naturalidad, porque los niños imitan más a quien no les manda.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Tres versiones",
+   "desc": "cada verdura se prueba cruda, asada y hervida en tres cuencos, y el niño busca «su versión» y la apunta en un cartel de la nevera.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Dueño de una verdura",
+   "desc": "el niño recibe dos euros en el mercado para elegir una verdura que no conozca, y es su responsabilidad decidir cómo se cocina esa semana.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Plato mudo",
+   "desc": "la misma verdura aparece en la mesa muchas veces en silencio, sin comentarios, premios ni insistencia de los adultos, hasta que la curiosidad hace el resto.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Platito de cortesía",
+   "desc": "junto al plato principal se pone una cucharadita de verdura sin comentarios ni presión, repetida muchas veces hasta que se vuelve familiar.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Entrante del hambre",
+   "desc": "la verdura cruda o recién hecha se sirve sola mientras se termina de cocinar el resto, cuando los niños tienen más hambre.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Niño camarero",
+   "desc": "el niño sirve la verdura a los adultos de la mesa, que se la piden y la comen delante de él, y después sirve la suya.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Invitado modelo",
+   "desc": "una vez por semana come en casa un niño un poco mayor que sí come verdura, y los pequeños imitan lo que ve en la mesa.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Cata de crítico",
+   "desc": "cada niño puntúa la verdura de la semana en una tarjeta de crítico gastronómico y la familia compara notas sin obligar a terminar nada.",
+   "grupo": "B16"
+  }
+ ]
+}

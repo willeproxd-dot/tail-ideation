@@ -1,0 +1,112 @@
+{
+ "title": "un regalo de cumpleaños que no se pueda comprar",
+ "typical": [
+  "Carta de promesa: vales escritos a mano para experiencias que solo se pueden cumplir juntos.",
+  "Álbum de recuerdos: fotos y mensajes recopilados de amigos y familia durante un año.",
+  "Clase privada: enseñar algo que solo tú sabes hacer, como cocinar un plato de la familia.",
+  "Mapa de lugares compartidos: marcado con cada sitio que habéis visitado juntos.",
+  "Carta al futuro: para abrir dentro de un año, con predicciones y deseos.",
+  "Día sin prisas: plan sin horario, solo con la hora de comer y dormir fijadas.",
+  "Canción propia: letra escrita para la persona sobre su historia.",
+  "Árbol genealógico ilustrado: cada rama con la historia detrás de la persona.",
+  "Reto de cartas diarias: una nota por cada día durante un mes.",
+  "Caja de recuerdos: objetos que cada invitado aporta de su pasado con este cumpleaños.",
+  "Carta de recuerdos: una carta larga y sincera que recoge momentos vividos juntos.",
+  "Vídeo de amigos: un montaje con mensajes de familiares y amigos de la persona.",
+  "Día planificado a medida: una jornada entera diseñada con sus actividades favoritas.",
+  "Álbum de memorias: un álbum con fotos, entradas y anécdotas organizadas cronológicamente.",
+  "Canción dedicada: componer o interpretar una canción pensada para esa persona.",
+  "Cupones de tiempo: vales para cenas, paseos o favores que se canjean cuando quiera.",
+  "Clase particular: enseñarle algo que ame, como cocinar un plato o tocar un instrumento.",
+  "Búsqueda del tesoro: una gincana con pistas que lleva a lugares importantes para ambos.",
+  "Receta familiar: cocinar juntos un plato con significado y guardar la receta escrita a mano.",
+  "Poema personalizado: escribir un poema o relato donde la persona es la protagonista.",
+  "Carta escrita a mano: una carta personal contando lo que esa persona significa para ti.",
+  "Vídeo de amigos y familia: un montaje con mensajes grabados por las personas que quiere.",
+  "Álbum de recuerdos hecho a mano: un álbum con fotos, entradas y notas de momentos compartidos.",
+  "Vales de favores: un talonario de vales canjeables por favores como un masaje, una cena o un día sin tareas.",
+  "Cena cocinada por ti: preparar su comida favorita y montar una cena especial en casa.",
+  "Canción o poema propio: componer una canción o escribir un poema dedicado a esa persona.",
+  "Día planificado a medida: organizar un día entero con las cosas que más le gustan.",
+  "Tarro de 365 mensajes: un tarro con notas para leer una cada día del año.",
+  "Ilustración o retrato hecho por ti: dibujar o pintar algo personal para esa persona.",
+  "Recrear un recuerdo: volver a un lugar especial y repetir un momento importante que vivisteis juntos."
+ ],
+ "ideas": [
+  {
+   "name": "Día de Plan Perfecto",
+   "desc": "organizar un día entero a medida con las actividades favoritas del cumpleañero, desde el desayuno hasta la cena.",
+   "grupo": "A"
+  },
+  {
+   "name": "Carta de Recuerdos",
+   "desc": "una carta escrita a mano con los mejores momentos compartidos y lo que significa esa persona para ti.",
+   "grupo": "A"
+  },
+  {
+   "name": "Vídeo de Amigos",
+   "desc": "un montaje con mensajes grabados por familiares y amigos de distintos momentos de su vida.",
+   "grupo": "A"
+  },
+  {
+   "name": "Vale por una Habilidad",
+   "desc": "un cupón para enseñarle algo que sabes hacer, como cocinar un plato, tocar una canción o hacer surf.",
+   "grupo": "A"
+  },
+  {
+   "name": "Noche de Estrellas",
+   "desc": "una escapada a un lugar sin contaminación lumínica para ver el cielo con una manta y chocolate caliente.",
+   "grupo": "A"
+  },
+  {
+   "name": "Ritual con su nombre",
+   "desc": "crear con sus amigos una tradición anual que lleva su nombre, como una excursión fija, y comprometerse a repetirla cada año.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Promesa caducada",
+   "desc": "cumplir por fin algo que le prometiste hace tiempo y nunca hiciste, con la fecha original dicha en voz alta.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Rival a su altura",
+   "desc": "dedicar medio año a aprender su afición hasta poder competir con él y regalarle una partida de verdad.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Reencuentro orquestado",
+   "desc": "localizar a una persona importante de su pasado, como una profesora de la infancia, y sentarla a su mesa sin avisar.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Derecho de veto",
+   "desc": "un poder simbólico, firmado por el grupo, para anular una vez durante el año cualquier plan colectivo.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Tarde con un admirado",
+   "desc": "consigues que alguien a quien admira, como un antiguo profesor o un artesano del barrio, le dedique una tarde entera para enseñarle algo y charlar con él.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Foto reconstruida",
+   "desc": "reúnes a las mismas personas que salían en una foto antigua suya, las colocas en el mismo lugar y postura, y le entregas la foto nueva junto a la vieja.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Herencia en vida",
+   "desc": "un familiar mayor le entrega un objeto con historia propia y le cuenta de dónde viene mientras lo graban, para que el relato se quede con el objeto.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Día de cuando tenía diez años",
+   "desc": "se recrea una jornada de su infancia con la merienda, los juegos, los programas y las canciones de entonces, siguiendo lo que contaron sus padres y amigos.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Clase de cada amigo",
+   "desc": "cada invitado aprende una habilidad pequeña pensando en él y se la enseña en la fiesta, de modo que el cumpleañero sale sabiendo una docena de cosas nuevas.",
+   "grupo": "B16"
+  }
+ ]
+}

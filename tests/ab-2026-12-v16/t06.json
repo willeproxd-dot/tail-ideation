@@ -1,0 +1,112 @@
+{
+ "title": "una manera de aprender vocabulario de un idioma sin estudiar",
+ "typical": [
+  "Subtítulos dobles: series con subtítulos en el idioma que se aprende y en el propio.",
+  "Etiquetas en casa: nombres de objetos cotidianos escritos en el idioma que se aprende.",
+  "Radio de fondo: escuchar podcasts en el idioma mientras se hace otra cosa.",
+  "Música con letras: canciones que se repiten, con traducción al lado.",
+  "Juego de móvil breve: palabras nuevas que se repasan mientras esperas el autobús.",
+  "Mensajes con el idioma: cambiar el idioma del móvil y las redes a la lengua meta.",
+  "Lectura de cómics: viñetas con diálogos cortos y repetidos.",
+  "Mini diario de frases: una frase al día que se repite después en voz alta.",
+  "Charla con nativo: conversación con un amigo que hace preguntas sobre lo que hiciste.",
+  "Cocina en otro idioma: seguir recetas que se leen en la lengua meta.",
+  "Series y películas con subtítulos: ver contenido en el idioma original con subtítulos en el mismo idioma.",
+  "Canciones con letra: escuchar música y seguir la letra para memorizar palabras de forma natural.",
+  "Etiquetas en casa: poner notas adhesivas con el nombre de cada objeto en el idioma que aprendes.",
+  "Cambiar el idioma del móvil: configurar teléfono y redes sociales en el idioma objetivo.",
+  "Podcasts en el trayecto: escuchar episodios para principiantes mientras caminas o viajas.",
+  "Videojuegos en otro idioma: jugar con textos y voces en el idioma que quieres aprender.",
+  "Intercambio de idiomas: quedar con nativos para conversar y enseñar el tuyo a cambio.",
+  "Cocinar con recetas extranjeras: seguir recetas en el idioma objetivo y aprender vocabulario de cocina.",
+  "Lectura de cómics: leer cómics o libros ilustrados donde las imágenes ayudan a entender.",
+  "Tarjetas de repetición espaciada: apps que muestran palabras en el momento justo antes de olvidarlas.",
+  "Móvil en otro idioma: cambiar el idioma del teléfono para encontrarte las palabras cada día sin darte cuenta.",
+  "Series con subtítulos: ver series en el idioma original con subtítulos en ese mismo idioma.",
+  "Pósits por casa: etiquetar los objetos de casa con su nombre en el idioma que aprendes.",
+  "Música y letras: escuchar canciones y leer sus letras para quedarte con palabras y expresiones.",
+  "Videojuegos en otro idioma: jugar con el juego configurado en el idioma que quieres aprender.",
+  "Intercambio de idiomas: quedar con nativos para charlar y aprender palabras en conversación real.",
+  "Extensión del navegador: una extensión que sustituye algunas palabras de las webs que lees por su traducción.",
+  "Podcasts en el trayecto: escuchar podcasts sencillos en el idioma mientras vas en transporte o caminas.",
+  "Recetas en otro idioma: cocinar siguiendo recetas y vídeos de cocina en ese idioma.",
+  "Redes sociales: seguir cuentas de creadores nativos para que el vocabulario aparezca en tu feed."
+ ],
+ "ideas": [
+  {
+   "name": "Series con Subtítulos",
+   "desc": "ver series y películas en el idioma original con subtítulos en el mismo idioma para absorber vocabulario.",
+   "grupo": "A"
+  },
+  {
+   "name": "Notas Adhesivas",
+   "desc": "pegar etiquetas con el nombre en el idioma objetivo en los objetos de casa para aprender sin darte cuenta.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cambia el Móvil",
+   "desc": "poner el teléfono y las redes sociales en el idioma que quieres aprender para encontrar palabras nuevas a diario.",
+   "grupo": "A"
+  },
+  {
+   "name": "Música con Letra",
+   "desc": "escuchar canciones en otro idioma siguiendo la letra y cantándola para memorizar expresiones.",
+   "grupo": "A"
+  },
+  {
+   "name": "Intercambio de Conversación",
+   "desc": "quedar con nativos que quieren aprender tu idioma y charlar tomando algo sin libro de texto.",
+   "grupo": "A"
+  },
+  {
+   "name": "Bote de palabras prohibidas",
+   "desc": "un bote de monedas entre amigos donde cada palabra del propio idioma dicha en una quedada cuesta una moneda, así que sustituirla por la extranjera sale más barato.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Contraseña viva",
+   "desc": "la clave del wifi de casa es una frase en el idioma que cambia cada semana y hay que teclearla y entenderla para conectarse.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Precio en palabras",
+   "desc": "cafeterías y tiendas de barrio que dan un descuento si pides en el idioma, con una pizarra que fija las frases de la semana.",
+   "grupo": "B15"
+  },
+  {
+   "name": "El niño que corrige",
+   "desc": "videollamadas de juego con niños nativos de 6 a 8 años que te hacen nombrar lo que ven y te corrigen sin piedad.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Receta ciega",
+   "desc": "una caja con ingredientes etiquetados solo en el idioma y una receta sin traducción, donde el plato resultante es el examen.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Bote de palabras prohibidas",
+   "desc": "un grupo de amigos fija cada semana diez palabras en castellano que en su chat se sustituyen por la extranjera, y quien use la castellana paga 50 céntimos al bote común.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Doblaje casero",
+   "desc": "grabas tu voz sobre escenas mudas de una serie que te gusta, escribiendo tú el guion con las palabras que te faltan, y se lo mandas a un hablante nativo para que lo corrija.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Receta sin traducir",
+   "desc": "cada semana cocinas un plato siguiendo la receta tal como la escribió un hablante nativo y le mandas una foto del resultado para que te diga en su idioma qué tal ha salido.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Guía de barrio para turistas",
+   "desc": "te ofreces como guía gratuito a visitantes perdidos de tu ciudad y les explicas el recorrido en su idioma, apoyándote en tarjetas con las palabras que ya has preparado.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Partida de rol en otro idioma",
+   "desc": "una mesa de rol con máster nativo donde los personajes solo pueden actuar si describen lo que hacen en el idioma, con una hoja de personaje mínima para ir tirando.",
+   "grupo": "B16"
+  }
+ ]
+}

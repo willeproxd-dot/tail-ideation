@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un servicio para que los mayores no se sientan solos los domingos.
+Lista T (referencia):
+T1. Comidas de domingo compartidas: familias voluntarias invitan a una persona mayor a comer a su casa.
+T2. Llamada de domingo: una persona voluntaria llama cada domingo a la misma hora.
+T3. Taller intergeneracional: jóvenes y mayores aprenden juntos manualidades, cocina o tecnología.
+T4. Club de lectura: libros elegidos por los propios mayores para comentar en domingo.
+T5. Intercambio intergeneracional: estudiantes que comparten actividades con mayores a cambio de aprender de su experiencia.
+T6. Misa o concierto con compañía: un servicio de acompañamiento a actos culturales y religiosos.
+T7. Red de vecinos: vecinos que se apuntan para visitar o tomar algo con un mayor de su misma calle.
+T8. Voluntarios acompañantes: jóvenes que pasan la tarde del domingo paseando o charlando con un mayor.
+T9. Teléfono con juegos: llamadas con juegos de palabras o preguntas de memoria.
+T10. Videollamadas guiadas: voluntarios que enseñan a usar el móvil para hablar con familiares lejanos.
+T11. Cine de domingo: sesiones de tarde con película y café en un local del barrio.
+T12. Club de domingo en el centro cívico: actividades como bingo, baile o cine para mayores del barrio.
+T13. Comida compartida: vecinos que invitan a almorzar en casa o en un local del barrio.
+T14. Comida dominical compartida: voluntarios que visitan a mayores para comer juntos cada domingo.
+T15. Cine fórum de domingo: proyección de películas clásicas seguida de una charla y merienda.
+T16. Cocina compartida: taller de cocina en grupo para preparar la comida de la semana.
+T17. Excursiones de domingo: salidas en grupo a pueblos, museos o mercados con transporte incluido.
+T18. Abuelos adoptivos: familias del barrio que incluyen a un mayor en su domingo.
+T19. Taller de cocina tradicional: los mayores enseñan sus recetas a otras personas y comen juntos.
+T20. Recados por carta: intercambio de cartas o postales con un niño del colegio.
+T21. Paseo acompañado: un voluntario pasea con el mayor por el parque o el mercado.
+T22. Paseos acompañados: grupos de caminata guiada por el barrio con parada para tomar un café.
+T23. Llamadas de compañía: una red de voluntarios que llaman cada domingo para charlar un rato.
+T24. Llamada dominical: un servicio de llamadas programadas cada domingo para conversar un rato.
+T25. Videollamadas asistidas: ayuda para que los mayores hablen con su familia por videollamada.
+T26. Mascotas visitantes: voluntarios que llevan perros o gatos a visitar a mayores en casa o en residencias.
+T27. Club de cuentos: mayores que cuentan sus historias de vida a escolares o jóvenes voluntarios.
+T28. Visitas en tandas: un grupo de voluntarios se turna para visitar a cada mayor.
+T29. Tarde de música: sesiones de baile o canto en un centro cívico.
+T30. Tardes de juegos: encuentros de cartas, dominó y bingo en un centro cívico.
+
+Lista X (a evaluar):
+X1. Club de lectura: libros elegidos por los propios mayores para comentar en domingo.  (no la compares con T4, es ella misma)
+X2. Abuelos adoptivos: familias del barrio que incluyen a un mayor en su domingo.  (no la compares con T18, es ella misma)
+X3. Llamada del Domingo: una red de voluntarios que llama por teléfono cada domingo a mayores que viven solos para conversar un rato.
+X4. Taller de cocina tradicional: los mayores enseñan sus recetas a otras personas y comen juntos.  (no la compares con T19, es ella misma)
+X5. Visitas en tandas: un grupo de voluntarios se turna para visitar a cada mayor.  (no la compares con T28, es ella misma)
+X6. Socio de banquillo: un equipo de fútbol aficionado del barrio nombra a un mayor socio honorario que va a verles jugar los domingos, con sitio fijo y bufanda del club.
+X7. Perro compartido: se empareja a cada mayor con un vecino que tiene perro y no puede sacarlo los domingos, para que lo pasee y lo cuide ese día como si fuera suyo.
+X8. Tardes de juegos: encuentros de cartas, dominó y bingo en un centro cívico.  (no la compares con T30, es ella misma)
+X9. Paseo acompañado: un voluntario pasea con el mayor por el parque o el mercado.  (no la compares con T21, es ella misma)
+X10. Comida dominical compartida: voluntarios que visitan a mayores para comer juntos cada domingo.  (no la compares con T14, es ella misma)
+X11. Tablero en la lavandería: mesas de dominó y cartas fijas en lavanderías y lugares de paso abiertos en domingo, para que haya partida sin tener que organizar nada.
+X12. Cocina compartida: taller de cocina en grupo para preparar la comida de la semana.  (no la compares con T16, es ella misma)
+X13. Red de vecinos: vecinos que se apuntan para visitar o tomar algo con un mayor de su misma calle.  (no la compares con T7, es ella misma)
+X14. Tarde de Juegos: un centro donde los domingos se juntan mayores a jugar a cartas, dominó o bingo con café y merienda.
+X15. Recados por carta: intercambio de cartas o postales con un niño del colegio.  (no la compares con T20, es ella misma)
+X16. Abuelos Adoptivos: familias jóvenes que adoptan a un mayor del barrio y lo incluyen en sus planes de fin de semana.
+X17. Llamada de domingo: una persona voluntaria llama cada domingo a la misma hora.  (no la compares con T2, es ella misma)
+X18. Paseo Acompañado: un servicio de voluntarios que sale a caminar con mayores por el parque y charla con ellos.
+X19. Voluntarios acompañantes: jóvenes que pasan la tarde del domingo paseando o charlando con un mayor.  (no la compares con T8, es ella misma)
+X20. Encargo de cocina: un mayor cocina cada domingo un plato por encargo para jóvenes del barrio, que ponen los ingredientes y pasan a recogerlo y a charlar un rato.
+X21. Misa o concierto con compañía: un servicio de acompañamiento a actos culturales y religiosos.  (no la compares con T6, es ella misma)
+X22. Taller de arreglos: un local abierto en domingo donde jóvenes llevan cosas rotas y son los mayores quienes las diagnostican y reparan como técnicos.
+X23. Taller intergeneracional: jóvenes y mayores aprenden juntos manualidades, cocina o tecnología.  (no la compares con T3, es ella misma)
+X24. Club de cuentos: mayores que cuentan sus historias de vida a escolares o jóvenes voluntarios.  (no la compares con T27, es ella misma)
+X25. Comidas de domingo compartidas: familias voluntarias invitan a una persona mayor a comer a su casa.  (no la compares con T1, es ella misma)
+X26. Llamadas de compañía: una red de voluntarios que llaman cada domingo para charlar un rato.  (no la compares con T23, es ella misma)
+X27. Cine de domingo: sesiones de tarde con película y café en un local del barrio.  (no la compares con T11, es ella misma)
+X28. Tarde de música: sesiones de baile o canto en un centro cívico.  (no la compares con T29, es ella misma)
+X29. Llamada dominical: un servicio de llamadas programadas cada domingo para conversar un rato.  (no la compares con T24, es ella misma)
+X30. La vuelta del domingo: voluntarios con coche que pasean a un mayor sin destino fijo por carreteras y pueblos que él elige y comenta.
+X31. Comida compartida: vecinos que invitan a almorzar en casa o en un local del barrio.  (no la compares con T13, es ella misma)
+X32. Paseos acompañados: grupos de caminata guiada por el barrio con parada para tomar un café.  (no la compares con T22, es ella misma)
+X33. Teléfono con juegos: llamadas con juegos de palabras o preguntas de memoria.  (no la compares con T9, es ella misma)
+X34. Intercambio intergeneracional: estudiantes que comparten actividades con mayores a cambio de aprender de su experiencia.  (no la compares con T5, es ella misma)
+X35. Radio de barrio de domingo: una emisora local o por internet emite cada domingo un programa donde los mayores cuentan historias en directo y otros oyentes mayores pueden llamar para responderles.
+X36. Cine fórum de domingo: proyección de películas clásicas seguida de una charla y merienda.  (no la compares con T15, es ella misma)
+X37. Domingo de punta en blanco: una peluquera o barbero ambulante visita los domingos a los mayores para arreglarles el pelo y darles un motivo para vestirse bien.
+X38. Vermut con camarero: bares del barrio reservan una mesa larga los domingos a mediodía y un camarero se encarga de llamar y recibir por su nombre a un grupo fijo de mayores.
+X39. Cocina por teléfono: un cocinero novato llama a un mayor para preparar juntos en directo el plato del domingo mientras este le dicta y le regaña.
+X40. Excursiones de domingo: salidas en grupo a pueblos, museos o mercados con transporte incluido.  (no la compares con T17, es ella misma)
+X41. Videollamadas asistidas: ayuda para que los mayores hablen con su familia por videollamada.  (no la compares con T25, es ella misma)
+X42. Comida de Domingo: voluntarios que invitan a una persona mayor a comer en su casa o en un local del barrio cada domingo.
+X43. Club de domingo en el centro cívico: actividades como bingo, baile o cine para mayores del barrio.  (no la compares con T12, es ella misma)
+X44. Mascotas visitantes: voluntarios que llevan perros o gatos a visitar a mayores en casa o en residencias.  (no la compares con T26, es ella misma)
+X45. Videollamadas guiadas: voluntarios que enseñan a usar el móvil para hablar con familiares lejanos.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

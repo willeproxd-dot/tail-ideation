@@ -41,6 +41,18 @@ La evidencia, con citas y qué pasos son inferencia, está en [`references/evide
 
 Desviación declarada: se llegó al límite de uso a mitad del juicio y se redujo el panel de 3 jueces × 2 órdenes a 2 jueces × 1 orden. Se decidió y anotó antes de calcular ningún resultado. Limitaciones: todos los modelos son de Anthropic y no hay juez humano.
 
+
+#### v1.6: filtrar en vez de arreglar
+
+Objetivo: utilidad ≥ 4,0 sin que el parecido suba de 4,6. Mismos 20 temas, típicas e ideas A y v1.5; 5 ideas nuevas de la v1.6 por tema; mismos 2 jueces ciegos ([`PREREG.md`](tests/ab-2026-12-v16/PREREG.md)).
+
+| | Prompt simple | v1.5 | v1.6 |
+|---|---|---|---|
+| Parecido (0–10) | 8,3 | 4,65 | 5,0 |
+| Utilidad (1–5) | 4,0 | 3,2 | **3,5** |
+
+La v1.6 sube la utilidad +0,25 frente a la v1.5 (p = 0,005) con un parecido algo mayor (+0,4, no significativo). **No cumple el objetivo** (ni utilidad ≥ 4 ni parecido ≤ 4,6), pero es el mejor equilibrio probado y pasa a ser la versión por defecto. Las descripciones de v1.5 y v1.6 son más largas que las del prompt simple (25–26 frente a 18 palabras); si eso influye en el juez, sería a favor de la skill.
+
 #### Pruebas anteriores (8 temas)
 
 
@@ -111,7 +123,7 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 7. **Deliver** 3–7 ideas with their distance from the mean
 8. **Measured bell curve**: distance from the typical ideas by meaning (blind LLM judge or embeddings) or, as a fallback, by vocabulary, in σ of how much typical ideas differ among themselves
 
-**Main test** (20 topics, 30 typical ideas from 3 models per topic, two blind judges, pre-registered): similarity to the nearest typical idea dropped from 8.1 to 4.6 out of 10 (20 of 20 topics, p = 0.0001), but judged usefulness dropped from 4.1 to 3.3 out of 5 (p = 0.0001). v1.5 did not beat v1.4. The skill is for getting away from typical ideas, at a usefulness cost. Judges and generators are all Anthropic models; no human judge. Data in `tests/ab-2026-12-v15/`.
+**Main test** (20 topics, 30 typical ideas from 3 models per topic, two blind judges, pre-registered): with v1.6, similarity to the nearest typical idea dropped from 8.3 to 5.0 out of 10 (20 of 20 topics), while judged usefulness dropped from 4.0 to 3.5 out of 5. v1.6 improved usefulness over v1.5 (+0.25, p = 0.005) but did not reach the goal of 4.0. The skill is for getting away from typical ideas, at a usefulness cost. Judges and generators are all Anthropic models; no human judge. Data in `tests/ab-2026-12-v15/`.
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 

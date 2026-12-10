@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una forma de reducir las colas en el comedor de una universidad.
+Lista T (referencia):
+T1. Pedido anticipado por app: los estudiantes piden y pagan su menú desde el móvil y solo pasan a recogerlo.
+T2. Turnos por hora: cada franja tiene un horario asignado con aviso en la app.
+T3. Taquillas de recogida: casilleros donde dejar la comida preparada para recogerla con un código.
+T4. Pedido previo: el bocadillo se reserva y se recoge en un punto alternativo.
+T5. Indicador de afluencia en tiempo real: una web o pantalla que muestra lo llena que está la cola en cada momento.
+T6. Descuentos fuera de hora: precios más bajos para quienes comen en las franjas menos concurridas.
+T7. Reorganizar el flujo: rediseñar el recorrido de bandejas, cubiertos y cajas para que nadie se cruce.
+T8. Horarios escalonados: repartir las franjas de comida por grupos o facultades para evitar que todos vayan a la vez.
+T9. Estaciones de autoservicio: platos preparados que se llevan en el paso.
+T10. Indicador de ocupación: una pantalla que muestra cuánta cola hay en cada momento.
+T11. Menú con hora de entrada: cada grupo de clase tiene un turno fijo.
+T12. Varias líneas especializadas: separar colas por tipo de comida, como menú, bocadillos o ensaladas.
+T13. Comida para llevar: pedido en la app y recogida en una ventanilla rápida.
+T14. Pedido anticipado por app: reservar el menú desde el móvil para recogerlo sin esperar.
+T15. Menú del día visible: publicar el menú en tiempo real para decidir antes de llegar a la fila.
+T16. Pantalla de aforo: muestra en tiempo real la hora con menos afluencia.
+T17. Más puntos de venta: abrir quioscos o food trucks en otras zonas del campus.
+T18. Más líneas de servicio: separar zonas de platos calientes, ensaladas y bocadillos.
+T19. Bufé libre con pago por peso: autoservicio en el que se paga según lo que pesa el plato.
+T20. Pago con móvil: tarjeta o móvil en la línea para evitar esperas en caja.
+T21. Doble caja: separar la línea de bebidas y postres de la de platos principales.
+T22. Autoservicio con quioscos: pantallas donde pedir y pagar sin pasar por caja tradicional.
+T23. Franjas horarias: asignar turnos de comida escalonados para repartir la afluencia.
+T24. Pago sin contacto: cajas de pago con tarjeta o móvil y autopago para agilizar el cobro.
+T25. Menús preparados para llevar: neveras con platos ya envasados para coger y pagar rápido.
+T26. Descuentos fuera de hora punta: precios más bajos para quien come antes o después de la hora de más afluencia.
+T27. Comida para llevar: un punto rápido de bocadillos y platos fríos para quienes van con prisa.
+T28. Mesas con camarero: quien come recibe el servicio sin hacer cola.
+T29. Segunda sala: menú idéntico en el edificio de al lado para repartir la gente.
+T30. Pago sin contacto: pagar con móvil o tarjeta universitaria para agilizar cada transacción.
+
+Lista X (a evaluar):
+X1. Pedido previo: el bocadillo se reserva y se recoge en un punto alternativo.  (no la compares con T4, es ella misma)
+X2. Más líneas de servicio: separar zonas de platos calientes, ensaladas y bocadillos.  (no la compares con T18, es ella misma)
+X3. Menús Rápidos: una línea exprés con bocadillos, ensaladas y platos fríos listos para coger y pagar en autoservicio.
+X4. Bufé libre con pago por peso: autoservicio en el que se paga según lo que pesa el plato.  (no la compares con T19, es ella misma)
+X5. Mesas con camarero: quien come recibe el servicio sin hacer cola.  (no la compares con T28, es ella misma)
+X6. Sala de sobremesa: se habilita otra sala con café y enchufes para quien ya ha comido y se fija un límite de 25 minutos en las mesas de comer, así se liberan sitios y la cola avanza.
+X7. Servicio a la mesa: al entrar recibes un número de mesa y te sientas directamente, y estudiantes con beca de colaboración te llevan la bandeja ya servida sin que hagas fila.
+X8. Pago sin contacto: pagar con móvil o tarjeta universitaria para agilizar cada transacción.  (no la compares con T30, es ella misma)
+X9. Doble caja: separar la línea de bebidas y postres de la de platos principales.  (no la compares con T21, es ella misma)
+X10. Pedido anticipado por app: reservar el menú desde el móvil para recogerlo sin esperar.  (no la compares con T14, es ella misma)
+X11. Pinzas de pedido: mientras esperas en la fila eliges con una pinza de color qué plato quieres, y la cocina prepara en paralelo lo que ve en la cola.
+X12. Pantalla de aforo: muestra en tiempo real la hora con menos afluencia.  (no la compares con T16, es ella misma)
+X13. Reorganizar el flujo: rediseñar el recorrido de bandejas, cubiertos y cajas para que nadie se cruce.  (no la compares con T7, es ella misma)
+X14. Pantallas de Espera: pantallas que muestran el tiempo de cola en tiempo real para que cada estudiante decida cuándo ir.
+X15. Pago con móvil: tarjeta o móvil en la línea para evitar esperas en caja.  (no la compares con T20, es ella misma)
+X16. Autopago con Bandeja: cajas de cobro automático que reconocen la bandeja y eliminan el cuello de botella en la caja.
+X17. Turnos por hora: cada franja tiene un horario asignado con aviso en la app.  (no la compares con T2, es ella misma)
+X18. Franjas Escalonadas: asignar horarios de comida por facultades o grupos para repartir la demanda a lo largo de la hora punta.
+X19. Horarios escalonados: repartir las franjas de comida por grupos o facultades para evitar que todos vayan a la vez.  (no la compares con T8, es ella misma)
+X20. Carrito en la cola: un carrito recorre la fila vendiendo bocadillos y ensaladas ya envasadas que se cobran allí mismo, de modo que quien lo compra sale de la cola.
+X21. Descuentos fuera de hora: precios más bajos para quienes comen en las franjas menos concurridas.  (no la compares con T6, es ella misma)
+X22. Bolsa de turnos: cada comensal recibe un número que puede vender o cambiar por créditos del comedor, de modo que pasa antes quien tiene prisa y cobra quien no.
+X23. Taquillas de recogida: casilleros donde dejar la comida preparada para recogerla con un código.  (no la compares con T3, es ella misma)
+X24. Comida para llevar: un punto rápido de bocadillos y platos fríos para quienes van con prisa.  (no la compares con T27, es ella misma)
+X25. Pedido anticipado por app: los estudiantes piden y pagan su menú desde el móvil y solo pasan a recogerlo.  (no la compares con T1, es ella misma)
+X26. Franjas horarias: asignar turnos de comida escalonados para repartir la afluencia.  (no la compares con T23, es ella misma)
+X27. Menú con hora de entrada: cada grupo de clase tiene un turno fijo.  (no la compares con T11, es ella misma)
+X28. Segunda sala: menú idéntico en el edificio de al lado para repartir la gente.  (no la compares con T29, es ella misma)
+X29. Pago sin contacto: cajas de pago con tarjeta o móvil y autopago para agilizar el cobro.  (no la compares con T24, es ella misma)
+X30. Sala de sobremesa: un espacio con sofás y enchufes junto al comedor para los que ya han comido, que libera mesas y acorta la espera por sentarse.
+X31. Comida para llevar: pedido en la app y recogida en una ventanilla rápida.  (no la compares con T13, es ella misma)
+X32. Autoservicio con quioscos: pantallas donde pedir y pagar sin pasar por caja tradicional.  (no la compares con T22, es ella misma)
+X33. Estaciones de autoservicio: platos preparados que se llevan en el paso.  (no la compares con T9, es ella misma)
+X34. Indicador de afluencia en tiempo real: una web o pantalla que muestra lo llena que está la cola en cada momento.  (no la compares con T5, es ella misma)
+X35. Islas de un solo plato: cada plato precocinado se sirve en su propia isla de autoservicio y se paga una vez al salir, de forma que no hay una fila lineal única.
+X36. Menú del día visible: publicar el menú en tiempo real para decidir antes de llegar a la fila.  (no la compares con T15, es ella misma)
+X37. Comedor ambulante: carritos con bocadillos y platos fríos recorren los pasillos de las facultades en los cambios de clase para que mucha gente ni llegue a la cola.
+X38. Un representante por mesa: los grupos de cuatro a seis apuntan su pedido en una hoja, y solo una persona hace la cola con bandeja grande mientras los demás guardan la mesa.
+X39. Capitán de mesa: una fila aparte para grupos donde una sola persona hace el pedido colectivo de toda la mesa y lo recoge de una vez.
+X40. Más puntos de venta: abrir quioscos o food trucks en otras zonas del campus.  (no la compares con T17, es ella misma)
+X41. Menús preparados para llevar: neveras con platos ya envasados para coger y pagar rápido.  (no la compares con T25, es ella misma)
+X42. Pedido Anticipado: una app para reservar el menú y recogerlo en una franja horaria sin esperar en la cola.
+X43. Varias líneas especializadas: separar colas por tipo de comida, como menú, bocadillos o ensaladas.  (no la compares con T12, es ella misma)
+X44. Descuentos fuera de hora punta: precios más bajos para quien come antes o después de la hora de más afluencia.  (no la compares con T26, es ella misma)
+X45. Indicador de ocupación: una pantalla que muestra cuánta cola hay en cada momento.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

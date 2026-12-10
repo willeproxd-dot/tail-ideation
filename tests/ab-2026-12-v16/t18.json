@@ -1,0 +1,112 @@
+{
+ "title": "un servicio para alquilar cosas entre vecinos",
+ "typical": [
+  "Taladro del vecino: app para alquilar herramientas por horas entre los del mismo portal.",
+  "Mapa de objetos: cada vecino marca lo que puede prestar y el precio por día.",
+  "Caja de préstamo: un mueble en el portal donde se dejan y recogen objetos.",
+  "Seguro entre vecinos: fondo común que cubre los daños de los objetos prestados.",
+  "Alquiler por trueque: tiempo a cambio de un objeto, como ayudar con una mudanza.",
+  "Biblioteca de herramientas: préstamo del barrio con horario de recogida y devolución.",
+  "Reserva de cocina: calendario de uso de la cocina de un vecino para celebraciones.",
+  "Puntuación de confianza: muestra quién devuelve a tiempo lo prestado.",
+  "Tienda de segunda mano: venta de objetos que los vecinos ya no usan.",
+  "Coche de barrio: coche compartido para viajes puntuales, reservado entre vecinos.",
+  "App de préstamos: una plataforma donde los vecinos publican objetos que pueden prestar o alquilar.",
+  "Biblioteca de herramientas: un espacio comunitario con taladros, escaleras y utensilios compartidos.",
+  "Sistema de valoraciones: reseñas de cada préstamo para generar confianza entre vecinos.",
+  "Depósito solidario: una pequeña fianza que se devuelve al devolver el objeto en buen estado.",
+  "Mapa de objetos cercanos: un mapa que muestra lo disponible a pocos metros de casa.",
+  "Intercambio sin dinero: un sistema de puntos o favores en lugar de pagos en efectivo.",
+  "Taquillas comunitarias: casilleros en el portal para dejar y recoger objetos con un código.",
+  "Seguro básico incluido: cobertura ante roturas para dar tranquilidad a quien presta.",
+  "Catálogo por categorías: secciones como bricolaje, camping, cocina, fiestas y deporte.",
+  "Jornadas de préstamo: ferias mensuales en el barrio para ver qué se ofrece y conocerse.",
+  "App de alquiler vecinal: una plataforma donde los vecinos publican objetos y los alquilan por días.",
+  "Biblioteca de herramientas: un local o trastero comunitario con taladros, escaleras y herramientas para prestar.",
+  "Sistema de valoraciones: puntuaciones y reseñas para generar confianza entre vecinos.",
+  "Seguro incluido: cobertura en cada alquiler por si el objeto se rompe o se pierde.",
+  "Taquillas inteligentes: puntos de entrega y recogida con código para no tener que coincidir en persona.",
+  "Grupo de WhatsApp de préstamos: un grupo sencillo del edificio para pedir y ofrecer cosas.",
+  "Monedas del barrio: un sistema de créditos que ganas prestando y gastas alquilando.",
+  "Packs por ocasión: kits preparados para acampada, fiestas o mudanzas que se alquilan juntos.",
+  "Verificación por dirección: solo pueden unirse personas que viven en el mismo barrio o edificio.",
+  "Alquiler de espacios: además de objetos, alquilar plazas de garaje, trasteros o habitaciones libres."
+ ],
+ "ideas": [
+  {
+   "name": "Trastero Común",
+   "desc": "una plataforma donde los vecinos publican las herramientas y objetos que tienen y otros los piden prestados por horas o días.",
+   "grupo": "A"
+  },
+  {
+   "name": "Banco de Herramientas del Barrio",
+   "desc": "un local con taladros, escaleras y utensilios compartidos que se alquilan por una pequeña cuota.",
+   "grupo": "A"
+  },
+  {
+   "name": "Alquila al de Enfrente",
+   "desc": "una app que muestra en un mapa qué objetos ofrecen los vecinos más cercanos y a qué precio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Trueque con Reputación",
+   "desc": "en lugar de dinero, los vecinos intercambian objetos y se valoran entre sí para generar confianza.",
+   "grupo": "A"
+  },
+  {
+   "name": "Taquillas Compartidas",
+   "desc": "armarios en el portal del edificio donde se dejan y recogen los objetos prestados sin coincidir en horarios.",
+   "grupo": "A"
+  },
+  {
+   "name": "Bitácora del objeto",
+   "desc": "cada cosa prestada lleva un cuaderno que viaja con ella, donde cada vecino anota qué hizo y qué consejo deja, y la confianza vive en el objeto y no en la persona.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cesta de cuerda",
+   "desc": "entre balcones de un mismo patio de luces se cuelga una cesta con polea para pasar herramientas y utensilios sin bajar escaleras ni quedar a una hora.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Se paga en tupper",
+   "desc": "el precio del préstamo no es dinero sino una ración de comida casera que quien pide devuelve junto con el objeto.",
+   "grupo": "B15"
+  },
+  {
+   "name": "El tendero consigna",
+   "desc": "la tienda de la esquina guarda en la trastienda los objetos que los vecinos ponen a disposición y apunta en una libreta quién se lleva qué.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Pegatinas en el timbre",
+   "desc": "un pequeño icono junto al timbre indica qué presta cada hogar (un taladro, una escalera), y se descubre simplemente paseando por el portal.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Caja viajera",
+   "desc": "una caja con un objeto (taladro, escalera) pasa de puerta en puerta con un cuaderno donde cada vecino apunta cuándo lo cogió y a quién se lo pasa.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Fianza cruzada",
+   "desc": "en vez de dinero, quien pide prestado deja en depósito una cosa suya de valor parecido hasta devolverla.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Manitas incluido",
+   "desc": "el dueño presta la herramienta y la usa contigo la primera vez, así se alquila también la habilidad y se evitan averías.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Hueco prestado",
+   "desc": "los vecinos alquilan espacio que no usan, como un trozo de trastero, el maletero del coche o una plaza de bicis, por días.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Pegatinas de buzón",
+   "desc": "cada vecino pega en el buzón iconos de lo que presta y quien necesite algo mira el portal y llama al timbre.",
+   "grupo": "B16"
+  }
+ ]
+}

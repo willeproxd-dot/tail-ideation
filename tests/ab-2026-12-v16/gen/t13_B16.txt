@@ -1,0 +1,5 @@
+Ventanas: cada persona sube cada hora una foto automática de lo que ve por su ventana y todas se muestran en un panel común, sin necesidad de enseñar la cara.
+Diccionario propio: un documento donde el equipo registra las palabras y expresiones internas que va inventando, con autor y fecha de origen, y se votan las mejores.
+Cambio de día: cada trimestre dos compañeros de roles distintos intercambian una jornada y hacen el trabajo del otro con su guía.
+Visitas de dos: cada persona dispone de un pequeño presupuesto anual para viajar a conocer en persona a un compañero distinto, en lugar de un retiro de todo el equipo.
+Lienzo de un píxel: una web con un lienzo común donde cada miembro puede pintar un solo píxel al día, de modo que el dibujo crece con el equipo.

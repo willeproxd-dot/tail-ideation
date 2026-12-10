@@ -1,0 +1,5 @@
+Caja viajera: una caja con un objeto (taladro, escalera) pasa de puerta en puerta con un cuaderno donde cada vecino apunta cuándo lo cogió y a quién se lo pasa.
+Fianza cruzada: en vez de dinero, quien pide prestado deja en depósito una cosa suya de valor parecido hasta devolverla.
+Manitas incluido: el dueño presta la herramienta y la usa contigo la primera vez, así se alquila también la habilidad y se evitan averías.
+Hueco prestado: los vecinos alquilan espacio que no usan, como un trozo de trastero, el maletero del coche o una plaza de bicis, por días.
+Pegatinas de buzón: cada vecino pega en el buzón iconos de lo que presta y quien necesite algo mira el portal y llama al timbre.

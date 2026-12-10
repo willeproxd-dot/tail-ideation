@@ -1,0 +1,5 @@
+Equipos de arranque: grupos fijos de cuatro reciben a las 8:00 una pieza de un rompecabezas y solo lo resuelven si están presentes los cuatro, con nota de grupo.
+Compañero despertador: cada estudiante tiene una pareja asignada que le llama a las 7:15 y a la que él llama otros días, con un registro semanal compartido.
+Pedibus universitario: un estudiante de cursos superiores sale a una hora fija de la estación más cercana y guía a pie al grupo hasta la facultad.
+Plazo a las 8:00 en mano: las entregas de la asignatura se cierran a las 8:00 en el aula y en papel, en lugar de a medianoche en la plataforma.
+Termómetro de llegada: una pantalla en la puerta muestra el porcentaje de la clase presente a las 8:00 de cada día junto al récord histórico del grupo.

@@ -1,0 +1,112 @@
+{
+ "title": "una manera de reducir el ruido en una biblioteca",
+ "typical": [
+  "Zonas por ruido: salas de silencio absoluto y salas donde se puede hablar.",
+  "Semáforo de sala: luces que cambian de color según el volumen.",
+  "Cabinas de estudio: insonorizadas y reservables desde la app.",
+  "Alfombras y paneles: materiales absorbentes en techo y paredes que amortiguan el sonido.",
+  "Avisos por voz: mensaje automático cuando el ruido supera un límite.",
+  "Horario de silencio: la última hora del día se declara sin hablar.",
+  "Carteles con humor: recuerdan bajar la voz sin tono de regañina.",
+  "Auriculares de cortesía: gratis para quien se sienta en las zonas de estudio.",
+  "Bibliotecarios en ronda: hablan en susurro con los usuarios que hacen ruido.",
+  "Mesas con separadores: paneles acústicos que dividen los grupos de estudio.",
+  "Zonas por nivel de silencio: separar áreas de silencio absoluto, susurro y conversación.",
+  "Cabinas insonorizadas: pequeñas salas cerradas para trabajos en grupo y llamadas.",
+  "Suelo y mobiliario absorbente: alfombras, paneles y cortinas que reducen el eco.",
+  "Medidor de decibelios: una luz que cambia de verde a rojo cuando el ruido es excesivo.",
+  "Auriculares con cancelación: préstamo de auriculares para quienes necesitan concentrarse.",
+  "Normas visibles y amables: carteles con humor que recuerdan hablar bajo.",
+  "Reserva de salas de estudio: permitir apartar espacios para quienes necesiten hablar.",
+  "Sonido de fondo suave: un ruido blanco discreto que tapa conversaciones lejanas.",
+  "Sillas y puertas silenciosas: topes de goma en patas de sillas y cierres que no golpeen.",
+  "Vigilantes voluntarios: estudiantes que recuerdan con amabilidad las normas del silencio.",
+  "Zonas por nivel de ruido: separar áreas de silencio total, de trabajo en grupo y de descanso.",
+  "Salas de estudio en grupo: cabinas cerradas para quienes necesitan hablar.",
+  "Paneles acústicos: materiales absorbentes en techos y paredes para reducir el eco.",
+  "Semáforo de ruido: un medidor visible que se pone en rojo cuando el volumen sube demasiado.",
+  "Moquetas y alfombras: suelos que amortiguen los pasos y el arrastre de sillas.",
+  "Tacos en las sillas: fieltros en las patas para que no hagan ruido al moverlas.",
+  "Cartelería clara: señales que indiquen qué tipo de silencio se espera en cada zona.",
+  "Ruido blanco de fondo: un sonido ambiental suave que enmascare conversaciones y ruidos puntuales.",
+  "Zona de llamadas: un espacio fuera de la sala para hablar por teléfono.",
+  "Préstamo de tapones y auriculares: ofrecer tapones o auriculares con cancelación de ruido en el mostrador."
+ ],
+ "ideas": [
+  {
+   "name": "Zonas por Volumen",
+   "desc": "dividir la biblioteca en áreas de silencio total, susurro y conversación para que cada persona elija su sitio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Alfombras y Paneles",
+   "desc": "instalar alfombras, cortinas y paneles acústicos que absorban el sonido y amortigüen pasos y voces.",
+   "grupo": "A"
+  },
+  {
+   "name": "Semáforo del Ruido",
+   "desc": "un indicador luminoso que cambia de verde a rojo según el nivel de sonido de la sala y avisa cuando se pasa.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cabinas de Estudio en Grupo",
+   "desc": "salas pequeñas insonorizadas reservables para trabajar en equipo sin molestar a los demás.",
+   "grupo": "A"
+  },
+  {
+   "name": "Auriculares de Préstamo",
+   "desc": "la biblioteca presta auriculares con cancelación de ruido para quienes necesitan concentrarse en medio del bullicio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Calzas de fieltro",
+   "desc": "en la entrada se prestan fundas de fieltro para zapatos y patas de silla, para que pasos y arrastres de mobiliario desaparezcan.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Ventana de charla",
+   "desc": "cada hora suena una campana suave que abre cinco minutos de conversación permitida en el pasillo, de modo que el ruido se concentra en el tiempo y el resto se estudia en calma.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Armario de hablar solo",
+   "desc": "cabinas baratas forradas de mantas donde quien memoriza en voz alta (opositores, idiomas, exposiciones) puede hacerlo sin molestar.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Teclados mudos en préstamo",
+   "desc": "se prestan teclados y ratones silenciosos de membrana para enchufar al portátil, atacando el tecleo en la fuente.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Pegatina de vecino",
+   "desc": "al sentarte eliges una pegatina de color en tu mesa («hablo flojito», «tecleo mucho», «silencio total») y quien llega se coloca según su tolerancia.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Auditoría de lo que chirría",
+   "desc": "se recorre la biblioteca anotando ruidos mecánicos (sillas, carros, puertas, impresora) y se ponen fieltros, topes y ruedas de goma.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Cuarto de hora de charla",
+   "desc": "cada hora suena un aviso suave y durante diez minutos se puede hablar en el pasillo, así la gente aguanta callada el resto.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Luz de aviso entre mesas",
+   "desc": "un pulsador en cada mesa enciende una lucecita en la mesa vecina para pedir silencio sin tener que enfrentarse a nadie.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Murmullo en la entrada",
+   "desc": "una fuente o sonido de agua constante junto a la puerta tapa el ruido de quien entra y sale y se oye menos en las salas.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Mesas con tarjeta",
+   "desc": "cada mesa tiene una tarjeta de dos caras, \"hablar bajito\" y \"silencio total\", y las plantas se reparten según el uso.",
+   "grupo": "B16"
+  }
+ ]
+}

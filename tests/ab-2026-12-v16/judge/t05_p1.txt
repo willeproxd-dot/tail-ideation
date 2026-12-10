@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un bar que funcione también por la mañana sin vender café.
+Lista T (referencia):
+T1. Bar de zumos y batidos: por la mañana sirve zumos naturales, smoothies y bowls de fruta.
+T2. Bar de desayuno salado: tostadas, huevos y zumos sin café, para quien no toma cafeína.
+T3. Brunch temático: menús especiales los fines de semana con productos locales y de temporada.
+T4. Club de pilates y bar: clases matinales seguidas de un desayuno ligero.
+T5. Coworking por las mañanas: el local se alquila como espacio de trabajo con wifi, enchufes y bebidas sin cafeína.
+T6. Club de lectura matinal: encuentros semanales con libros, tertulia y desayuno compartido.
+T7. Desayunos para empresas: preparar y repartir desayunos por encargo a oficinas cercanas.
+T8. Desayunos salados: tostadas, bocadillos y huevos acompañados de zumos o infusiones.
+T9. Bar de repostería: bollería, bizcochos y mermeladas caseras sin café.
+T10. Panadería en directo: pan y bollería recién hechos a la vista del cliente cada mañana.
+T11. Mañanas de libro: el bar abre con lectura en voz alta y mesas comunitarias.
+T12. Chocolatería matinal: chocolate caliente con churros, bizcochos y repostería casera.
+T13. Brunch de tés: carta de infusiones, kombucha y tés fríos por la mañana.
+T14. Bar de zumos y smoothies: una carta de zumos naturales, batidos y bebidas energéticas para empezar el día.
+T15. Coworking matinal: un espacio con wifi y enchufes donde trabajar mientras tomas el desayuno.
+T16. Bar de cocina de mercado: tapas de desayuno con productos del día.
+T17. Clases y talleres: por la mañana el espacio acoge yoga, idiomas o talleres antes de abrir como bar.
+T18. Clases de yoga y desayuno: sesiones de ejercicio suave seguidas de un desayuno incluido.
+T19. Brunch de fin de semana: brunch con platos completos, zumos y cócteles sin alcohol.
+T20. Bar de chocolate caliente: carta de chocolates y cacaos de distintas regiones.
+T21. Bar de zumos: zumos exprimidos al momento con fruta de temporada del mercado.
+T22. Bar de tés e infusiones: una selección de tés de calidad, matcha y chai como alternativa al café.
+T23. Desayunos saludables: bowls de yogur, fruta y cereales, tostadas variadas y opciones sin gluten.
+T24. Casa de té: una carta amplia de tés e infusiones de todo el mundo como alternativa al café.
+T25. Panadería-bar: el bar hornea pan y bollería por la mañana y la vende para llevar.
+T26. Kombucha y fermentados: barra de kombucha, kéfir y bebidas fermentadas hechas en el propio local.
+T27. Mercado de productores: puestos de agricultores y artesanos que venden productos frescos en el local.
+T28. Bar de bocadillos: tortillas y bocadillos para quien sale del gimnasio a primera hora.
+T29. Bar de horchata: horchata, batidos y opciones frías y ligeras para empezar el día.
+T30. Chocolate caliente artesanal: chocolates a la taza con distintos toppings y especias.
+
+Lista X (a evaluar):
+X1. Club de pilates y bar: clases matinales seguidas de un desayuno ligero.  (no la compares con T4, es ella misma)
+X2. Clases de yoga y desayuno: sesiones de ejercicio suave seguidas de un desayuno incluido.  (no la compares con T18, es ella misma)
+X3. Coworking Matinal: un espacio con enchufes, wifi y mesas grandes donde trabajar por la mañana con una tarifa de consumición mínima.
+X4. Brunch de fin de semana: brunch con platos completos, zumos y cócteles sin alcohol.  (no la compares con T19, es ella misma)
+X5. Bar de bocadillos: tortillas y bocadillos para quien sale del gimnasio a primera hora.  (no la compares con T28, es ella misma)
+X6. Radio del barrio: una emisión local en directo desde el bar, con entrevistas a vecinos y comerciantes, que llena el local de público en horas de mañana.
+X7. Lavandería con barra: lavadoras y secadoras de autoservicio en el local y una barra de desayuno, de modo que el cliente hace la colada mientras almuerza.
+X8. Chocolate caliente artesanal: chocolates a la taza con distintos toppings y especias.  (no la compares con T30, es ella misma)
+X9. Bar de zumos: zumos exprimidos al momento con fruta de temporada del mercado.  (no la compares con T21, es ella misma)
+X10. Bar de zumos y smoothies: una carta de zumos naturales, batidos y bebidas energéticas para empezar el día.  (no la compares con T14, es ella misma)
+X11. Liga de dominó matinal: tableros de dominó, ajedrez y cartas con una liga continua entre jubilados y estudiantes antes del mediodía.
+X12. Bar de cocina de mercado: tapas de desayuno con productos del día.  (no la compares con T16, es ella misma)
+X13. Desayunos para empresas: preparar y repartir desayunos por encargo a oficinas cercanas.  (no la compares con T7, es ella misma)
+X14. Té y Matcha: un bar especializado en infusiones, tés y matcha para quienes buscan una alternativa tranquila al café.
+X15. Bar de chocolate caliente: carta de chocolates y cacaos de distintas regiones.  (no la compares con T20, es ella misma)
+X16. Gimnasio y Desayuno: un local que ofrece clases cortas de yoga o estiramientos seguidas de un desayuno saludable incluido.
+X17. Bar de desayuno salado: tostadas, huevos y zumos sin café, para quien no toma cafeína.  (no la compares con T2, es ella misma)
+X18. Bar de Tostadas: una carta de tostadas dulces y saladas con panes artesanos, mermeladas caseras y toppings a elegir.
+X19. Desayunos salados: tostadas, bocadillos y huevos acompañados de zumos o infusiones.  (no la compares con T8, es ella misma)
+X20. Punto de paquetes: el bar actúa como punto de recogida y envío de paquetes y recados en horario de mañana, y quien viene a por el suyo se queda a desayunar.
+X21. Club de lectura matinal: encuentros semanales con libros, tertulia y desayuno compartido.  (no la compares con T6, es ella misma)
+X22. Barra-taller: por la mañana la barra es un taller comunitario donde se arreglan bicis, ropa y pequeños electrodomésticos mientras se desayuna.
+X23. Brunch temático: menús especiales los fines de semana con productos locales y de temporada.  (no la compares con T3, es ella misma)
+X24. Mercado de productores: puestos de agricultores y artesanos que venden productos frescos en el local.  (no la compares con T27, es ella misma)
+X25. Bar de zumos y batidos: por la mañana sirve zumos naturales, smoothies y bowls de fruta.  (no la compares con T1, es ella misma)
+X26. Desayunos saludables: bowls de yogur, fruta y cereales, tostadas variadas y opciones sin gluten.  (no la compares con T23, es ella misma)
+X27. Mañanas de libro: el bar abre con lectura en voz alta y mesas comunitarias.  (no la compares con T11, es ella misma)
+X28. Bar de horchata: horchata, batidos y opciones frías y ligeras para empezar el día.  (no la compares con T29, es ella misma)
+X29. Casa de té: una carta amplia de tés e infusiones de todo el mundo como alternativa al café.  (no la compares con T24, es ella misma)
+X30. Radio de mostrador: cada mañana el bar emite en directo un programa local con vecinos invitados que cuentan noticias del barrio.
+X31. Brunch de tés: carta de infusiones, kombucha y tés fríos por la mañana.  (no la compares con T13, es ella misma)
+X32. Bar de tés e infusiones: una selección de tés de calidad, matcha y chai como alternativa al café.  (no la compares con T22, es ella misma)
+X33. Bar de repostería: bollería, bizcochos y mermeladas caseras sin café.  (no la compares con T9, es ella misma)
+X34. Coworking por las mañanas: el local se alquila como espacio de trabajo con wifi, enchufes y bebidas sin cafeína.  (no la compares con T5, es ella misma)
+X35. Taller de oficios: jubilados del barrio enseñan por la mañana a coser, arreglar pequeños electrodomésticos o hacer huerto, y los asistentes consumen mientras aprenden.
+X36. Coworking matinal: un espacio con wifi y enchufes donde trabajar mientras tomas el desayuno.  (no la compares con T15, es ella misma)
+X37. Caldos del alba: el bar sirve caldos y sopas calientes por la mañana como sustituto reconfortante del café.
+X38. Barra de caldos: por la mañana se sirven caldos calientes de verdura, pollo o miso, con un panecillo, como bebida salada alternativa al café para quien trabaja o madruga.
+X39. Peluquería de barra: se corta el pelo y se afeita en el propio local mientras se toma un desayuno de tostadas e infusiones.
+X40. Clases y talleres: por la mañana el espacio acoge yoga, idiomas o talleres antes de abrir como bar.  (no la compares con T17, es ella misma)
+X41. Panadería-bar: el bar hornea pan y bollería por la mañana y la vende para llevar.  (no la compares con T25, es ella misma)
+X42. Desayuno de Zumos: un bar de zumos naturales, batidos y smoothies recién exprimidos como protagonistas de la mañana.
+X43. Chocolatería matinal: chocolate caliente con churros, bizcochos y repostería casera.  (no la compares con T12, es ella misma)
+X44. Kombucha y fermentados: barra de kombucha, kéfir y bebidas fermentadas hechas en el propio local.  (no la compares con T26, es ella misma)
+X45. Panadería en directo: pan y bollería recién hechos a la vista del cliente cada mañana.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

@@ -1,0 +1,112 @@
+{
+ "title": "una idea para que una tienda de barrio compita con internet",
+ "typical": [
+  "Entrega en bici: reparto a domicilio en menos de una hora desde la tienda.",
+  "Tarjeta digital: tarjeta de fidelidad en el móvil que suma puntos en cada compra.",
+  "Pedidos por WhatsApp: lista de la compra por mensaje y recogida en la tienda.",
+  "Tienda que aprende: recuerda los gustos de cada vecino y avisa de las novedades.",
+  "Productos locales: productores del barrio, con origen y fecha en cada etiqueta.",
+  "Espacio de encuentro: café, libros y talleres que atraen a clientes frecuentes.",
+  "Compra a granel: envases propios y descuento por reutilizarlos.",
+  "Pack de semana: compra preparada según el consumo habitual de cada hogar.",
+  "Recogida sin esperas: pedido online con recogida en mostrador.",
+  "Club de socios: cuota anual que da acceso a ofertas exclusivas.",
+  "Trato personalizado: conocer por su nombre a los clientes y recomendarles productos según sus gustos.",
+  "Reparto a domicilio local: entregas en el mismo día en el barrio con bicicleta.",
+  "Productos exclusivos: ofrecer artículos locales y artesanales que no se encuentran en internet.",
+  "Tienda online propia: una web sencilla con recogida en tienda o envío rápido.",
+  "Talleres y eventos: clases, catas y charlas que atraigan a la gente al local.",
+  "Tarjeta de fidelidad vecinal: descuentos y regalos para quienes compran con frecuencia.",
+  "Asesoramiento experto: dar consejos que una web no puede ofrecer, como probar y ajustar.",
+  "Suscripciones: cestas mensuales con productos seleccionados entregadas en casa.",
+  "Redes sociales cercanas: mostrar novedades y el día a día de la tienda en vídeos cortos.",
+  "Alianzas con otros comercios: promociones cruzadas y rutas de compras entre negocios del barrio.",
+  "Atención personalizada: conocer a los clientes por su nombre y asesorarles mejor que una web.",
+  "Reparto a domicilio en el día: entregar los pedidos del barrio en pocas horas.",
+  "Pedidos por WhatsApp: recibir encargos por mensaje y tenerlos listos para recoger.",
+  "Tienda online propia: una web sencilla o perfil en marketplaces locales para vender también por internet.",
+  "Tarjeta de fidelización: puntos o descuentos para los clientes habituales.",
+  "Talleres y eventos: organizar catas, presentaciones o talleres en la tienda.",
+  "Productos locales y exclusivos: vender artículos de productores de la zona que no están en grandes plataformas.",
+  "Recogida de pedidos online: servir como punto de recogida de paquetes para atraer gente a la tienda.",
+  "Redes sociales cercanas: mostrar novedades y el día a día de la tienda en Instagram.",
+  "Alianzas con otros comercios: promociones conjuntas con otras tiendas del barrio."
+ ],
+ "ideas": [
+  {
+   "name": "Trato Personal",
+   "desc": "ofrecer recomendaciones y asesoramiento cercano que una web no puede dar, recordando los gustos de cada cliente.",
+   "grupo": "A"
+  },
+  {
+   "name": "Reparto en el Barrio",
+   "desc": "entrega a domicilio en menos de una hora por los vecinos de la zona, más rápida que cualquier envío online.",
+   "grupo": "A"
+  },
+  {
+   "name": "Productos Locales",
+   "desc": "especializarse en artículos de productores de la zona que no se encuentran fácilmente en las grandes plataformas.",
+   "grupo": "A"
+  },
+  {
+   "name": "Talleres y Eventos",
+   "desc": "organizar clases, catas o encuentros en la tienda para convertirla en un punto de reunión del barrio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Tienda Online Propia",
+   "desc": "crear una web sencilla con catálogo y recogida en tienda para que los vecinos reserven desde casa.",
+   "grupo": "A"
+  },
+  {
+   "name": "Montamos lo que compraste",
+   "desc": "la tienda ofrece montar, instalar o ajustar lo que el vecino compró en internet, convirtiendo al competidor en fuente de clientes.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Fiado con libreta",
+   "desc": "cuentas mensuales basadas en la confianza, donde el vecino se lleva lo que necesita y paga a fin de mes, algo que ninguna web puede ofrecer.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Consultorio de capturas",
+   "desc": "el cliente enseña la captura de lo que va a comprar online y el tendero le da una opinión sincera, cobrada con una compra pequeña si le ha servido.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cajón de urgencias",
+   "desc": "una ventanilla con timbre abierta de noche con lo que se necesita en ese mismo momento (bombilla, pila, medicina sin receta, pegamento), donde internet no llega en tres minutos.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cuaderno que avisa",
+   "desc": "el tendero apunta qué compra cada cliente y le avisa de palabra o con una nota cuando, por sus cuentas, ya se le debe de estar acabando.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Venta a unidad",
+   "desc": "la tienda vende tornillos, botones, pilas o cintas sueltos y en cantidad exacta, algo que internet solo ofrece en packs grandes.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Pregunta al tendero",
+   "desc": "un WhatsApp donde el vecino describe lo que busca y recibe en diez minutos dos opciones concretas con precio y si hay en tienda.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Puesta a punto",
+   "desc": "la tienda cobra por montar, instalar o reparar en el momento lo que el cliente ha comprado en otro sitio y no sabe usar.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Alquiler por días",
+   "desc": "parte del género (herramientas, disfraces, equipo de camping) se alquila en lugar de venderse, para usos que no justifican comprar.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Compra común",
+   "desc": "la tienda reúne pedidos de varios vecinos de un producto caro, lo compra al por mayor y reparte el ahorro entre ellos.",
+   "grupo": "B16"
+  }
+ ]
+}

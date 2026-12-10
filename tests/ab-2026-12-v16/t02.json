@@ -1,0 +1,112 @@
+{
+ "title": "una mochila para estudiantes que van en bici",
+ "typical": [
+  "Impermeable de bici: mochila con funda que protege de la lluvia sin perder capacidad.",
+  "Compartimento de portátil: hueco acolchado en la espalda para que no golpee al pedalear.",
+  "Cierre en la base: acceso al material sin tener que quitarse la mochila.",
+  "Tirantes reflectantes: luces LED integradas que se recargan por USB.",
+  "Bolsillo para casco: sujeción lateral para el casco y el candado, sin nada colgando.",
+  "Espalda ventilada: canales de aire para que el sudor no empape los apuntes.",
+  "Ajuste de pecho y cintura: mantiene la mochila firme en los baches.",
+  "Rejilla magnética: sujeta el bidón fuera de la mochila.",
+  "Capa abatible: ancho variable que se ajusta a un libro o a una carpeta.",
+  "Modelo plegable: se convierte en bolsa de la compra al llegar a clase.",
+  "Mochila impermeable: tejido resistente al agua con cierre enrollable para proteger portátil y apuntes bajo la lluvia.",
+  "Luces integradas: tiras LED reflectantes con intermitentes en la espalda para ser visible de noche.",
+  "Intermitentes con mando: un pulsador en el manillar que activa señales de giro luminosas en la mochila.",
+  "Espalda ventilada: panel trasero con malla transpirable para evitar el sudor en trayectos largos.",
+  "Compartimento para portátil: un bolsillo acolchado y rígido que protege el equipo de golpes y baches.",
+  "Casco colgante: un sistema de enganche exterior para llevar el casco cuando llegas a clase.",
+  "Bolsillos de acceso rápido: espacios laterales para botella, candado y llaves sin quitarte la mochila.",
+  "Peso bien repartido: correas y cinturón de cadera que reducen la carga en hombros y espalda.",
+  "Mochila convertible: se transforma en alforja para el portabultos y se engancha a la bici.",
+  "Diseño sostenible: fabricada con plástico reciclado y reparable, con estilo discreto para el día a día.",
+  "Mochila impermeable enrollable: cierre tipo roll-top y tejido estanco para que el portátil no se moje con la lluvia.",
+  "Luces LED integradas: tiras de luz trasera y intermitentes activables desde un mando en el manillar.",
+  "Espalda ventilada: panel de malla separado de la espalda para no llegar sudado a clase.",
+  "Funda acolchada para portátil: compartimento suspendido que protege el ordenador de golpes y baches.",
+  "Convertible en alforja: con un sistema de enganches se pasa de mochila a bolsa lateral del portaequipajes.",
+  "Bolsillo para el casco: red extensible exterior para llevar el casco cuando aparcas la bici.",
+  "Material reflectante: paneles reflectantes en todos los lados para ser visible de noche.",
+  "Kit de reparación incluido: bolsillo con parches, desmontables y mini bomba siempre a mano.",
+  "Bolsillo antirrobo: compartimento oculto contra la espalda para el móvil, la cartera y la llave del candado.",
+  "Correa pectoral y de cintura: sujeción que evita que la mochila se mueva al pedalear o frenar."
+ ],
+ "ideas": [
+  {
+   "name": "Mochila Impermeable Enrollable",
+   "desc": "una mochila de cierre enrollable totalmente estanca para proteger portátil y apuntes de la lluvia.",
+   "grupo": "A"
+  },
+  {
+   "name": "Luces Integradas",
+   "desc": "lleva tiras reflectantes y luces LED en la parte trasera con intermitentes que se activan desde el manillar.",
+   "grupo": "A"
+  },
+  {
+   "name": "Funda Antisudor",
+   "desc": "un panel trasero ventilado que evita la espalda sudada en los trayectos largos hasta la facultad.",
+   "grupo": "A"
+  },
+  {
+   "name": "Portacandado",
+   "desc": "incluye un compartimento rígido para el candado en U para no llevarlo colgando ni arañando la bici.",
+   "grupo": "A"
+  },
+  {
+   "name": "Mochila Alforja",
+   "desc": "una mochila que se engancha al portaequipajes como alforja y se transforma en mochila normal al bajarse.",
+   "grupo": "A"
+  },
+  {
+   "name": "Mochila de dos pisos",
+   "desc": "la mitad inferior se queda en la bici como alforja y la superior se lleva a la espalda al bajarte.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Correa candado",
+   "desc": "una de las correas es una cadena textil antirrobo que sirve para amarrar la bici al aparcar.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Lastre bajo",
+   "desc": "un depósito de agua en la base baja el centro de gravedad, y sirve para beber y rellenar en fuentes.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Chaleco de folios",
+   "desc": "una mochila plana en forma de chaleco que reparte los apuntes por la espalda y se lleva sobre la ropa.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Funda de sillín",
+   "desc": "la tapa trasera se despliega como funda impermeable del sillín al aparcar y evita sentarse en mojado.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cámara del sudor",
+   "desc": "un compartimento aparte, ventilado y estanco, para la camiseta mojada o la ropa de cambio, de modo que los apuntes y el portátil no huelan ni se humedezcan.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Faldón guardabarros",
+   "desc": "una solapa trasera que se despliega sobre la espalda y la zona lumbar y evita la raya de barro cuando llueve, y se recoge en un bolsillo cuando no hace falta.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Bolsillo pectoral",
+   "desc": "una bolsa en la correa del hombro para móvil, llaves y tarjeta de transporte, accesible sin quitarse la mochila ni parar del todo.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Armazón candado",
+   "desc": "el candado en U va integrado como varilla estructural en el lateral, rigidiza la mochila y se saca de una pieza al aparcar, sin llevarlo colgando.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Carga baja",
+   "desc": "forma alargada que apoya sobre la zona lumbar y la cadera con cinturón ancho, para bajar el centro de gravedad y quitar peso de hombros y cuello.",
+   "grupo": "B16"
+  }
+ ]
+}

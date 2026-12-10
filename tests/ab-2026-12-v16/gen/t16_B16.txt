@@ -1,0 +1,5 @@
+Salas con reloj: cada sala se ilumina con un programa de luz distinto según la hora, y un cartel avisa de qué obras se ven mejor a las 11 y cuáles a las 18.
+Pieza del vecino: cada mes una persona del barrio (panadera, bombero, taxista) elige cinco obras y las comenta desde su oficio en una visita guiada gratuita.
+Almacén al azar: cada semana se abre una puerta distinta de los fondos que no se exponen, y la entrada recuerda qué puerta toca para que quien vuelva vea otra.
+Carta al yo futuro: al salir escribes en una tarjeta qué obra te ha intrigado y el museo te la envía a los dos meses con una pregunta nueva sobre esa pieza.
+Sala del cambio: una sala pequeña donde los visitantes votan al salir qué obra sustituir, y cada mes el resultado se cuelga y se explica el porqué.

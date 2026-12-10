@@ -1,0 +1,44 @@
+{
+ "medias": {
+  "A": {
+   "parecido": 8.275,
+   "util": 4.02
+  },
+  "B15": {
+   "parecido": 4.65,
+   "util": 3.21
+  },
+  "B16": {
+   "parecido": 5.025,
+   "util": 3.465
+  }
+ },
+ "comparaciones": {
+  "B16-A": {
+   "d_parecido": -3.25,
+   "p_parecido": 8.832385863081277e-05,
+   "temas_menos_parecido": 20,
+   "d_util": -0.555,
+   "p_util": 0.00021604098809923524
+  },
+  "B16-B15": {
+   "d_parecido": 0.3750000000000001,
+   "p_parecido": 0.2045177456242414,
+   "temas_menos_parecido": 7,
+   "d_util": 0.25499999999999995,
+   "p_util": 0.004775312366885584
+  },
+  "B15-A": {
+   "d_parecido": -3.625,
+   "p_parecido": 8.844915021211901e-05,
+   "temas_menos_parecido": 20,
+   "d_util": -0.8099999999999999,
+   "p_util": 0.00013018593685836283
+  }
+ },
+ "acuerdo_jueces": {
+  "haiku-sonnet": 0.9303047754149354
+ },
+ "criterio1": false,
+ "criterio2": false
+}

@@ -1,0 +1,112 @@
+{
+ "title": "una manera de que un equipo remoto se sienta equipo",
+ "typical": [
+  "Café virtual: encuentro de 15 minutos al azar entre dos personas cada semana.",
+  "Canal de cosas buenas: cada uno comparte un logro o algo pequeño que le haya salido bien.",
+  "Retos de equipo: un juego semanal de preguntas o trivial al final de la reunión.",
+  "Ronda de inicio: reuniones con cámara opcional y una ronda de cómo estás al empezar.",
+  "Quedadas anuales: fin de semana para conocerse en persona.",
+  "Club de aficiones: grupos por intereses como cocina, lectura o senderismo.",
+  "Regalo secreto: proyecto que el equipo organiza en pequeños grupos para sorprender a alguien.",
+  "Mentoría cruzada: personas de distintos departamentos que se acompañan durante unos meses.",
+  "Vídeo de presentación: cada persona se graba en su rincón de trabajo.",
+  "Lista de celebraciones: cumpleaños y logros anunciados en un tablón compartido.",
+  "Café virtual semanal: una videollamada informal sin agenda para charlar de cualquier cosa.",
+  "Canal de aficiones: un espacio en el chat para compartir fotos de mascotas, recetas y viajes.",
+  "Juegos online en equipo: sesiones de trivial, escape rooms virtuales o videojuegos cooperativos.",
+  "Encuentros presenciales anuales: reunir al equipo en persona un par de veces al año.",
+  "Emparejamientos aleatorios: conectar cada semana a dos compañeros para una charla de veinte minutos.",
+  "Rituales de equipo: celebrar cumpleaños, hitos y logros con mensajes, vídeos o pequeños regalos.",
+  "Reuniones con ronda personal: empezar las reuniones preguntando cómo está cada uno.",
+  "Compañero de aprendizaje: formar parejas que se enseñan habilidades mutuamente.",
+  "Cajas de bienvenida: enviar un paquete con detalles de la empresa a cada persona nueva.",
+  "Retrospectivas abiertas: espacios periódicos para hablar de lo que funciona y lo que se puede mejorar.",
+  "Cafés virtuales: videollamadas cortas y sin agenda para charlar de temas no laborales.",
+  "Encuentros presenciales: reunir al equipo en persona una o dos veces al año.",
+  "Juegos online en equipo: sesiones de juegos como trivia o escape rooms virtuales.",
+  "Canal social: un canal en Slack o Teams para compartir fotos, aficiones y cosas personales.",
+  "Parejas aleatorias: emparejar cada semana a dos personas al azar para una charla de 15 minutos.",
+  "Reconocimientos públicos: un espacio donde agradecer y celebrar los logros de los compañeros.",
+  "Rituales de equipo: un daily o una reunión semanal con una ronda de cómo está cada uno.",
+  "Paquetes sorpresa: enviar a todos el mismo detalle a casa para abrirlo juntos en una llamada.",
+  "Retos compartidos: retos de pasos, lectura o cocina en los que participa todo el equipo.",
+  "Onboarding con mentor: asignar un compañero de referencia a cada nueva incorporación."
+ ],
+ "ideas": [
+  {
+   "name": "Café Virtual Aleatorio",
+   "desc": "cada semana la herramienta empareja al azar a dos compañeros para una charla informal de 15 minutos sin hablar de trabajo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Retiro Anual Presencial",
+   "desc": "una vez al año todo el equipo se reúne unos días en un lugar agradable para convivir y hacer actividades juntos.",
+   "grupo": "A"
+  },
+  {
+   "name": "Canal de Rincón Personal",
+   "desc": "un canal compartido donde cada persona publica fotos de su escritorio, su mascota o su ciudad para conocerse mejor.",
+   "grupo": "A"
+  },
+  {
+   "name": "Juegos en Línea de los Viernes",
+   "desc": "sesiones cortas de juegos online o trivial en equipo para cerrar la semana con algo de diversión.",
+   "grupo": "A"
+  },
+  {
+   "name": "Rituales de Equipo",
+   "desc": "pequeñas costumbres compartidas como una reunión de reconocimientos cada lunes donde se agradecen los logros de los demás.",
+   "grupo": "A"
+  },
+  {
+   "name": "Paisaje sonoro",
+   "desc": "cada mañana cada persona sube 15 segundos del sonido real de su ventana a un canal compartido, de modo que el equipo \"oye\" dónde vive cada uno sin hablar de trabajo.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Sombra silenciosa",
+   "desc": "dos compañeros de roles distintos comparten pantalla 30 minutos mientras uno trabaja y el otro solo mira en silencio, para entender de verdad lo que hace el otro.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Objeto itinerante",
+   "desc": "un objeto absurdo viaja por correo de casa en casa con un cuaderno, y cada persona añade algo y lo reenvía, dejando una historia física que pertenece solo al equipo.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Diccionario propio",
+   "desc": "el equipo mantiene un glosario de palabras inventadas y bromas internas que solo ellos entienden, y cada mes se vota la mejor entrada nueva para crear identidad con lenguaje.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Presupuesto de barrio cruzado",
+   "desc": "cada mes el equipo reparte una pequeña cantidad entre causas locales de los barrios de sus miembros, y quien vive allí visita el sitio y lo cuenta a los demás.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Ventanas",
+   "desc": "cada persona sube cada hora una foto automática de lo que ve por su ventana y todas se muestran en un panel común, sin necesidad de enseñar la cara.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Diccionario propio",
+   "desc": "un documento donde el equipo registra las palabras y expresiones internas que va inventando, con autor y fecha de origen, y se votan las mejores.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Cambio de día",
+   "desc": "cada trimestre dos compañeros de roles distintos intercambian una jornada y hacen el trabajo del otro con su guía.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Visitas de dos",
+   "desc": "cada persona dispone de un pequeño presupuesto anual para viajar a conocer en persona a un compañero distinto, en lugar de un retiro de todo el equipo.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Lienzo de un píxel",
+   "desc": "una web con un lienzo común donde cada miembro puede pintar un solo píxel al día, de modo que el dibujo crece con el equipo.",
+   "grupo": "B16"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Un representante por mesa: los grupos de cuatro a seis apuntan su pedido en una hoja, y solo una persona hace la cola con bandeja grande mientras los demás guardan la mesa.
+Servicio a la mesa: al entrar recibes un número de mesa y te sientas directamente, y estudiantes con beca de colaboración te llevan la bandeja ya servida sin que hagas fila.
+Carrito en la cola: un carrito recorre la fila vendiendo bocadillos y ensaladas ya envasadas que se cobran allí mismo, de modo que quien lo compra sale de la cola.
+Sala de sobremesa: se habilita otra sala con café y enchufes para quien ya ha comido y se fija un límite de 25 minutos en las mesas de comer, así se liberan sitios y la cola avanza.
+Islas de un solo plato: cada plato precocinado se sirve en su propia isla de autoservicio y se paga una vez al salir, de forma que no hay una fila lineal única.

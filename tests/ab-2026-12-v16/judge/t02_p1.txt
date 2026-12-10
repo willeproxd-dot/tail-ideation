@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una mochila para estudiantes que van en bici.
+Lista T (referencia):
+T1. Mochila impermeable enrollable: cierre tipo roll-top y tejido estanco para que el portátil no se moje con la lluvia.
+T2. Impermeable de bici: mochila con funda que protege de la lluvia sin perder capacidad.
+T3. Bolsillos de acceso rápido: espacios laterales para botella, candado y llaves sin quitarte la mochila.
+T4. Espalda ventilada: canales de aire para que el sudor no empape los apuntes.
+T5. Convertible en alforja: con un sistema de enganches se pasa de mochila a bolsa lateral del portaequipajes.
+T6. Mochila convertible: se transforma en alforja para el portabultos y se engancha a la bici.
+T7. Correa pectoral y de cintura: sujeción que evita que la mochila se mueva al pedalear o frenar.
+T8. Luces LED integradas: tiras de luz trasera y intermitentes activables desde un mando en el manillar.
+T9. Capa abatible: ancho variable que se ajusta a un libro o a una carpeta.
+T10. Peso bien repartido: correas y cinturón de cadera que reducen la carga en hombros y espalda.
+T11. Tirantes reflectantes: luces LED integradas que se recargan por USB.
+T12. Funda acolchada para portátil: compartimento suspendido que protege el ordenador de golpes y baches.
+T13. Compartimento de portátil: hueco acolchado en la espalda para que no golpee al pedalear.
+T14. Mochila impermeable: tejido resistente al agua con cierre enrollable para proteger portátil y apuntes bajo la lluvia.
+T15. Compartimento para portátil: un bolsillo acolchado y rígido que protege el equipo de golpes y baches.
+T16. Bolsillo para casco: sujeción lateral para el casco y el candado, sin nada colgando.
+T17. Material reflectante: paneles reflectantes en todos los lados para ser visible de noche.
+T18. Casco colgante: un sistema de enganche exterior para llevar el casco cuando llegas a clase.
+T19. Kit de reparación incluido: bolsillo con parches, desmontables y mini bomba siempre a mano.
+T20. Ajuste de pecho y cintura: mantiene la mochila firme en los baches.
+T21. Cierre en la base: acceso al material sin tener que quitarse la mochila.
+T22. Intermitentes con mando: un pulsador en el manillar que activa señales de giro luminosas en la mochila.
+T23. Luces integradas: tiras LED reflectantes con intermitentes en la espalda para ser visible de noche.
+T24. Espalda ventilada: panel de malla separado de la espalda para no llegar sudado a clase.
+T25. Bolsillo para el casco: red extensible exterior para llevar el casco cuando aparcas la bici.
+T26. Bolsillo antirrobo: compartimento oculto contra la espalda para el móvil, la cartera y la llave del candado.
+T27. Diseño sostenible: fabricada con plástico reciclado y reparable, con estilo discreto para el día a día.
+T28. Rejilla magnética: sujeta el bidón fuera de la mochila.
+T29. Modelo plegable: se convierte en bolsa de la compra al llegar a clase.
+T30. Espalda ventilada: panel trasero con malla transpirable para evitar el sudor en trayectos largos.
+
+Lista X (a evaluar):
+X1. Espalda ventilada: canales de aire para que el sudor no empape los apuntes.  (no la compares con T4, es ella misma)
+X2. Casco colgante: un sistema de enganche exterior para llevar el casco cuando llegas a clase.  (no la compares con T18, es ella misma)
+X3. Funda Antisudor: un panel trasero ventilado que evita la espalda sudada en los trayectos largos hasta la facultad.
+X4. Kit de reparación incluido: bolsillo con parches, desmontables y mini bomba siempre a mano.  (no la compares con T19, es ella misma)
+X5. Rejilla magnética: sujeta el bidón fuera de la mochila.  (no la compares con T28, es ella misma)
+X6. Armazón candado: el candado en U va integrado como varilla estructural en el lateral, rigidiza la mochila y se saca de una pieza al aparcar, sin llevarlo colgando.
+X7. Faldón guardabarros: una solapa trasera que se despliega sobre la espalda y la zona lumbar y evita la raya de barro cuando llueve, y se recoge en un bolsillo cuando no hace falta.
+X8. Espalda ventilada: panel trasero con malla transpirable para evitar el sudor en trayectos largos.  (no la compares con T30, es ella misma)
+X9. Cierre en la base: acceso al material sin tener que quitarse la mochila.  (no la compares con T21, es ella misma)
+X10. Mochila impermeable: tejido resistente al agua con cierre enrollable para proteger portátil y apuntes bajo la lluvia.  (no la compares con T14, es ella misma)
+X11. Funda de sillín: la tapa trasera se despliega como funda impermeable del sillín al aparcar y evita sentarse en mojado.
+X12. Bolsillo para casco: sujeción lateral para el casco y el candado, sin nada colgando.  (no la compares con T16, es ella misma)
+X13. Correa pectoral y de cintura: sujeción que evita que la mochila se mueva al pedalear o frenar.  (no la compares con T7, es ella misma)
+X14. Portacandado: incluye un compartimento rígido para el candado en U para no llevarlo colgando ni arañando la bici.
+X15. Ajuste de pecho y cintura: mantiene la mochila firme en los baches.  (no la compares con T20, es ella misma)
+X16. Mochila Alforja: una mochila que se engancha al portaequipajes como alforja y se transforma en mochila normal al bajarse.
+X17. Impermeable de bici: mochila con funda que protege de la lluvia sin perder capacidad.  (no la compares con T2, es ella misma)
+X18. Luces Integradas: lleva tiras reflectantes y luces LED en la parte trasera con intermitentes que se activan desde el manillar.
+X19. Luces LED integradas: tiras de luz trasera y intermitentes activables desde un mando en el manillar.  (no la compares con T8, es ella misma)
+X20. Bolsillo pectoral: una bolsa en la correa del hombro para móvil, llaves y tarjeta de transporte, accesible sin quitarse la mochila ni parar del todo.
+X21. Mochila convertible: se transforma en alforja para el portabultos y se engancha a la bici.  (no la compares con T6, es ella misma)
+X22. Correa candado: una de las correas es una cadena textil antirrobo que sirve para amarrar la bici al aparcar.
+X23. Bolsillos de acceso rápido: espacios laterales para botella, candado y llaves sin quitarte la mochila.  (no la compares con T3, es ella misma)
+X24. Diseño sostenible: fabricada con plástico reciclado y reparable, con estilo discreto para el día a día.  (no la compares con T27, es ella misma)
+X25. Mochila impermeable enrollable: cierre tipo roll-top y tejido estanco para que el portátil no se moje con la lluvia.  (no la compares con T1, es ella misma)
+X26. Luces integradas: tiras LED reflectantes con intermitentes en la espalda para ser visible de noche.  (no la compares con T23, es ella misma)
+X27. Tirantes reflectantes: luces LED integradas que se recargan por USB.  (no la compares con T11, es ella misma)
+X28. Modelo plegable: se convierte en bolsa de la compra al llegar a clase.  (no la compares con T29, es ella misma)
+X29. Espalda ventilada: panel de malla separado de la espalda para no llegar sudado a clase.  (no la compares con T24, es ella misma)
+X30. Chaleco de folios: una mochila plana en forma de chaleco que reparte los apuntes por la espalda y se lleva sobre la ropa.
+X31. Compartimento de portátil: hueco acolchado en la espalda para que no golpee al pedalear.  (no la compares con T13, es ella misma)
+X32. Intermitentes con mando: un pulsador en el manillar que activa señales de giro luminosas en la mochila.  (no la compares con T22, es ella misma)
+X33. Capa abatible: ancho variable que se ajusta a un libro o a una carpeta.  (no la compares con T9, es ella misma)
+X34. Convertible en alforja: con un sistema de enganches se pasa de mochila a bolsa lateral del portaequipajes.  (no la compares con T5, es ella misma)
+X35. Carga baja: forma alargada que apoya sobre la zona lumbar y la cadera con cinturón ancho, para bajar el centro de gravedad y quitar peso de hombros y cuello.
+X36. Compartimento para portátil: un bolsillo acolchado y rígido que protege el equipo de golpes y baches.  (no la compares con T15, es ella misma)
+X37. Mochila de dos pisos: la mitad inferior se queda en la bici como alforja y la superior se lleva a la espalda al bajarte.
+X38. Cámara del sudor: un compartimento aparte, ventilado y estanco, para la camiseta mojada o la ropa de cambio, de modo que los apuntes y el portátil no huelan ni se humedezcan.
+X39. Lastre bajo: un depósito de agua en la base baja el centro de gravedad, y sirve para beber y rellenar en fuentes.
+X40. Material reflectante: paneles reflectantes en todos los lados para ser visible de noche.  (no la compares con T17, es ella misma)
+X41. Bolsillo para el casco: red extensible exterior para llevar el casco cuando aparcas la bici.  (no la compares con T25, es ella misma)
+X42. Mochila Impermeable Enrollable: una mochila de cierre enrollable totalmente estanca para proteger portátil y apuntes de la lluvia.
+X43. Funda acolchada para portátil: compartimento suspendido que protege el ordenador de golpes y baches.  (no la compares con T12, es ella misma)
+X44. Bolsillo antirrobo: compartimento oculto contra la espalda para el móvil, la cartera y la llave del candado.  (no la compares con T26, es ella misma)
+X45. Peso bien repartido: correas y cinturón de cadera que reducen la carga en hombros y espalda.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

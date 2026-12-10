@@ -1,6 +1,6 @@
 ---
 name: tail-ideation
-description: Generate concepts that are clearly different from the typical "average" ideas any LLM would give (anti mode-collapse), not better ones, with a research-inspired procedure (angles first, over-generate, pick the most spread-out ideas, verbalized sampling) and a bell-curve chart that measures, with a blind judge, how far each idea is from the typical ones. Tested on 20 topics: ideas resemble the typical ones much less (8.1 to 4.6 out of 10) but are judged less useful (4.1 to 3.3 out of 5). Use for original, non-obvious, out-of-the-box ideas, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
+description: Generate concepts that are clearly different from the typical "average" ideas any LLM would give (anti mode-collapse), not better ones, with a research-inspired procedure (angles first, over-generate, pick the most spread-out ideas, verbalized sampling) and a bell-curve chart that measures, with a blind judge, how far each idea is from the typical ones. Tested on 20 topics: ideas resemble the typical ones much less (8.3 to 5.0 out of 10) but are judged somewhat less useful (4.0 to 3.5 out of 5). Use for original, non-obvious, out-of-the-box ideas, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
@@ -53,28 +53,36 @@ Para variar los ángulos, alterna al menos dos palancas:
 - **Estímulo concreto forzado** o **combinación** de dos conceptos que no suelen ir juntos.
 
 ### 4. Generar de más
-Desarrolla **2 ideas por ángulo** (unas 12–16 en total, unas 3 veces las que vas a
-entregar), cada una en 1–2 frases. Aún no las arregles ni las pulas.
+Desarrolla **3 ideas por ángulo** (unas 18–24 en total), cada una en **una frase de
+25 palabras como mucho**, que diga **qué se hace y cómo funciona** en lenguaje llano
+(sin nombres poéticos ni adornos). Aún no las pulas.
 
-### 5. Quitar repetidas y elegir las más separadas
-1. **Deduplica por mecanismo**: si dos ideas funcionan igual, quédate con una.
-2. Puntúa cada superviviente: **Novedad (1–5)** y **Utilidad (1–5)**.
-3. **Elige 5 con selección dispersa (MMR)**: primero la de mayor Novedad × Utilidad; después,
-   en cada paso, la que mejor combine buena nota y **máxima diferencia** con las ya elegidas
-   y con la media (peso ≈ 0,65 a la nota y 0,35 a la diferencia). Así sale un conjunto variado
-   sin obligar a nada.
-4. Descarta lo que sea solo absurdo (Utilidad 1).
+### 5. Prueba de realidad: filtrar, no arreglar
+A cada candidata hazle tres preguntas, en tu cabeza:
+1. **¿Quién lo hace y con qué medios?** Con recursos normales del usuario (o de quien
+   lo encarga) y en semanas, no años.
+2. **¿Resuelve el objetivo directamente**, no de rebote?
+3. **¿Alguien lo usaría mañana** sin que haya que convencerle mucho?
+Puntúa la **Utilidad de 1 a 5 con esas tres preguntas** y sé estricto: si falla una, no
+pasa de 3. **Descarta todas las de Utilidad < 4. No las arregles**: arreglar una idea rara
+suele devolverla a lo típico o dejarla a medias. Descarta también las que compartan
+mecanismo con la media del paso 2.
 
-### 6. Arreglar solo las elegidas, y volver a medir
-Para cada idea elegida con Utilidad ≤ 3: haz **como mucho 3 rondas** de "¿qué la haría
-viable?" con la regla **arregla, no sustituyas**: cambia el detalle que falla, nunca el
-mecanismo que la hace distinta. Después, **compárala otra vez con la media**: si al
-arreglarla se parece a una idea del paso 2, descártala y sube la siguiente del paso 5.
-(La v1.4 obligaba a tener 2 ideas muy útiles; eso empujaba a arreglar de más y devolvía
-ideas hacia lo típico. Por eso ahora solo se arreglan las elegidas y se vuelven a medir.)
+### 6. Elegir las más separadas entre las supervivientes
+1. **Deduplica por mecanismo.**
+2. **Elige 5 con selección dispersa (MMR)** *solo entre las de Utilidad ≥ 4*: primero la más
+   alejada de la media; después, en cada paso, la que más se diferencie de las ya elegidas
+   y de la media.
+3. Si sobreviven menos de 5, **vuelve al paso 3** con ángulos nuevos (no rebajes el listón).
 
-Dial opcional si el usuario lo pide: **"más raras"** (p < 0,05, analogías lejanas, peso 0,5/0,5
-en el paso 5) o **"más útiles"** (peso 0,8/0,2).
+(La v1.4 obligaba a tener ideas útiles arreglándolas; la v1.5 arreglaba solo las elegidas.
+En la prueba de 20 temas las dos bajaron la utilidad de 4,1 a 3,3. La v1.6 filtra antes de
+elegir y no arregla nada: subió la utilidad a 3,5 (+0,25 frente a v1.5, p = 0,005) con un
+parecido con lo típico de 5,0 (frente a 4,65, diferencia no significativa). No llegó al
+objetivo de utilidad 4 con parecido ≤ 4,6.)
+
+Dial opcional: **"más raras"** (acepta Utilidad ≥ 3, analogías lejanas) o **"más útiles"**
+(solo Utilidad 5).
 
 ### 7. Entrega
 Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
@@ -135,12 +143,15 @@ Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es u
 
 ## Límites honestos
 - Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales; por eso la campana usa una medida externa.
-- **Prueba principal (dic. 2026; 20 temas, 30 típicas de 3 modelos, 2 jueces ciegos, criterio fijado antes):**
-  frente a "dame 5 ideas originales", las ideas se parecen mucho menos a las típicas
-  (8,1 → 4,6 sobre 10, p = 0,0001, 20 de 20 temas), pero el juez las ve **menos útiles**
-  (4,1 → 3,3 sobre 5, p = 0,0001). La v1.5 no mejoró a la v1.4 en ninguna de las dos cosas.
-  Es un intercambio real: esta skill sirve para **salir de lo típico**, no para dar ideas más prácticas.
-  Si el usuario quiere ideas útiles ya, díselo y usa el dial "más útiles". Ver `tests/ab-2026-12-v15/`.
+- **Pruebas principales (dic. 2026; 20 temas, 30 típicas de 3 modelos, 2 jueces ciegos, criterio fijado antes):**
+  | | Parecido con lo típico (0–10) | Utilidad (1–5) |
+  |---|---|---|
+  | "Dame 5 ideas originales" | 8,3 | 4,0 |
+  | v1.5 | 4,6 | 3,2 |
+  | **v1.6 (esta)** | **5,0** | **3,5** |
+  Sale de lo típico en 20 de 20 temas, pero las ideas distintas se juzgan algo menos útiles:
+  hay un intercambio real que ninguna versión ha eliminado. Si el usuario quiere ideas
+  útiles ya, díselo y usa el dial "más útiles". Ver `tests/ab-2026-12-v15/` y `-v16/`.
 - Los jueces y los generadores son modelos de la misma empresa; no hay juez humano.
 - La mayoría de estudios usan un modelo y un dominio y miden con embeddings o jueces IA.
 - Pasos 1, 2, 5-reparación y la combinación concreta de palancas son inferencias a partir de

@@ -1,0 +1,5 @@
+Banco de tiempo: cada jugador tiene un cronómetro propio con 2 o 3 minutos que solo corre en su turno, y la partida acaba cuando a alguien se le agota.
+Lonja de 10 minutos: se subastan cartas con precio descendente y gana quien grita primero, de modo que se decide a toda velocidad en rondas de un minuto.
+Folio que se encoge: se juega sobre un folio con fichas y cada ronda se dobla una parte, eliminando lo que quede en la zona plegada.
+Cajas sonoras: cada equipo recibe cajas de cerillas con objetos dentro y debe ordenarlas de sonido más grave a más agudo solo agitándolas.
+Regla oculta con baraja: un jugador inventa en secreto una regla para ordenar cartas y los demás la descubren probando jugadas que él acepta o rechaza.

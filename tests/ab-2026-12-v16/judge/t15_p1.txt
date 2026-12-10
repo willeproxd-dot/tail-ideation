@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una forma de que los estudiantes lleguen puntuales a clase de 8.
+Lista T (referencia):
+T1. Puntos por puntualidad: los alumnos que llegan a tiempo suman puntos que cuentan en la nota.
+T2. Puntos por puntualidad: se canjean por apuntes o un café en el campus.
+T3. Ranking de puntualidad: una clasificación amistosa por grupos con premios simbólicos.
+T4. Cafetería temprana: abre 20 minutos antes y ofrece descuento a quien llega a las 8.
+T5. Puerta cerrada: no dejar entrar pasados unos minutos del inicio para crear el hábito de llegar a tiempo.
+T6. Notificaciones motivadoras: mensajes cortos y con humor la noche anterior y a la mañana siguiente.
+T7. Retrasar a las 8: 30: mover el horario de inicio un poco más tarde para que sea más realista.
+T8. Cuestionario de inicio: un pequeño test puntuable en los primeros cinco minutos de clase.
+T9. Alarma compartida: aviso en el chat del grupo recordando la hora de salir.
+T10. Cuenta atrás visible: un reloj grande en la entrada que anime a llegar a tiempo.
+T11. Quiz de cinco minutos: se hace al inicio y solo cuenta si llegas a tiempo.
+T12. Contenido clave al principio: explicar lo más importante o dar pistas del examen al inicio de la clase.
+T13. Llegada con música: el profesor empieza con una canción corta para que todos entren.
+T14. Desayuno gratis puntual: ofrecer café y bollería a quienes lleguen antes de la hora.
+T15. Clase interactiva al inicio: empezar con una actividad corta que dé ventaja a quien llega a tiempo.
+T16. Pizarra de compañeros: tablón con las horas de llegada de cada grupo.
+T17. Coordinación con transporte: ajustar horarios de autobús o lanzadera para que lleguen con margen.
+T18. Transporte lanzadera: un autobús extra o ruta compartida que llegue justo antes de las 8.
+T19. Retos de clase: si toda la clase llega puntual durante un mes, recibe un premio común.
+T20. Clase con mapa: el primer día se marca el recorrido hasta el aula.
+T21. Lista de sorteo: los que llegan a tiempo entran en un sorteo semanal.
+T22. Alarmas inteligentes: una app que calcula la hora de salida según el tráfico y el transporte.
+T23. Puntos por asistencia: sumar créditos canjeables por cada llegada puntual.
+T24. Desayuno gratis: ofrecer café o algo de comer en el aula a quienes llegan puntuales.
+T25. Recordatorios en el móvil: avisos automáticos la noche antes y por la mañana.
+T26. Empezar con algo atractivo: abrir la clase con un vídeo, juego o dinámica que no quieran perderse.
+T27. Horario flexible primeros minutos: dedicar los primeros minutos a avisos para que el material importante no se pierda.
+T28. Compromiso de grupo: si todos llegan a tiempo durante un mes, se organiza una salida.
+T29. Horario flexible: primera hora más suave con una hora de práctica al final de la tarde.
+T30. Grupos de compañeros: parejas o equipos que se despiertan y se acompañan de camino a clase.
+
+Lista X (a evaluar):
+X1. Cafetería temprana: abre 20 minutos antes y ofrece descuento a quien llega a las 8.  (no la compares con T4, es ella misma)
+X2. Transporte lanzadera: un autobús extra o ruta compartida que llegue justo antes de las 8.  (no la compares con T18, es ella misma)
+X3. Alarma en Grupo: una app que despierta a los compañeros de un mismo grupo a la vez y avisa si alguien aún no ha salido de casa.
+X4. Retos de clase: si toda la clase llega puntual durante un mes, recibe un premio común.  (no la compares con T19, es ella misma)
+X5. Compromiso de grupo: si todos llegan a tiempo durante un mes, se organiza una salida.  (no la compares con T28, es ella misma)
+X6. Plazo a las 8: 00 en mano: las entregas de la asignatura se cierran a las 8:00 en el aula y en papel, en lugar de a medianoche en la plataforma.
+X7. Compañero despertador: cada estudiante tiene una pareja asignada que le llama a las 7:15 y a la que él llama otros días, con un registro semanal compartido.
+X8. Grupos de compañeros: parejas o equipos que se despiertan y se acompañan de camino a clase.  (no la compares con T30, es ella misma)
+X9. Lista de sorteo: los que llegan a tiempo entran en un sorteo semanal.  (no la compares con T21, es ella misma)
+X10. Desayuno gratis puntual: ofrecer café y bollería a quienes lleguen antes de la hora.  (no la compares con T14, es ella misma)
+X11. Cliffhanger de ayer: cada clase termina con una pregunta o un misterio que solo se resuelve en los primeros minutos de la siguiente a las 8, dando una razón narrativa para no llegar tarde.
+X12. Pizarra de compañeros: tablón con las horas de llegada de cada grupo.  (no la compares con T16, es ella misma)
+X13. Retrasar a las 8: 30: mover el horario de inicio un poco más tarde para que sea más realista.  (no la compares con T7, es ella misma)
+X14. Primera Clase Interesante: empezar siempre la sesión de las 8 con una actividad breve y divertida que merezca la pena no perderse.
+X15. Clase con mapa: el primer día se marca el recorrido hasta el aula.  (no la compares con T20, es ella misma)
+X16. Lista de Pasillo: una pizarra a la entrada donde se anota quién ha llegado puntual y se premia la racha semanal de cada grupo.
+X17. Puntos por puntualidad: se canjean por apuntes o un café en el campus.  (no la compares con T2, es ella misma)
+X18. Puntos de Puntualidad: un sistema donde llegar a tiempo suma puntos que se canjean por premios o ventajas académicas.
+X19. Cuestionario de inicio: un pequeño test puntuable en los primeros cinco minutos de clase.  (no la compares con T8, es ella misma)
+X20. Pedibus universitario: un estudiante de cursos superiores sale a una hora fija de la estación más cercana y guía a pie al grupo hasta la facultad.
+X21. Notificaciones motivadoras: mensajes cortos y con humor la noche anterior y a la mañana siguiente.  (no la compares con T6, es ella misma)
+X22. Portero cordial: el profesor espera en la puerta a las 7:55 y saluda por su nombre a cada alumno que entra, creando un coste social suave por entrar tarde y pasar sin ser saludado.
+X23. Ranking de puntualidad: una clasificación amistosa por grupos con premios simbólicos.  (no la compares con T3, es ella misma)
+X24. Horario flexible primeros minutos: dedicar los primeros minutos a avisos para que el material importante no se pierda.  (no la compares con T27, es ella misma)
+X25. Puntos por puntualidad: los alumnos que llegan a tiempo suman puntos que cuentan en la nota.  (no la compares con T1, es ella misma)
+X26. Puntos por asistencia: sumar créditos canjeables por cada llegada puntual.  (no la compares con T23, es ella misma)
+X27. Quiz de cinco minutos: se hace al inicio y solo cuenta si llegas a tiempo.  (no la compares con T11, es ella misma)
+X28. Horario flexible: primera hora más suave con una hora de práctica al final de la tarde.  (no la compares con T29, es ella misma)
+X29. Desayuno gratis: ofrecer café o algo de comer en el aula a quienes llegan puntuales.  (no la compares con T24, es ella misma)
+X30. Despertador en cadena: grupos de tres se llaman por turnos cada mañana, de modo que cada uno despierta a otro y a la vez es despertado, y fallar significa dejar colgado a un compañero.
+X31. Llegada con música: el profesor empieza con una canción corta para que todos entren.  (no la compares con T13, es ella misma)
+X32. Alarmas inteligentes: una app que calcula la hora de salida según el tráfico y el transporte.  (no la compares con T22, es ella misma)
+X33. Alarma compartida: aviso en el chat del grupo recordando la hora de salir.  (no la compares con T9, es ella misma)
+X34. Puerta cerrada: no dejar entrar pasados unos minutos del inicio para crear el hábito de llegar a tiempo.  (no la compares con T5, es ella misma)
+X35. Termómetro de llegada: una pantalla en la puerta muestra el porcentaje de la clase presente a las 8:00 de cada día junto al récord histórico del grupo.
+X36. Clase interactiva al inicio: empezar con una actividad corta que dé ventaja a quien llega a tiempo.  (no la compares con T15, es ella misma)
+X37. Pedibús universitario: grupos de estudiantes salen a una hora fija desde una parada de metro o tren con un guía voluntario, de modo que llegar a tiempo es seguir al grupo y no depender de la fuerza de voluntad.
+X38. Equipos de arranque: grupos fijos de cuatro reciben a las 8:00 una pieza de un rompecabezas y solo lo resuelven si están presentes los cuatro, con nota de grupo.
+X39. Semáforo de la entrada: una pantalla en la parada o en el acceso del campus muestra en verde, ámbar o rojo cuántos minutos quedan para las 8, para que cada uno vea desde lejos si le toca correr.
+X40. Coordinación con transporte: ajustar horarios de autobús o lanzadera para que lleguen con margen.  (no la compares con T17, es ella misma)
+X41. Recordatorios en el móvil: avisos automáticos la noche antes y por la mañana.  (no la compares con T25, es ella misma)
+X42. Desayuno para Madrugadores: ofrecer café y bollería gratis en la cafetería a quienes lleguen antes de las 8 para motivar a levantarse a tiempo.
+X43. Contenido clave al principio: explicar lo más importante o dar pistas del examen al inicio de la clase.  (no la compares con T12, es ella misma)
+X44. Empezar con algo atractivo: abrir la clase con un vídeo, juego o dinámica que no quieran perderse.  (no la compares con T26, es ella misma)
+X45. Cuenta atrás visible: un reloj grande en la entrada que anime a llegar a tiempo.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

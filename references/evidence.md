@@ -126,3 +126,12 @@ Diseño preregistrado (tests/ab-2026-12-v15/PREREG.md): 20 temas nuevos; 30 típ
 - v1.5 frente a v1.4: parecido −0,23 (p = 0,31), utilidad −0,03 (p = 0,67).
 
 Criterio 1 cumple; criterio 2 no cumple. El "empate" de utilidad de la prueba v1.4 (8 temas, 10 típicas, juez de pares) no se replicó con una referencia mayor y el juez de vecino más cercano. Interpretación: el prompt simple devuelve casi las mismas ideas que las típicas (parecido 8/10) y conserva su utilidad; la skill sale claramente de ellas y pierde utilidad. Ninguna de las reglas probadas (mínimo de ideas útiles en v1.4; ángulos, sobregeneración, MMR y reparación selectiva en v1.5) ha evitado ese coste.
+
+## v1.6: filtrar en vez de arreglar (20 temas)
+
+Preregistrado (tests/ab-2026-12-v16/PREREG.md). Mismos temas, típicas, ideas A y v1.5 y panel (Haiku y Sonnet, orden 1), juzgados de nuevo en la misma pasada junto a las ideas v1.6.
+- Parecido: A 8,28 · v1.5 4,65 · v1.6 5,03. Utilidad: A 4,02 · v1.5 3,21 · v1.6 3,46 · típicas 3,88.
+- v1.6 frente a v1.5: utilidad +0,25 (p = 0,0048); parecido +0,38 (p = 0,20).
+- v1.6 frente a A: parecido −3,25 (p = 0,0001; 20/20 temas); utilidad −0,56 (p = 0,0002).
+- Acuerdo Haiku–Sonnet en parecido: Spearman 0,93. Palabras por descripción: A 17,9 · v1.5 25,0 · v1.6 26,0.
+Objetivo (utilidad ≥ 4,0 y parecido ≤ 4,6): no cumplido. Las tres versiones caen en una misma línea: cuanto menos se parece una idea a lo típico, menos útil la juzga el modelo. Puede ser un coste real o un sesgo del juez (un LLM puede ver como "menos útil" lo que le resulta poco familiar); sin jueces humanos no se puede separar.

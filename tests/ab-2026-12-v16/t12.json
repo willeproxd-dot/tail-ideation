@@ -1,0 +1,112 @@
+{
+ "title": "un juego de mesa para jugar en 10 minutos",
+ "typical": [
+  "Tirada rápida: los jugadores colocan fichas en una cuadrícula y gana quien consigue tres seguidas.",
+  "Mercado de frutas: en cada ronda se subastan cartas de fruta y se vende en diez minutos.",
+  "Carrera de pasillo: cartas de movimiento para llegar primero a la meta.",
+  "Asalto al tesoro: cartas de pistas que se reparten y se resuelven por turnos.",
+  "Pirata en alta mar: tablero pequeño con barcos que se hunden según los dados.",
+  "Construcción de torre: cartas de piezas que se apilan sin que la torre se caiga.",
+  "Calle de tiendas: cada jugador abre un puesto y vende durante tres rondas.",
+  "Bosque de setas: recoger setas con cartas y evitar las venenosas.",
+  "Nave espacial: reparte cartas de tripulación y arregla el motor antes de que acabe el tiempo.",
+  "Duelo de palabras: cartas de letras para formar palabras y puntuar.",
+  "Carrera de dados: los jugadores tiran dados y avanzan por un tablero corto con trampas y atajos.",
+  "Duelo de cartas: un juego de cartas rápido de rondas cortas donde ganas combinando poderes.",
+  "Pirámide de fichas: apilar fichas con equilibrio antes de que se acabe el tiempo.",
+  "Adivina la palabra: describir palabras con gestos y pistas contra un reloj de arena.",
+  "Conquista el mapa: un tablero pequeño donde se conquistan casillas con unidades limitadas.",
+  "Cocina frenética: preparar pedidos con cartas de ingredientes antes que el rival.",
+  "Detectives exprés: resolver un misterio con pistas repartidas entre los jugadores.",
+  "Subasta loca: pujar con monedas limitadas por objetos que valen puntos secretos.",
+  "Laberinto cambiante: un tablero donde las paredes se mueven cada turno.",
+  "Memoria de monstruos: recordar la posición de cartas boca abajo para formar parejas y atacar.",
+  "Duelo de cartas rápido: un juego de cartas para dos en el que gana quien se queda antes sin cartas combinando colores y números.",
+  "Dados y riesgo: los jugadores tiran dados y deciden si plantarse o seguir arriesgando sus puntos.",
+  "Palabras contrarreloj: con un reloj de arena, hay que adivinar palabras a partir de pistas de tu equipo.",
+  "Mini juego de faroles: cada jugador tiene un rol oculto y hay que descubrir quién miente en pocas rondas.",
+  "Construye la torre: los jugadores colocan piezas por turnos y pierde quien la derribe.",
+  "Bingo de reflejos: se descubren cartas y gana quien antes señale la pareja coincidente.",
+  "Mini mazmorra: un juego cooperativo en el que el grupo intenta escapar de una mazmorra en diez turnos.",
+  "Patrones con fichas: cada jugador tiene que reproducir un patrón con sus fichas antes que el resto.",
+  "Trivial exprés: preguntas rápidas por categorías y gana el primero que llega a cinco aciertos.",
+  "Subasta relámpago: los jugadores pujan por cartas con valores ocultos durante pocas rondas."
+ ],
+ "ideas": [
+  {
+   "name": "Relevo de Dados",
+   "desc": "dos equipos se pasan un tablero compartido y compiten por construir la ruta más larga con fichas de colores antes de que acabe el reloj de arena.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cazafantasmas Express",
+   "desc": "los jugadores cooperan para atrapar fantasmas en una mansión de cartas que se reordena cada turno.",
+   "grupo": "A"
+  },
+  {
+   "name": "Mercado Relámpago",
+   "desc": "cada jugador compra y vende mercancías a toda prisa en un mercado que cambia de precios cada minuto.",
+   "grupo": "A"
+  },
+  {
+   "name": "Torre de Palabras",
+   "desc": "se apilan fichas con letras formando palabras sin que la torre se caiga, y gana quien coloca la última ficha.",
+   "grupo": "A"
+  },
+  {
+   "name": "Isla Menguante",
+   "desc": "los jugadores intentan escapar de una isla que se hunde casilla a casilla, decidiendo en secreto a quién ayudar y a quién abandonar.",
+   "grupo": "A"
+  },
+  {
+   "name": "Plegado",
+   "desc": "el tablero es una hoja grande de papel donde cada turno se dobla una vez, reduciendo el espacio de juego hasta que el último pliegue imposible cierra la partida en unos diez minutos.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Tiempo prestado",
+   "desc": "cada jugador tiene diez minutos de reloj de ajedrez que gasta para pujar, pensar y negociar, y quien se queda sin tiempo queda eliminado, así que el tiempo es la moneda del juego.",
+   "grupo": "B15"
+  },
+  {
+   "name": "La canción manda",
+   "desc": "una canción de unos diez minutos marca la partida y solo se puede actuar durante los estribillos, de modo que el ritmo de la música decide cuándo se juega y cuándo se espera.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Bolsillos",
+   "desc": "sin tablero ni cartas, cada jugador coloca objetos que lleva encima para reclamar territorio sobre la mesa, y la partida dura lo que tarda en agotarse lo que tienen en los bolsillos.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Deshielo",
+   "desc": "un cubo de hielo en un plato hace de reloj cooperativo, y el grupo debe resolver un puzle de piezas antes de que el agua alcance una marca, con duración aproximada y tensión visible.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Banco de tiempo",
+   "desc": "cada jugador tiene un cronómetro propio con 2 o 3 minutos que solo corre en su turno, y la partida acaba cuando a alguien se le agota.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Lonja de 10 minutos",
+   "desc": "se subastan cartas con precio descendente y gana quien grita primero, de modo que se decide a toda velocidad en rondas de un minuto.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Folio que se encoge",
+   "desc": "se juega sobre un folio con fichas y cada ronda se dobla una parte, eliminando lo que quede en la zona plegada.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Cajas sonoras",
+   "desc": "cada equipo recibe cajas de cerillas con objetos dentro y debe ordenarlas de sonido más grave a más agudo solo agitándolas.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Regla oculta con baraja",
+   "desc": "un jugador inventa en secreto una regla para ordenar cartas y los demás la descubren probando jugadas que él acepta o rechaza.",
+   "grupo": "B16"
+  }
+ ]
+}

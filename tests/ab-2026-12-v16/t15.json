@@ -1,0 +1,112 @@
+{
+ "title": "una forma de que los estudiantes lleguen puntuales a clase de 8",
+ "typical": [
+  "Puntos por puntualidad: se canjean por apuntes o un café en el campus.",
+  "Llegada con música: el profesor empieza con una canción corta para que todos entren.",
+  "Lista de sorteo: los que llegan a tiempo entran en un sorteo semanal.",
+  "Quiz de cinco minutos: se hace al inicio y solo cuenta si llegas a tiempo.",
+  "Pizarra de compañeros: tablón con las horas de llegada de cada grupo.",
+  "Cafetería temprana: abre 20 minutos antes y ofrece descuento a quien llega a las 8.",
+  "Clase con mapa: el primer día se marca el recorrido hasta el aula.",
+  "Compromiso de grupo: si todos llegan a tiempo durante un mes, se organiza una salida.",
+  "Alarma compartida: aviso en el chat del grupo recordando la hora de salir.",
+  "Horario flexible: primera hora más suave con una hora de práctica al final de la tarde.",
+  "Desayuno gratis puntual: ofrecer café y bollería a quienes lleguen antes de la hora.",
+  "Puntos por asistencia: sumar créditos canjeables por cada llegada puntual.",
+  "Alarmas inteligentes: una app que calcula la hora de salida según el tráfico y el transporte.",
+  "Grupos de compañeros: parejas o equipos que se despiertan y se acompañan de camino a clase.",
+  "Clase interactiva al inicio: empezar con una actividad corta que dé ventaja a quien llega a tiempo.",
+  "Transporte lanzadera: un autobús extra o ruta compartida que llegue justo antes de las 8.",
+  "Ranking de puntualidad: una clasificación amistosa por grupos con premios simbólicos.",
+  "Cuenta atrás visible: un reloj grande en la entrada que anime a llegar a tiempo.",
+  "Notificaciones motivadoras: mensajes cortos y con humor la noche anterior y a la mañana siguiente.",
+  "Horario flexible primeros minutos: dedicar los primeros minutos a avisos para que el material importante no se pierda.",
+  "Puntos por puntualidad: los alumnos que llegan a tiempo suman puntos que cuentan en la nota.",
+  "Cuestionario de inicio: un pequeño test puntuable en los primeros cinco minutos de clase.",
+  "Desayuno gratis: ofrecer café o algo de comer en el aula a quienes llegan puntuales.",
+  "Contenido clave al principio: explicar lo más importante o dar pistas del examen al inicio de la clase.",
+  "Puerta cerrada: no dejar entrar pasados unos minutos del inicio para crear el hábito de llegar a tiempo.",
+  "Recordatorios en el móvil: avisos automáticos la noche antes y por la mañana.",
+  "Coordinación con transporte: ajustar horarios de autobús o lanzadera para que lleguen con margen.",
+  "Retos de clase: si toda la clase llega puntual durante un mes, recibe un premio común.",
+  "Empezar con algo atractivo: abrir la clase con un vídeo, juego o dinámica que no quieran perderse.",
+  "Retrasar a las 8: 30: mover el horario de inicio un poco más tarde para que sea más realista."
+ ],
+ "ideas": [
+  {
+   "name": "Desayuno para Madrugadores",
+   "desc": "ofrecer café y bollería gratis en la cafetería a quienes lleguen antes de las 8 para motivar a levantarse a tiempo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Puntos de Puntualidad",
+   "desc": "un sistema donde llegar a tiempo suma puntos que se canjean por premios o ventajas académicas.",
+   "grupo": "A"
+  },
+  {
+   "name": "Alarma en Grupo",
+   "desc": "una app que despierta a los compañeros de un mismo grupo a la vez y avisa si alguien aún no ha salido de casa.",
+   "grupo": "A"
+  },
+  {
+   "name": "Primera Clase Interesante",
+   "desc": "empezar siempre la sesión de las 8 con una actividad breve y divertida que merezca la pena no perderse.",
+   "grupo": "A"
+  },
+  {
+   "name": "Lista de Pasillo",
+   "desc": "una pizarra a la entrada donde se anota quién ha llegado puntual y se premia la racha semanal de cada grupo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Pedibús universitario",
+   "desc": "grupos de estudiantes salen a una hora fija desde una parada de metro o tren con un guía voluntario, de modo que llegar a tiempo es seguir al grupo y no depender de la fuerza de voluntad.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Portero cordial",
+   "desc": "el profesor espera en la puerta a las 7:55 y saluda por su nombre a cada alumno que entra, creando un coste social suave por entrar tarde y pasar sin ser saludado.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Semáforo de la entrada",
+   "desc": "una pantalla en la parada o en el acceso del campus muestra en verde, ámbar o rojo cuántos minutos quedan para las 8, para que cada uno vea desde lejos si le toca correr.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Despertador en cadena",
+   "desc": "grupos de tres se llaman por turnos cada mañana, de modo que cada uno despierta a otro y a la vez es despertado, y fallar significa dejar colgado a un compañero.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cliffhanger de ayer",
+   "desc": "cada clase termina con una pregunta o un misterio que solo se resuelve en los primeros minutos de la siguiente a las 8, dando una razón narrativa para no llegar tarde.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Equipos de arranque",
+   "desc": "grupos fijos de cuatro reciben a las 8:00 una pieza de un rompecabezas y solo lo resuelven si están presentes los cuatro, con nota de grupo.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Compañero despertador",
+   "desc": "cada estudiante tiene una pareja asignada que le llama a las 7:15 y a la que él llama otros días, con un registro semanal compartido.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Pedibus universitario",
+   "desc": "un estudiante de cursos superiores sale a una hora fija de la estación más cercana y guía a pie al grupo hasta la facultad.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Plazo a las 8",
+   "desc": "00 en mano: las entregas de la asignatura se cierran a las 8:00 en el aula y en papel, en lugar de a medianoche en la plataforma.",
+   "grupo": "B16"
+  },
+  {
+   "name": "Termómetro de llegada",
+   "desc": "una pantalla en la puerta muestra el porcentaje de la clase presente a las 8:00 de cada día junto al récord histórico del grupo.",
+   "grupo": "B16"
+  }
+ ]
+}

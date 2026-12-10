@@ -1,0 +1,5 @@
+Subasta semanal: cada semana las tareas se subastan con fichas iguales para todos y cada uno puja por las que menos le molestan, así la app descubre quién aguanta mejor cada cosa.
+Termómetro de casa: cada día un toque anónimo (verde o rojo) sobre cómo ves el piso, y la app solo reparte tareas cuando la media baja, sin calendario fijo.
+Deuda en minutos: un cronómetro mide lo que dura cada tarea de verdad y la app compensa en minutos acumulados, no en tareas, porque sacar la basura no equivale a limpiar el baño.
+Parejas rotatorias: cada semana la app empareja a dos compañeros distintos para hacer una tarea juntos, de modo que nadie limpia solo y se reparte conversación además de trabajo.
+Umbrales declarados: al entrar cada uno marca su tolerancia (platos hasta 24 h, baño cada 10 días) y la app solo avisa cuando se supera el umbral del más exigente.
