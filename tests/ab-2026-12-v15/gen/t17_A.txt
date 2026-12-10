@@ -1,0 +1,5 @@
+Zonas por Volumen: dividir la biblioteca en áreas de silencio total, susurro y conversación para que cada persona elija su sitio.
+Alfombras y Paneles: instalar alfombras, cortinas y paneles acústicos que absorban el sonido y amortigüen pasos y voces.
+Semáforo del Ruido: un indicador luminoso que cambia de verde a rojo según el nivel de sonido de la sala y avisa cuando se pasa.
+Cabinas de Estudio en Grupo: salas pequeñas insonorizadas reservables para trabajar en equipo sin molestar a los demás.
+Auriculares de Préstamo: la biblioteca presta auriculares con cancelación de ruido para quienes necesitan concentrarse en medio del bullicio.

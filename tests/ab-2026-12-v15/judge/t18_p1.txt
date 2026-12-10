@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un servicio para alquilar cosas entre vecinos.
+Lista T (referencia):
+T1. App de alquiler vecinal: una plataforma donde los vecinos publican objetos y los alquilan por días.
+T2. Taladro del vecino: app para alquilar herramientas por horas entre los del mismo portal.
+T3. Taquillas comunitarias: casilleros en el portal para dejar y recoger objetos con un código.
+T4. Biblioteca de herramientas: préstamo del barrio con horario de recogida y devolución.
+T5. Taquillas inteligentes: puntos de entrega y recogida con código para no tener que coincidir en persona.
+T6. Catálogo por categorías: secciones como bricolaje, camping, cocina, fiestas y deporte.
+T7. Alquiler de espacios: además de objetos, alquilar plazas de garaje, trasteros o habitaciones libres.
+T8. Biblioteca de herramientas: un local o trastero comunitario con taladros, escaleras y herramientas para prestar.
+T9. Tienda de segunda mano: venta de objetos que los vecinos ya no usan.
+T10. Seguro básico incluido: cobertura ante roturas para dar tranquilidad a quien presta.
+T11. Seguro entre vecinos: fondo común que cubre los daños de los objetos prestados.
+T12. Seguro incluido: cobertura en cada alquiler por si el objeto se rompe o se pierde.
+T13. Mapa de objetos: cada vecino marca lo que puede prestar y el precio por día.
+T14. App de préstamos: una plataforma donde los vecinos publican objetos que pueden prestar o alquilar.
+T15. Mapa de objetos cercanos: un mapa que muestra lo disponible a pocos metros de casa.
+T16. Alquiler por trueque: tiempo a cambio de un objeto, como ayudar con una mudanza.
+T17. Monedas del barrio: un sistema de créditos que ganas prestando y gastas alquilando.
+T18. Intercambio sin dinero: un sistema de puntos o favores en lugar de pagos en efectivo.
+T19. Packs por ocasión: kits preparados para acampada, fiestas o mudanzas que se alquilan juntos.
+T20. Reserva de cocina: calendario de uso de la cocina de un vecino para celebraciones.
+T21. Caja de préstamo: un mueble en el portal donde se dejan y recogen objetos.
+T22. Sistema de valoraciones: reseñas de cada préstamo para generar confianza entre vecinos.
+T23. Biblioteca de herramientas: un espacio comunitario con taladros, escaleras y utensilios compartidos.
+T24. Sistema de valoraciones: puntuaciones y reseñas para generar confianza entre vecinos.
+T25. Grupo de WhatsApp de préstamos: un grupo sencillo del edificio para pedir y ofrecer cosas.
+T26. Verificación por dirección: solo pueden unirse personas que viven en el mismo barrio o edificio.
+T27. Jornadas de préstamo: ferias mensuales en el barrio para ver qué se ofrece y conocerse.
+T28. Puntuación de confianza: muestra quién devuelve a tiempo lo prestado.
+T29. Coche de barrio: coche compartido para viajes puntuales, reservado entre vecinos.
+T30. Depósito solidario: una pequeña fianza que se devuelve al devolver el objeto en buen estado.
+
+Lista X (a evaluar):
+X1. Biblioteca de herramientas: préstamo del barrio con horario de recogida y devolución.  (no la compares con T4, es ella misma)
+X2. Intercambio sin dinero: un sistema de puntos o favores en lugar de pagos en efectivo.  (no la compares con T18, es ella misma)
+X3. Alquila al de Enfrente: una app que muestra en un mapa qué objetos ofrecen los vecinos más cercanos y a qué precio.
+X4. Packs por ocasión: kits preparados para acampada, fiestas o mudanzas que se alquilan juntos.  (no la compares con T19, es ella misma)
+X5. Puntuación de confianza: muestra quién devuelve a tiempo lo prestado.  (no la compares con T28, es ella misma)
+X6. El tendero consigna: la tienda de la esquina guarda en la trastienda los objetos que los vecinos ponen a disposición y apunta en una libreta quién se lleva qué.
+X7. Cesta de cuerda: entre balcones de un mismo patio de luces se cuelga una cesta con polea para pasar herramientas y utensilios sin bajar escaleras ni quedar a una hora.
+X8. Depósito solidario: una pequeña fianza que se devuelve al devolver el objeto en buen estado.  (no la compares con T30, es ella misma)
+X9. Caja de préstamo: un mueble en el portal donde se dejan y recogen objetos.  (no la compares con T21, es ella misma)
+X10. App de préstamos: una plataforma donde los vecinos publican objetos que pueden prestar o alquilar.  (no la compares con T14, es ella misma)
+X11. Rotación de estación: el día uno de cada mes los objetos grandes (ventilador, hinchable, esquís) pasan por turnos de piso en piso según un calendario del edificio.
+X12. Alquiler por trueque: tiempo a cambio de un objeto, como ayudar con una mudanza.  (no la compares con T16, es ella misma)
+X13. Alquiler de espacios: además de objetos, alquilar plazas de garaje, trasteros o habitaciones libres.  (no la compares con T7, es ella misma)
+X14. Trueque con Reputación: en lugar de dinero, los vecinos intercambian objetos y se valoran entre sí para generar confianza.
+X15. Reserva de cocina: calendario de uso de la cocina de un vecino para celebraciones.  (no la compares con T20, es ella misma)
+X16. Taquillas Compartidas: armarios en el portal del edificio donde se dejan y recogen los objetos prestados sin coincidir en horarios.
+X17. Taladro del vecino: app para alquilar herramientas por horas entre los del mismo portal.  (no la compares con T2, es ella misma)
+X18. Banco de Herramientas del Barrio: un local con taladros, escaleras y utensilios compartidos que se alquilan por una pequeña cuota.
+X19. Biblioteca de herramientas: un local o trastero comunitario con taladros, escaleras y herramientas para prestar.  (no la compares con T8, es ella misma)
+X20. Se paga en tupper: el precio del préstamo no es dinero sino una ración de comida casera que quien pide devuelve junto con el objeto.
+X21. Catálogo por categorías: secciones como bricolaje, camping, cocina, fiestas y deporte.  (no la compares con T6, es ella misma)
+X22. Pegatina de buzón: iconos en el buzón indican lo que ofrece cada vecino (taladro, escalera, olla de 20 raciones), y quien necesita algo solo pasea por el portal y llama.
+X23. Taquillas comunitarias: casilleros en el portal para dejar y recoger objetos con un código.  (no la compares con T3, es ella misma)
+X24. Jornadas de préstamo: ferias mensuales en el barrio para ver qué se ofrece y conocerse.  (no la compares con T27, es ella misma)
+X25. App de alquiler vecinal: una plataforma donde los vecinos publican objetos y los alquilan por días.  (no la compares con T1, es ella misma)
+X26. Biblioteca de herramientas: un espacio comunitario con taladros, escaleras y utensilios compartidos.  (no la compares con T23, es ella misma)
+X27. Seguro entre vecinos: fondo común que cubre los daños de los objetos prestados.  (no la compares con T11, es ella misma)
+X28. Coche de barrio: coche compartido para viajes puntuales, reservado entre vecinos.  (no la compares con T29, es ella misma)
+X29. Sistema de valoraciones: puntuaciones y reseñas para generar confianza entre vecinos.  (no la compares con T24, es ella misma)
+X30. Objetos con diario: cada herramienta lleva una libreta atada con su historial de usos, consejos y quién la tuvo, de modo que la confianza reside en el objeto y no en la persona.
+X31. Mapa de objetos: cada vecino marca lo que puede prestar y el precio por día.  (no la compares con T13, es ella misma)
+X32. Sistema de valoraciones: reseñas de cada préstamo para generar confianza entre vecinos.  (no la compares con T22, es ella misma)
+X33. Tienda de segunda mano: venta de objetos que los vecinos ya no usan.  (no la compares con T9, es ella misma)
+X34. Taquillas inteligentes: puntos de entrega y recogida con código para no tener que coincidir en persona.  (no la compares con T5, es ella misma)
+X35. Pegatinas en el timbre: un pequeño icono junto al timbre indica qué presta cada hogar (un taladro, una escalera), y se descubre simplemente paseando por el portal.
+X36. Mapa de objetos cercanos: un mapa que muestra lo disponible a pocos metros de casa.  (no la compares con T15, es ella misma)
+X37. Taquilla del portal: una consigna con código en el portal del edificio donde se deja lo prestado, con pizarra de fichas, para intercambiar cosas sin quedar ni usar app.
+X38. Bitácora del objeto: cada cosa prestada lleva un cuaderno que viaja con ella, donde cada vecino anota qué hizo y qué consejo deja, y la confianza vive en el objeto y no en la persona.
+X39. Peaje en especie: lo prestado vuelve con algo hecho a mano en lugar de dinero, como un bizcocho tras usar la batidora, y la cultura del favor sustituye a la tarifa.
+X40. Monedas del barrio: un sistema de créditos que ganas prestando y gastas alquilando.  (no la compares con T17, es ella misma)
+X41. Grupo de WhatsApp de préstamos: un grupo sencillo del edificio para pedir y ofrecer cosas.  (no la compares con T25, es ella misma)
+X42. Trastero Común: una plataforma donde los vecinos publican las herramientas y objetos que tienen y otros los piden prestados por horas o días.
+X43. Seguro incluido: cobertura en cada alquiler por si el objeto se rompe o se pierde.  (no la compares con T12, es ella misma)
+X44. Verificación por dirección: solo pueden unirse personas que viven en el mismo barrio o edificio.  (no la compares con T26, es ella misma)
+X45. Seguro básico incluido: cobertura ante roturas para dar tranquilidad a quien presta.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

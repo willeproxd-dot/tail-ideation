@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un evento para que los vecinos de un barrio se conozcan.
+Lista T (referencia):
+T1. Ruta por los portales: un recorrido en el que algunos vecinos abren su casa o su patio y cuentan su historia.
+T2. Yincana de barrio: equipos por calles que resuelven pistas sobre la historia local.
+T3. Mapa humano: cada vecino marca en un mural su casa y una habilidad que puede ofrecer.
+T4. Mesa de vecinos: mesas largas en la calle donde cada uno trae un plato para compartir.
+T5. Torneo de juegos: competiciones de petanca, ajedrez y juegos de mesa para todas las edades.
+T6. Huerto comunitario: una jornada para plantar y cuidar un huerto compartido en un solar.
+T7. Comida popular: una mesa larga en la calle donde cada vecino trae un plato para compartir.
+T8. Huerto colectivo: un día de siembra y cosecha con quien se acerque.
+T9. Torneo de barrio: torneo de juegos de mesa en el bar de la esquina.
+T10. Cine al aire libre: una proyección en la plaza con palomitas y mantas para todos.
+T11. Cine al aire libre: proyección de películas en una pared o plaza, votada por el barrio.
+T12. Cena de portal: una mesa larga en la calle donde cada vecino trae un plato para compartir.
+T13. Mercadillo de intercambio: los vecinos cambian ropa, libros y objetos que ya no usan.
+T14. Taller de arreglos: vecinos que reparan juntos bicis, electrodomésticos y ropa.
+T15. Cine de verano en la plaza: proyección al aire libre con sillas que trae cada uno.
+T16. Fiesta de bienvenida: una celebración para los nuevos vecinos con presentaciones y música en directo.
+T17. Mural colectivo: pintar entre todos una pared del barrio con ideas aportadas por los vecinos.
+T18. Paseo de puertas abiertas: los vecinos enseñan sus casas o patios durante una tarde.
+T19. Ruta fotográfica: un paseo por el barrio donde se descubren rincones y se comparten historias.
+T20. Concierto de balcones: músicos del barrio tocan desde sus balcones mientras los vecinos escuchan en la calle.
+T21. Mercadillo de intercambio: un día para cambiar ropa, libros y juguetes que ya no se usan.
+T22. Gymkana de barrio: equipos mixtos que recorren el barrio resolviendo pruebas en comercios y rincones.
+T23. Torneo de juegos de mesa: una tarde en la plaza con mesas de juegos mezclando edades y vecinos.
+T24. Huerto comunitario: una jornada para montar y plantar un huerto que luego cuidan entre todos.
+T25. Biblioteca de calle: intercambio de libros y objetos que se dejan en una caja compartida.
+T26. Fiesta de bienvenida a nuevos vecinos: un encuentro trimestral para presentar a quienes acaban de llegar al barrio.
+T27. Taller de oficios: vecinos que enseñan lo que saben, como cocina, costura o bricolaje.
+T28. Taller de habilidades: vecinos que enseñan a otros algo que saben hacer, como cocinar, coser o reparar bicis.
+T29. Concurso de postres: una competición amistosa de recetas del barrio con jurado improvisado.
+T30. Bingo de barrio: juego con premios donados por tiendas locales y vecinos.
+
+Lista X (a evaluar):
+X1. Cuéntame tu Calle: una tarde donde los más mayores explican la historia del barrio y los jóvenes la graban en vídeo.
+X2. Yincana de barrio: equipos por calles que resuelven pistas sobre la historia local.  (no la compares con T2, es ella misma)
+X3. Bingo de barrio: juego con premios donados por tiendas locales y vecinos.  (no la compares con T30, es ella misma)
+X4. Gymkana de barrio: equipos mixtos que recorren el barrio resolviendo pruebas en comercios y rincones.  (no la compares con T22, es ella misma)
+X5. Huerto colectivo: un día de siembra y cosecha con quien se acerque.  (no la compares con T8, es ella misma)
+X6. Gymkana del Barrio: un juego de pistas por comercios y rincones del barrio donde se forman equipos de vecinos mezclados.
+X7. Cena de Portales: cada vecino cocina un plato y se montan mesas largas en la calle cortada para cenar todos juntos.
+X8. Pasaporte de portales: durante una tarde cada portal, patio o azotea abre con una pequeña sorpresa y los vecinos recorren el barrio con un pasaporte que sella cada comunidad.
+X9. Paseo de puertas abiertas: los vecinos enseñan sus casas o patios durante una tarde.  (no la compares con T18, es ella misma)
+X10. Mesa de vecinos: mesas largas en la calle donde cada uno trae un plato para compartir.  (no la compares con T4, es ella misma)
+X11. Hora de las sillas: una tarde al mes todos sacan una silla a la acera durante una hora, sin programa ni organizador.
+X12. Mercadillo de intercambio: un día para cambiar ropa, libros y juguetes que ya no se usan.  (no la compares con T21, es ella misma)
+X13. Cine al aire libre: proyección de películas en una pared o plaza, votada por el barrio.  (no la compares con T11, es ella misma)
+X14. Ruta fotográfica: un paseo por el barrio donde se descubren rincones y se comparten historias.  (no la compares con T19, es ella misma)
+X15. Torneo de juegos: competiciones de petanca, ajedrez y juegos de mesa para todas las edades.  (no la compares con T5, es ella misma)
+X16. Torneo de barrio: torneo de juegos de mesa en el bar de la esquina.  (no la compares con T9, es ella misma)
+X17. Mural colectivo: pintar entre todos una pared del barrio con ideas aportadas por los vecinos.  (no la compares con T17, es ella misma)
+X18. Taller de arreglos: vecinos que reparan juntos bicis, electrodomésticos y ropa.  (no la compares con T14, es ella misma)
+X19. Huerto comunitario: una jornada para montar y plantar un huerto que luego cuidan entre todos.  (no la compares con T24, es ella misma)
+X20. Apagón con velas: una hora de la noche en que se apagan las luces de portales y plaza, y los vecinos salen con sillas y velas a charlar sin pantallas.
+X21. Concurso de postres: una competición amistosa de recetas del barrio con jurado improvisado.  (no la compares con T29, es ella misma)
+X22. Concierto de Balcones: los vecinos con instrumentos tocan desde sus balcones mientras el resto escucha en la calle.
+X23. Radio del telefonillo: durante una tarde, una voz voluntaria llama a los telefonillos para contar un cuento o poner una canción.
+X24. Cartero inverso: cada vecino que se apunta recibe en su buzón una nota, dibujo o receta de otro sorteado, y la fiesta es el encuentro entre remitentes y destinatarios.
+X25. Cine al aire libre: una proyección en la plaza con palomitas y mantas para todos.  (no la compares con T10, es ella misma)
+X26. Fiesta de bienvenida: una celebración para los nuevos vecinos con presentaciones y música en directo.  (no la compares con T16, es ella misma)
+X27. Mesas de una pregunta: sillas por parejas en la calle con una pregunta distinta cada diez minutos, como citas rápidas pero entre vecinos, y rotación al sonar una campana.
+X28. Biblioteca de calle: intercambio de libros y objetos que se dejan en una caja compartida.  (no la compares con T25, es ella misma)
+X29. Cena de portal a ciegas: cada escalera cocina un plato que se sirve en otra escalera sin decir quién lo ha hecho, y se adivina al final.
+X30. Taller de oficios: vecinos que enseñan lo que saben, como cocina, costura o bricolaje.  (no la compares con T27, es ella misma)
+X31. Cine de verano en la plaza: proyección al aire libre con sillas que trae cada uno.  (no la compares con T15, es ella misma)
+X32. Fiesta de bienvenida a nuevos vecinos: un encuentro trimestral para presentar a quienes acaban de llegar al barrio.  (no la compares con T26, es ella misma)
+X33. Museo de portal: cada vecino expone en su portal un objeto de su vida con su historia, y el barrio lo recorre como una ruta.
+X34. Concierto de balcones: músicos del barrio tocan desde sus balcones mientras los vecinos escuchan en la calle.  (no la compares con T20, es ella misma)
+X35. Mercadillo del Trastero: los vecinos sacan objetos que ya no usan para intercambiarlos o regalarlos en la plaza.
+X36. Mapa humano: cada vecino marca en un mural su casa y una habilidad que puede ofrecer.  (no la compares con T3, es ella misma)
+X37. Torneo de juegos de mesa: una tarde en la plaza con mesas de juegos mezclando edades y vecinos.  (no la compares con T23, es ella misma)
+X38. Ruta por los portales: un recorrido en el que algunos vecinos abren su casa o su patio y cuentan su historia.  (no la compares con T1, es ella misma)
+X39. Mercadillo de intercambio: los vecinos cambian ropa, libros y objetos que ya no usan.  (no la compares con T13, es ella misma)
+X40. Taller de habilidades: vecinos que enseñan a otros algo que saben hacer, como cocinar, coser o reparar bicis.  (no la compares con T28, es ella misma)
+X41. Ventanas con oficio: cada vecino pega en su ventana un cartel de "sé hacer..." y un paseo permite pedir o ofrecer ayuda.
+X42. Huerto comunitario: una jornada para plantar y cuidar un huerto compartido en un solar.  (no la compares con T6, es ella misma)
+X43. Mapa de recuerdos: un plano gigante del barrio en la plaza donde la gente clava chinchetas y cuenta anécdotas o enseña fotos antiguas de cada esquina.
+X44. Comida popular: una mesa larga en la calle donde cada vecino trae un plato para compartir.  (no la compares con T7, es ella misma)
+X45. Cena de portal: una mesa larga en la calle donde cada vecino trae un plato para compartir.  (no la compares con T12, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

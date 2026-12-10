@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una campaña para que la gente recicle pilas.
+Lista T (referencia):
+T1. Contenedores en sitios cotidianos: poner puntos de recogida de pilas en supermercados, escuelas y portales.
+T2. Pilas en el móvil: aviso de la app cuando el usuario tira pilas y dónde llevarlas.
+T3. Taller educativo: charlas en escuelas con experimentos sobre el daño de las pilas.
+T4. Sorteo entre vecinos: quien entregue pilas en el punto de recogida entra en un sorteo.
+T5. Bote de pilas para casa: regalar un pequeño recipiente para acumular pilas usadas y llevarlas luego al punto limpio.
+T6. Alianza con comercios: puntos de recogida en tiendas de electrónica, kioscos y farmacias.
+T7. Máquinas de reciclaje con recompensa: máquinas que aceptan pilas y devuelven puntos o vales.
+T8. Pila por premio: cada cierto número de pilas recicladas se canjea por un descuento o un pequeño regalo.
+T9. Recogida móvil: un camión que pasa por los barrios cada mes para recoger pilas.
+T10. Pilas por plantas: intercambiar una bolsa de pilas por una planta o semillas.
+T11. Canje por plantas: cada diez pilas entregadas se regala una semilla o una planta.
+T12. Campaña de datos impactantes: carteles que muestran cuántos litros de agua contamina una sola pila.
+T13. Concurso entre colegios: el aula que más pilas recoja gana una excursión.
+T14. Pilas por puntos: canjear pilas usadas por puntos o descuentos en tiendas colaboradoras.
+T15. Redes sociales y retos: un desafío viral donde la gente sube fotos al depositar pilas.
+T16. Bolsa en el portal: una bolsa colgada en la puerta del ascensor para juntar pilas del hogar.
+T17. Mapa de puntos de recogida: una app o web que muestra el contenedor de pilas más cercano.
+T18. Recogida a domicilio: un servicio que recoge las pilas acumuladas en casa a cambio de un pequeño premio.
+T19. Influencers y redes: retos en redes sociales donde la gente muestra cómo recicla sus pilas.
+T20. Maletín en la oficina: caja de pilas en cada planta con recordatorio mensual.
+T21. Contenedor en la panadería: pilas usadas a cambio de un descuento en el pan.
+T22. Contenedores llamativos: recipientes con diseños originales en supermercados, escuelas y oficinas.
+T23. Concurso entre colegios: una competición para ver qué centro recoge más pilas en un mes.
+T24. Competición entre colegios: los centros compiten por recoger más pilas y el ganador recibe un premio.
+T25. Recogida puerta a puerta: un día al mes se recogen las pilas casa por casa junto con otros residuos.
+T26. Mensaje en el envase: incluir en los paquetes de pilas nuevas un recordatorio y dónde reciclarlas.
+T27. Mapa interactivo: una web que muestra dónde está el contenedor de pilas más cercano.
+T28. Bote en la farmacia: mensaje visual con el número de personas que ya participan.
+T29. Cadena de imágenes: cada persona publica en redes dónde ha llevado sus pilas.
+T30. Mensaje de impacto: carteles que explican cuánta agua contamina una sola pila.
+
+Lista X (a evaluar):
+X1. Sorteo entre vecinos: quien entregue pilas en el punto de recogida entra en un sorteo.  (no la compares con T4, es ella misma)
+X2. Recogida a domicilio: un servicio que recoge las pilas acumuladas en casa a cambio de un pequeño premio.  (no la compares con T18, es ella misma)
+X3. El Cajón de las Pilas: un cajón de cartón decorado que se reparte en hogares y oficinas para ir acumulando pilas usadas hasta que se llena.
+X4. Influencers y redes: retos en redes sociales donde la gente muestra cómo recicla sus pilas.  (no la compares con T19, es ella misma)
+X5. Bote en la farmacia: mensaje visual con el número de personas que ya participan.  (no la compares con T28, es ella misma)
+X6. Inspección de abuelo: los nietos reciben una cartilla para revisar mandos, relojes y juguetes de casa de los abuelos y sacar las pilas viejas, convirtiendo la visita familiar en una misión.
+X7. El cartero se las lleva: un sobre prepago y rígido que se deja lleno de pilas gastadas en el buzón y que recoge el cartero en su ruta habitual, sin desplazarse a ningún punto limpio.
+X8. Mensaje de impacto: carteles que explican cuánta agua contamina una sola pila.  (no la compares con T30, es ella misma)
+X9. Contenedor en la panadería: pilas usadas a cambio de un descuento en el pan.  (no la compares con T21, es ella misma)
+X10. Pilas por puntos: canjear pilas usadas por puntos o descuentos en tiendas colaboradoras.  (no la compares con T14, es ella misma)
+X11. Guardián de la escalera: un bote junto a los buzones que cada semana cuida un vecino distinto, como un turno de basura, y que ese vecino lleva al punto limpio cuando se llena.
+X12. Bolsa en el portal: una bolsa colgada en la puerta del ascensor para juntar pilas del hogar.  (no la compares con T16, es ella misma)
+X13. Máquinas de reciclaje con recompensa: máquinas que aceptan pilas y devuelven puntos o vales.  (no la compares con T7, es ella misma)
+X14. Pila Muerta Busca Hogar: campaña en redes con humor que muestra a las pilas usadas como mascotas abandonadas que necesitan ser "adoptadas" por un punto limpio.
+X15. Maletín en la oficina: caja de pilas en cada planta con recordatorio mensual.  (no la compares con T20, es ella misma)
+X16. Recogida a Domicilio: la gente pega una pegatina en el buzón y un voluntario o el cartero pasa a recoger las pilas acumuladas una vez al mes.
+X17. Pilas en el móvil: aviso de la app cuando el usuario tira pilas y dónde llevarlas.  (no la compares con T2, es ella misma)
+X18. Reto entre Colegios: competición entre colegios del barrio para ver cuál recoge más pilas en un mes, con un trofeo itinerante.
+X19. Pila por premio: cada cierto número de pilas recicladas se canjea por un descuento o un pequeño regalo.  (no la compares con T8, es ella misma)
+X20. Pilas de botón, peligro en casa: campaña de seguridad infantil con pediatras y farmacias que presenta la pila de botón como un riesgo para bebés y pide retirarla, de modo que el reciclaje llega como consecuencia del miedo y no del medio ambiente.
+X21. Alianza con comercios: puntos de recogida en tiendas de electrónica, kioscos y farmacias.  (no la compares con T6, es ella misma)
+X22. Cinta de gastada: se regala una pegatina roja que se pega en cada pila agotada al sacarla del mando, para que nunca vuelva al cajón mezclada con las buenas y se vea qué toca llevar.
+X23. Taller educativo: charlas en escuelas con experimentos sobre el daño de las pilas.  (no la compares con T3, es ella misma)
+X24. Mapa interactivo: una web que muestra dónde está el contenedor de pilas más cercano.  (no la compares con T27, es ella misma)
+X25. Contenedores en sitios cotidianos: poner puntos de recogida de pilas en supermercados, escuelas y portales.  (no la compares con T1, es ella misma)
+X26. Concurso entre colegios: una competición para ver qué centro recoge más pilas en un mes.  (no la compares con T23, es ella misma)
+X27. Canje por plantas: cada diez pilas entregadas se regala una semilla o una planta.  (no la compares con T11, es ella misma)
+X28. Cadena de imágenes: cada persona publica en redes dónde ha llevado sus pilas.  (no la compares con T29, es ella misma)
+X29. Competición entre colegios: los centros compiten por recoger más pilas y el ganador recibe un premio.  (no la compares con T24, es ella misma)
+X30. Esquelas: cada contenedor lleva una esquela con la fecha de defunción de las pilas que recibe y el vecino firma un pésame divertido, convirtiendo la entrega en un pequeño funeral de barrio.
+X31. Concurso entre colegios: el aula que más pilas recoja gana una excursión.  (no la compares con T13, es ella misma)
+X32. Contenedores llamativos: recipientes con diseños originales en supermercados, escuelas y oficinas.  (no la compares con T22, es ella misma)
+X33. Recogida móvil: un camión que pasa por los barrios cada mes para recoger pilas.  (no la compares con T9, es ella misma)
+X34. Bote de pilas para casa: regalar un pequeño recipiente para acumular pilas usadas y llevarlas luego al punto limpio.  (no la compares con T5, es ella misma)
+X35. Probador de pilas en la ferretería: el comercio mide gratis con un voltímetro las pilas dudosas del cajón, devuelve las que aún sirven y se queda con las agotadas, de modo que el cliente ahorra y recicla en el mismo trámite.
+X36. Redes sociales y retos: un desafío viral donde la gente sube fotos al depositar pilas.  (no la compares con T15, es ella misma)
+X37. Amnistía del cajón: un día al año se invita a vaciar el cajón de casa donde se acumulan las pilas viejas, sin preguntas ni reproches, con un punto de recogida en cada portal.
+X38. Cambio de hora: aprovechar los dos días del año en que ya cambiamos relojes para una revisión de pilas de relojes, mandos y detectores de humo, con un recordatorio y el punto de entrega en el mismo gesto.
+X39. Repartidor de vuelta: el repartidor del súper o del paquete se lleva en una bolsita las pilas gastadas al entregar el pedido, aprovechando un viaje que ya existe.
+X40. Mapa de puntos de recogida: una app o web que muestra el contenedor de pilas más cercano.  (no la compares con T17, es ella misma)
+X41. Recogida puerta a puerta: un día al mes se recogen las pilas casa por casa junto con otros residuos.  (no la compares con T25, es ella misma)
+X42. Pilas con Premio: puntos de recogida en tiendas y supermercados donde cada pila entregada da puntos canjeables por descuentos locales.
+X43. Campaña de datos impactantes: carteles que muestran cuántos litros de agua contamina una sola pila.  (no la compares con T12, es ella misma)
+X44. Mensaje en el envase: incluir en los paquetes de pilas nuevas un recordatorio y dónde reciclarlas.  (no la compares con T26, es ella misma)
+X45. Pilas por plantas: intercambiar una bolsa de pilas por una planta o semillas.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

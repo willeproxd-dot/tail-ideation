@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un juego de mesa para jugar en 10 minutos.
+Lista T (referencia):
+T1. Mini juego de faroles: cada jugador tiene un rol oculto y hay que descubrir quién miente en pocas rondas.
+T2. Duelo de palabras: cartas de letras para formar palabras y puntuar.
+T3. Calle de tiendas: cada jugador abre un puesto y vende durante tres rondas.
+T4. Tirada rápida: los jugadores colocan fichas en una cuadrícula y gana quien consigue tres seguidas.
+T5. Adivina la palabra: describir palabras con gestos y pistas contra un reloj de arena.
+T6. Subasta loca: pujar con monedas limitadas por objetos que valen puntos secretos.
+T7. Duelo de cartas rápido: un juego de cartas para dos en el que gana quien se queda antes sin cartas combinando colores y números.
+T8. Nave espacial: reparte cartas de tripulación y arregla el motor antes de que acabe el tiempo.
+T9. Bosque de setas: recoger setas con cartas y evitar las venenosas.
+T10. Cocina frenética: preparar pedidos con cartas de ingredientes antes que el rival.
+T11. Construcción de torre: cartas de piezas que se apilan sin que la torre se caiga.
+T12. Carrera de dados: los jugadores tiran dados y avanzan por un tablero corto con trampas y atajos.
+T13. Dados y riesgo: los jugadores tiran dados y deciden si plantarse o seguir arriesgando sus puntos.
+T14. Pirata en alta mar: tablero pequeño con barcos que se hunden según los dados.
+T15. Bingo de reflejos: se descubren cartas y gana quien antes señale la pareja coincidente.
+T16. Pirámide de fichas: apilar fichas con equilibrio antes de que se acabe el tiempo.
+T17. Memoria de monstruos: recordar la posición de cartas boca abajo para formar parejas y atacar.
+T18. Mercado de frutas: en cada ronda se subastan cartas de fruta y se vende en diez minutos.
+T19. Conquista el mapa: un tablero pequeño donde se conquistan casillas con unidades limitadas.
+T20. Subasta relámpago: los jugadores pujan por cartas con valores ocultos durante pocas rondas.
+T21. Duelo de cartas: un juego de cartas rápido de rondas cortas donde ganas combinando poderes.
+T22. Trivial exprés: preguntas rápidas por categorías y gana el primero que llega a cinco aciertos.
+T23. Construye la torre: los jugadores colocan piezas por turnos y pierde quien la derribe.
+T24. Mini mazmorra: un juego cooperativo en el que el grupo intenta escapar de una mazmorra en diez turnos.
+T25. Asalto al tesoro: cartas de pistas que se reparten y se resuelven por turnos.
+T26. Palabras contrarreloj: con un reloj de arena, hay que adivinar palabras a partir de pistas de tu equipo.
+T27. Detectives exprés: resolver un misterio con pistas repartidas entre los jugadores.
+T28. Patrones con fichas: cada jugador tiene que reproducir un patrón con sus fichas antes que el resto.
+T29. Laberinto cambiante: un tablero donde las paredes se mueven cada turno.
+T30. Carrera de pasillo: cartas de movimiento para llegar primero a la meta.
+
+Lista X (a evaluar):
+X1. Isla Menguante: los jugadores intentan escapar de una isla que se hunde casilla a casilla, decidiendo en secreto a quién ayudar y a quién abandonar.
+X2. Duelo de palabras: cartas de letras para formar palabras y puntuar.  (no la compares con T2, es ella misma)
+X3. Carrera de pasillo: cartas de movimiento para llegar primero a la meta.  (no la compares con T30, es ella misma)
+X4. Trivial exprés: preguntas rápidas por categorías y gana el primero que llega a cinco aciertos.  (no la compares con T22, es ella misma)
+X5. Nave espacial: reparte cartas de tripulación y arregla el motor antes de que acabe el tiempo.  (no la compares con T8, es ella misma)
+X6. Mercado Relámpago: cada jugador compra y vende mercancías a toda prisa en un mercado que cambia de precios cada minuto.
+X7. Relevo de Dados: dos equipos se pasan un tablero compartido y compiten por construir la ruta más larga con fichas de colores antes de que acabe el reloj de arena.
+X8. Silencio subastado: los jugadores pujan segundos de silencio obligatorio que sufrirán los demás, y quien gana la puja decide quién calla y cuándo se pueden jugar las cartas clave.
+X9. Mercado de frutas: en cada ronda se subastan cartas de fruta y se vende en diez minutos.  (no la compares con T18, es ella misma)
+X10. Tirada rápida: los jugadores colocan fichas en una cuadrícula y gana quien consigue tres seguidas.  (no la compares con T4, es ella misma)
+X11. La canción manda: una canción de unos diez minutos marca la partida y solo se puede actuar durante los estribillos, de modo que el ritmo de la música decide cuándo se juega y cuándo se espera.
+X12. Duelo de cartas: un juego de cartas rápido de rondas cortas donde ganas combinando poderes.  (no la compares con T21, es ella misma)
+X13. Construcción de torre: cartas de piezas que se apilan sin que la torre se caiga.  (no la compares con T11, es ella misma)
+X14. Conquista el mapa: un tablero pequeño donde se conquistan casillas con unidades limitadas.  (no la compares con T19, es ella misma)
+X15. Adivina la palabra: describir palabras con gestos y pistas contra un reloj de arena.  (no la compares con T5, es ella misma)
+X16. Bosque de setas: recoger setas con cartas y evitar las venenosas.  (no la compares con T9, es ella misma)
+X17. Memoria de monstruos: recordar la posición de cartas boca abajo para formar parejas y atacar.  (no la compares con T17, es ella misma)
+X18. Pirata en alta mar: tablero pequeño con barcos que se hunden según los dados.  (no la compares con T14, es ella misma)
+X19. Mini mazmorra: un juego cooperativo en el que el grupo intenta escapar de una mazmorra en diez turnos.  (no la compares con T24, es ella misma)
+X20. Testamento exprés: cada jugador reparte su herencia de diez objetos entre los demás en secreto, y puntúa según cuánto coincide su reparto con lo que de verdad desean los otros.
+X21. Laberinto cambiante: un tablero donde las paredes se mueven cada turno.  (no la compares con T29, es ella misma)
+X22. Torre de Palabras: se apilan fichas con letras formando palabras sin que la torre se caiga, y gana quien coloca la última ficha.
+X23. Deshielo: un cubo de hielo en un plato hace de reloj cooperativo, y el grupo debe resolver un puzle de piezas antes de que el agua alcance una marca, con duración aproximada y tensión visible.
+X24. Canon de golpes: cada jugador tiene un patrón de golpes sobre la mesa y gana quien consigue encajar el suyo en el ritmo común, como un canon musical, sin hablar ni mirar.
+X25. Cocina frenética: preparar pedidos con cartas de ingredientes antes que el rival.  (no la compares con T10, es ella misma)
+X26. Pirámide de fichas: apilar fichas con equilibrio antes de que se acabe el tiempo.  (no la compares con T16, es ella misma)
+X27. Marea: un tablero de islas que la marea va hundiendo casilla a casilla cada ronda, mientras cada jugador coloca a su gente en las islas que cree que aguantarán más.
+X28. Asalto al tesoro: cartas de pistas que se reparten y se resuelven por turnos.  (no la compares con T25, es ella misma)
+X29. Plegado: el tablero es una hoja grande de papel donde cada turno se dobla una vez, reduciendo el espacio de juego hasta que el último pliegue imposible cierra la partida en unos diez minutos.
+X30. Detectives exprés: resolver un misterio con pistas repartidas entre los jugadores.  (no la compares con T27, es ella misma)
+X31. Bingo de reflejos: se descubren cartas y gana quien antes señale la pareja coincidente.  (no la compares con T15, es ella misma)
+X32. Palabras contrarreloj: con un reloj de arena, hay que adivinar palabras a partir de pistas de tu equipo.  (no la compares con T26, es ella misma)
+X33. Tiempo prestado: cada jugador tiene diez minutos de reloj de ajedrez que gasta para pujar, pensar y negociar, y quien se queda sin tiempo queda eliminado, así que el tiempo es la moneda del juego.
+X34. Subasta relámpago: los jugadores pujan por cartas con valores ocultos durante pocas rondas.  (no la compares con T20, es ella misma)
+X35. Cazafantasmas Express: los jugadores cooperan para atrapar fantasmas en una mansión de cartas que se reordena cada turno.
+X36. Calle de tiendas: cada jugador abre un puesto y vende durante tres rondas.  (no la compares con T3, es ella misma)
+X37. Construye la torre: los jugadores colocan piezas por turnos y pierde quien la derribe.  (no la compares con T23, es ella misma)
+X38. Mini juego de faroles: cada jugador tiene un rol oculto y hay que descubrir quién miente en pocas rondas.  (no la compares con T1, es ella misma)
+X39. Dados y riesgo: los jugadores tiran dados y deciden si plantarse o seguir arriesgando sus puntos.  (no la compares con T13, es ella misma)
+X40. Patrones con fichas: cada jugador tiene que reproducir un patrón con sus fichas antes que el resto.  (no la compares con T28, es ella misma)
+X41. Bolsillos: sin tablero ni cartas, cada jugador coloca objetos que lleva encima para reclamar territorio sobre la mesa, y la partida dura lo que tarda en agotarse lo que tienen en los bolsillos.
+X42. Subasta loca: pujar con monedas limitadas por objetos que valen puntos secretos.  (no la compares con T6, es ella misma)
+X43. Ascensor: todos comparten un ascensor de cartón de siete plantas y cada uno tiene una planta destino secreta, así que hay que negociar las paradas sin decir cuál es la tuya.
+X44. Duelo de cartas rápido: un juego de cartas para dos en el que gana quien se queda antes sin cartas combinando colores y números.  (no la compares con T7, es ella misma)
+X45. Carrera de dados: los jugadores tiran dados y avanzan por un tablero corto con trampas y atajos.  (no la compares con T12, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

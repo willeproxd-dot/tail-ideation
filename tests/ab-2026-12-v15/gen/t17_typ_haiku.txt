@@ -1,0 +1,10 @@
+Zonas por ruido: salas de silencio absoluto y salas donde se puede hablar.
+Semáforo de sala: luces que cambian de color según el volumen.
+Cabinas de estudio: insonorizadas y reservables desde la app.
+Alfombras y paneles: materiales absorbentes en techo y paredes que amortiguan el sonido.
+Avisos por voz: mensaje automático cuando el ruido supera un límite.
+Horario de silencio: la última hora del día se declara sin hablar.
+Carteles con humor: recuerdan bajar la voz sin tono de regañina.
+Auriculares de cortesía: gratis para quien se sienta en las zonas de estudio.
+Bibliotecarios en ronda: hablan en susurro con los usuarios que hacen ruido.
+Mesas con separadores: paneles acústicos que dividen los grupos de estudio.

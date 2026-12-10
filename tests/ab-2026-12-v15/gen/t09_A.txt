@@ -1,0 +1,5 @@
+Pedido Anticipado: una app para reservar el menú y recogerlo en una franja horaria sin esperar en la cola.
+Franjas Escalonadas: asignar horarios de comida por facultades o grupos para repartir la demanda a lo largo de la hora punta.
+Menús Rápidos: una línea exprés con bocadillos, ensaladas y platos fríos listos para coger y pagar en autoservicio.
+Pantallas de Espera: pantallas que muestran el tiempo de cola en tiempo real para que cada estudiante decida cuándo ir.
+Autopago con Bandeja: cajas de cobro automático que reconocen la bandeja y eliminan el cuello de botella en la caja.

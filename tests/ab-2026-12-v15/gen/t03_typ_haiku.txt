@@ -1,0 +1,10 @@
+Mesa de vecinos: mesas largas en la calle donde cada uno trae un plato para compartir.
+Paseo de puertas abiertas: los vecinos enseñan sus casas o patios durante una tarde.
+Bingo de barrio: juego con premios donados por tiendas locales y vecinos.
+Biblioteca de calle: intercambio de libros y objetos que se dejan en una caja compartida.
+Taller de arreglos: vecinos que reparan juntos bicis, electrodomésticos y ropa.
+Cine al aire libre: proyección de películas en una pared o plaza, votada por el barrio.
+Mapa humano: cada vecino marca en un mural su casa y una habilidad que puede ofrecer.
+Torneo de barrio: torneo de juegos de mesa en el bar de la esquina.
+Huerto colectivo: un día de siembra y cosecha con quien se acerque.
+Yincana de barrio: equipos por calles que resuelven pistas sobre la historia local.

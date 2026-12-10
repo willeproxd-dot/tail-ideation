@@ -1,0 +1,10 @@
+Puntos por puntualidad: se canjean por apuntes o un café en el campus.
+Llegada con música: el profesor empieza con una canción corta para que todos entren.
+Lista de sorteo: los que llegan a tiempo entran en un sorteo semanal.
+Quiz de cinco minutos: se hace al inicio y solo cuenta si llegas a tiempo.
+Pizarra de compañeros: tablón con las horas de llegada de cada grupo.
+Cafetería temprana: abre 20 minutos antes y ofrece descuento a quien llega a las 8.
+Clase con mapa: el primer día se marca el recorrido hasta el aula.
+Compromiso de grupo: si todos llegan a tiempo durante un mes, se organiza una salida.
+Alarma compartida: aviso en el chat del grupo recordando la hora de salir.
+Horario flexible: primera hora más suave con una hora de práctica al final de la tarde.

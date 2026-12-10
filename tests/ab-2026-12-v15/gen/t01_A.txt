@@ -1,0 +1,5 @@
+Rueda de Tareas: una app que asigna las tareas semanales al azar y rota los turnos para que nadie siempre friegue.
+Puntos de Piso: cada tarea hecha suma puntos y al final del mes quien menos tiene invita a la cena.
+Trueque de Marrones: permite intercambiar tareas con un compañero, por ejemplo "yo saco la basura si tú limpias el baño".
+Foto Prueba: al terminar una tarea se sube una foto del resultado y los demás la validan con un pulgar.
+Recordatorio Amable: avisa con mensajes graciosos y personalizados a quien lleva demasiado tiempo sin cumplir su tarea.

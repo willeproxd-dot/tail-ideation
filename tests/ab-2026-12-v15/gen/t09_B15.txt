@@ -1,0 +1,5 @@
+Comedor ambulante: carritos con bocadillos y platos fríos recorren los pasillos de las facultades en los cambios de clase para que mucha gente ni llegue a la cola.
+Bolsa de turnos: cada comensal recibe un número que puede vender o cambiar por créditos del comedor, de modo que pasa antes quien tiene prisa y cobra quien no.
+Capitán de mesa: una fila aparte para grupos donde una sola persona hace el pedido colectivo de toda la mesa y lo recoge de una vez.
+Sala de sobremesa: un espacio con sofás y enchufes junto al comedor para los que ya han comido, que libera mesas y acorta la espera por sentarse.
+Pinzas de pedido: mientras esperas en la fila eliges con una pinza de color qué plato quieres, y la cocina prepara en paralelo lo que ve en la cola.

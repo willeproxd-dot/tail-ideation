@@ -1,0 +1,10 @@
+Pedido anticipado por app: los estudiantes piden y pagan su menú desde el móvil y solo pasan a recogerlo.
+Horarios escalonados: repartir las franjas de comida por grupos o facultades para evitar que todos vayan a la vez.
+Pago sin contacto: cajas de pago con tarjeta o móvil y autopago para agilizar el cobro.
+Varias líneas especializadas: separar colas por tipo de comida, como menú, bocadillos o ensaladas.
+Indicador de afluencia en tiempo real: una web o pantalla que muestra lo llena que está la cola en cada momento.
+Menús preparados para llevar: neveras con platos ya envasados para coger y pagar rápido.
+Más puntos de venta: abrir quioscos o food trucks en otras zonas del campus.
+Bufé libre con pago por peso: autoservicio en el que se paga según lo que pesa el plato.
+Descuentos fuera de hora punta: precios más bajos para quien come antes o después de la hora de más afluencia.
+Reorganizar el flujo: rediseñar el recorrido de bandejas, cubiertos y cajas para que nadie se cruce.

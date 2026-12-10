@@ -1,0 +1,112 @@
+{
+ "title": "una app para que los compañeros de piso repartan las tareas de casa",
+ "typical": [
+  "Rotaria: rueda semanal que reparte las tareas de casa y las cambia cada semana.",
+  "Balanza: registra quién hizo cada tarea y calcula quién debe más tiempo de limpieza.",
+  "Puntos de piso: cada tarea vale puntos canjeables por cosas comunes como la compra.",
+  "Recado: tablero compartido de tareas con avisos que se cierran al completarse.",
+  "Turno justo: asigna tareas según horario y disponibilidad de cada compañero.",
+  "Caja común: fondo para productos compartidos con recordatorios de reposición.",
+  "Modo juez: un árbitro automático que decide por votación las disputas de limpieza.",
+  "Brújula de suciedad: cada habitación tiene un indicador de cuánto necesita limpieza.",
+  "Tareas en pareja: asigna tareas en parejas para que nadie cargue solo con lo pesado.",
+  "Apuesta semanal: quien incumple paga una pequeña penalización acordada de antemano.",
+  "Rueda de tareas: una ruleta semanal que asigna automáticamente quién hace qué y rota para que sea justo.",
+  "Sistema de puntos: cada tarea vale puntos según su dureza y la app equilibra el esfuerzo total de cada persona.",
+  "Recordatorios amistosos: notificaciones suaves con humor que avisan de las tareas pendientes sin generar conflictos.",
+  "Intercambio de tareas: un mercado interno donde puedes cambiar fregar platos por sacar la basura con otro compañero.",
+  "Calendario compartido: una vista semanal con todas las tareas, fechas límite y estado de cada una.",
+  "Lista de la compra común: una lista compartida con gastos que se dividen automáticamente entre todos.",
+  "Retos y logros: insignias y rachas por cumplir tareas a tiempo para hacer el reparto más divertido.",
+  "Verificación con foto: el que termina una tarea sube una foto para que el resto confirme que está hecha.",
+  "Reuniones exprés: un recordatorio mensual para revisar el reparto y ajustar quejas o cambios.",
+  "Ranking del piso: una clasificación amistosa con premios simbólicos, como elegir la película del viernes.",
+  "Rueda de tareas: la app asigna las tareas por turnos rotativos cada semana para que nadie repita siempre lo mismo.",
+  "Tareas por puntos: cada tarea vale puntos según su esfuerzo y la app equilibra el total de cada compañero.",
+  "Subasta de tareas: los compañeros pujan con puntos por librarse de las tareas que menos les gustan.",
+  "Recordatorios inteligentes: avisos push cuando toca tu tarea y un aviso al grupo si se queda sin hacer.",
+  "Foto de prueba: para marcar una tarea como hecha hay que subir una foto del resultado.",
+  "Calendario compartido: vista semanal con todas las tareas del piso sincronizada con Google Calendar.",
+  "Intercambio de turnos: si no puedes hacer tu tarea, la ofreces y otro compañero la acepta a cambio de otra.",
+  "Ranking mensual: clasificación de quién ha cumplido más, con un pequeño premio o castigo acordado por el piso.",
+  "Lista de la compra integrada: además de tareas, una lista común y un registro de gastos compartidos.",
+  "Modo vacaciones: si alguien se va unos días, la app redistribuye sus tareas y se las compensa al volver."
+ ],
+ "ideas": [
+  {
+   "name": "Rueda de Tareas",
+   "desc": "una app que asigna las tareas semanales al azar y rota los turnos para que nadie siempre friegue.",
+   "grupo": "A"
+  },
+  {
+   "name": "Puntos de Piso",
+   "desc": "cada tarea hecha suma puntos y al final del mes quien menos tiene invita a la cena.",
+   "grupo": "A"
+  },
+  {
+   "name": "Trueque de Marrones",
+   "desc": "permite intercambiar tareas con un compañero, por ejemplo \"yo saco la basura si tú limpias el baño\".",
+   "grupo": "A"
+  },
+  {
+   "name": "Foto Prueba",
+   "desc": "al terminar una tarea se sube una foto del resultado y los demás la validan con un pulgar.",
+   "grupo": "A"
+  },
+  {
+   "name": "Recordatorio Amable",
+   "desc": "avisa con mensajes graciosos y personalizados a quien lleva demasiado tiempo sin cumplir su tarea.",
+   "grupo": "A"
+  },
+  {
+   "name": "Mercado de manías",
+   "desc": "cada uno marca qué tareas odia y cuáles le dan igual, y la app cruza los gustos como un emparejador para que nadie haga lo que más detesta.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Mapa de molestias",
+   "desc": "en un plano del piso cada compañero toca el rincón que le agobia y la tarea del día sale del punto con más toques, no de un calendario.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Testigo viajero",
+   "desc": "una sola tarea del día pasa de mano en mano como un relevo, y quien la recibe la hace o la devuelve gastando un comodín que ganó antes.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Subasta de minutos",
+   "desc": "cada tarea se adjudica a quien se ofrece a hacerla en menos tiempo real, y la app compara lo prometido con el cronómetro para ajustar la confianza.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Acta de domingo",
+   "desc": "cada semana la app redacta un acta breve estilo junta de vecinos con lo hecho y tres acuerdos, para tratar las quejas como un ritual y no como una bronca.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Subasta de marrones",
+   "desc": "cada semana las tareas se subastan con fichas de favor, y quien más odia una paga más para librarse y otro la cobra.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Parte de traspaso",
+   "desc": "quien deja una tarea a medias escribe una nota de relevo y la tarea pasa a otro compañero, sin regañinas ni puntos negativos.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Guardia de la casa",
+   "desc": "en vez de una lista, cada día hay un guardián rotatorio que cubre todo lo que surja, como una guardia de hospital.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Foto de la verdad",
+   "desc": "cada semana se fotografían cocina y baño y la app propone tareas solo donde hay desorden real, no por turno fijo.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Banco de horas del piso",
+   "desc": "las tareas se pagan en horas y se pueden cambiar por habilidades (uno cocina, otro arregla cosas), con saldo visible.",
+   "grupo": "B15"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Turnos por hora: cada franja tiene un horario asignado con aviso en la app.
+Comida para llevar: pedido en la app y recogida en una ventanilla rápida.
+Doble caja: separar la línea de bebidas y postres de la de platos principales.
+Menú con hora de entrada: cada grupo de clase tiene un turno fijo.
+Pantalla de aforo: muestra en tiempo real la hora con menos afluencia.
+Pedido previo: el bocadillo se reserva y se recoge en un punto alternativo.
+Pago con móvil: tarjeta o móvil en la línea para evitar esperas en caja.
+Mesas con camarero: quien come recibe el servicio sin hacer cola.
+Estaciones de autoservicio: platos preparados que se llevan en el paso.
+Segunda sala: menú idéntico en el edificio de al lado para repartir la gente.

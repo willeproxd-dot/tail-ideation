@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una manera de aprender vocabulario de un idioma sin estudiar.
+Lista T (referencia):
+T1. Música y letras: escuchar canciones y leer sus letras para quedarte con palabras y expresiones.
+T2. Cocina en otro idioma: seguir recetas que se leen en la lengua meta.
+T3. Lectura de cómics: viñetas con diálogos cortos y repetidos.
+T4. Subtítulos dobles: series con subtítulos en el idioma que se aprende y en el propio.
+T5. Cambiar el idioma del móvil: configurar teléfono y redes sociales en el idioma objetivo.
+T6. Cocinar con recetas extranjeras: seguir recetas en el idioma objetivo y aprender vocabulario de cocina.
+T7. Móvil en otro idioma: cambiar el idioma del teléfono para encontrarte las palabras cada día sin darte cuenta.
+T8. Charla con nativo: conversación con un amigo que hace preguntas sobre lo que hiciste.
+T9. Mini diario de frases: una frase al día que se repite después en voz alta.
+T10. Videojuegos en otro idioma: jugar con textos y voces en el idioma que quieres aprender.
+T11. Mensajes con el idioma: cambiar el idioma del móvil y las redes a la lengua meta.
+T12. Series y películas con subtítulos: ver contenido en el idioma original con subtítulos en el mismo idioma.
+T13. Series con subtítulos: ver series en el idioma original con subtítulos en ese mismo idioma.
+T14. Juego de móvil breve: palabras nuevas que se repasan mientras esperas el autobús.
+T15. Intercambio de idiomas: quedar con nativos para charlar y aprender palabras en conversación real.
+T16. Etiquetas en casa: poner notas adhesivas con el nombre de cada objeto en el idioma que aprendes.
+T17. Tarjetas de repetición espaciada: apps que muestran palabras en el momento justo antes de olvidarlas.
+T18. Etiquetas en casa: nombres de objetos cotidianos escritos en el idioma que se aprende.
+T19. Podcasts en el trayecto: escuchar episodios para principiantes mientras caminas o viajas.
+T20. Redes sociales: seguir cuentas de creadores nativos para que el vocabulario aparezca en tu feed.
+T21. Canciones con letra: escuchar música y seguir la letra para memorizar palabras de forma natural.
+T22. Recetas en otro idioma: cocinar siguiendo recetas y vídeos de cocina en ese idioma.
+T23. Videojuegos en otro idioma: jugar con el juego configurado en el idioma que quieres aprender.
+T24. Extensión del navegador: una extensión que sustituye algunas palabras de las webs que lees por su traducción.
+T25. Música con letras: canciones que se repiten, con traducción al lado.
+T26. Pósits por casa: etiquetar los objetos de casa con su nombre en el idioma que aprendes.
+T27. Intercambio de idiomas: quedar con nativos para conversar y enseñar el tuyo a cambio.
+T28. Podcasts en el trayecto: escuchar podcasts sencillos en el idioma mientras vas en transporte o caminas.
+T29. Lectura de cómics: leer cómics o libros ilustrados donde las imágenes ayudan a entender.
+T30. Radio de fondo: escuchar podcasts en el idioma mientras se hace otra cosa.
+
+Lista X (a evaluar):
+X1. Intercambio de Conversación: quedar con nativos que quieren aprender tu idioma y charlar tomando algo sin libro de texto.
+X2. Cocina en otro idioma: seguir recetas que se leen en la lengua meta.  (no la compares con T2, es ella misma)
+X3. Radio de fondo: escuchar podcasts en el idioma mientras se hace otra cosa.  (no la compares con T30, es ella misma)
+X4. Recetas en otro idioma: cocinar siguiendo recetas y vídeos de cocina en ese idioma.  (no la compares con T22, es ella misma)
+X5. Charla con nativo: conversación con un amigo que hace preguntas sobre lo que hiciste.  (no la compares con T8, es ella misma)
+X6. Cambia el Móvil: poner el teléfono y las redes sociales en el idioma que quieres aprender para encontrar palabras nuevas a diario.
+X7. Series con Subtítulos: ver series y películas en el idioma original con subtítulos en el mismo idioma para absorber vocabulario.
+X8. Autocorrector bilingüe: un teclado que en tus chats con amigos sustituye por su traducción solo algunas palabras que ya has visto, y las va ampliando poco a poco.
+X9. Etiquetas en casa: nombres de objetos cotidianos escritos en el idioma que se aprende.  (no la compares con T18, es ella misma)
+X10. Subtítulos dobles: series con subtítulos en el idioma que se aprende y en el propio.  (no la compares con T4, es ella misma)
+X11. Precio en palabras: cafeterías y tiendas de barrio que dan un descuento si pides en el idioma, con una pizarra que fija las frases de la semana.
+X12. Canciones con letra: escuchar música y seguir la letra para memorizar palabras de forma natural.  (no la compares con T21, es ella misma)
+X13. Mensajes con el idioma: cambiar el idioma del móvil y las redes a la lengua meta.  (no la compares con T11, es ella misma)
+X14. Podcasts en el trayecto: escuchar episodios para principiantes mientras caminas o viajas.  (no la compares con T19, es ella misma)
+X15. Cambiar el idioma del móvil: configurar teléfono y redes sociales en el idioma objetivo.  (no la compares con T5, es ella misma)
+X16. Mini diario de frases: una frase al día que se repite después en voz alta.  (no la compares con T9, es ella misma)
+X17. Tarjetas de repetición espaciada: apps que muestran palabras en el momento justo antes de olvidarlas.  (no la compares con T17, es ella misma)
+X18. Juego de móvil breve: palabras nuevas que se repasan mientras esperas el autobús.  (no la compares con T14, es ella misma)
+X19. Extensión del navegador: una extensión que sustituye algunas palabras de las webs que lees por su traducción.  (no la compares con T24, es ella misma)
+X20. Mesa prohibida: una regla de cena entre amigos por la que nadie puede pedir un objeto de la mesa si no lo nombra en el idioma meta, con una prenda divertida si falla.
+X21. Lectura de cómics: leer cómics o libros ilustrados donde las imágenes ayudan a entender.  (no la compares con T29, es ella misma)
+X22. Música con Letra: escuchar canciones en otro idioma siguiendo la letra y cantándola para memorizar expresiones.
+X23. Receta ciega: una caja con ingredientes etiquetados solo en el idioma y una receta sin traducción, donde el plato resultante es el examen.
+X24. Receta sin traducción: cocinar con recetas escritas solo en el idioma meta con dibujos, de modo que el vocabulario de cocina se aprende porque si no el plato sale mal.
+X25. Videojuegos en otro idioma: jugar con textos y voces en el idioma que quieres aprender.  (no la compares con T10, es ella misma)
+X26. Etiquetas en casa: poner notas adhesivas con el nombre de cada objeto en el idioma que aprendes.  (no la compares con T16, es ella misma)
+X27. Doblaje susurrado: una extensión que, mientras ves tus series en castellano, susurra en el idioma meta solo los sustantivos concretos que aparecen en pantalla.
+X28. Música con letras: canciones que se repiten, con traducción al lado.  (no la compares con T25, es ella misma)
+X29. Bote de palabras prohibidas: un bote de monedas entre amigos donde cada palabra del propio idioma dicha en una quedada cuesta una moneda, así que sustituirla por la extranjera sale más barato.
+X30. Intercambio de idiomas: quedar con nativos para conversar y enseñar el tuyo a cambio.  (no la compares con T27, es ella misma)
+X31. Intercambio de idiomas: quedar con nativos para charlar y aprender palabras en conversación real.  (no la compares con T15, es ella misma)
+X32. Pósits por casa: etiquetar los objetos de casa con su nombre en el idioma que aprendes.  (no la compares con T26, es ella misma)
+X33. Contraseña viva: la clave del wifi de casa es una frase en el idioma que cambia cada semana y hay que teclearla y entenderla para conectarse.
+X34. Redes sociales: seguir cuentas de creadores nativos para que el vocabulario aparezca en tu feed.  (no la compares con T20, es ella misma)
+X35. Notas Adhesivas: pegar etiquetas con el nombre en el idioma objetivo en los objetos de casa para aprender sin darte cuenta.
+X36. Lectura de cómics: viñetas con diálogos cortos y repetidos.  (no la compares con T3, es ella misma)
+X37. Videojuegos en otro idioma: jugar con el juego configurado en el idioma que quieres aprender.  (no la compares con T23, es ella misma)
+X38. Música y letras: escuchar canciones y leer sus letras para quedarte con palabras y expresiones.  (no la compares con T1, es ella misma)
+X39. Series con subtítulos: ver series en el idioma original con subtítulos en ese mismo idioma.  (no la compares con T13, es ella misma)
+X40. Podcasts en el trayecto: escuchar podcasts sencillos en el idioma mientras vas en transporte o caminas.  (no la compares con T28, es ella misma)
+X41. El niño que corrige: videollamadas de juego con niños nativos de 6 a 8 años que te hacen nombrar lo que ven y te corrigen sin piedad.
+X42. Cocinar con recetas extranjeras: seguir recetas en el idioma objetivo y aprender vocabulario de cocina.  (no la compares con T6, es ella misma)
+X43. Contraseña viva: el desbloqueo del móvil pide teclear cada vez una palabra nueva del idioma con su imagen, así que aprendes unas pocas al día sin sentarte a estudiar.
+X44. Móvil en otro idioma: cambiar el idioma del teléfono para encontrarte las palabras cada día sin darte cuenta.  (no la compares con T7, es ella misma)
+X45. Series y películas con subtítulos: ver contenido en el idioma original con subtítulos en el mismo idioma.  (no la compares con T12, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

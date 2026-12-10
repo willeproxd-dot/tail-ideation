@@ -1,0 +1,10 @@
+Taladro del vecino: app para alquilar herramientas por horas entre los del mismo portal.
+Mapa de objetos: cada vecino marca lo que puede prestar y el precio por día.
+Caja de préstamo: un mueble en el portal donde se dejan y recogen objetos.
+Seguro entre vecinos: fondo común que cubre los daños de los objetos prestados.
+Alquiler por trueque: tiempo a cambio de un objeto, como ayudar con una mudanza.
+Biblioteca de herramientas: préstamo del barrio con horario de recogida y devolución.
+Reserva de cocina: calendario de uso de la cocina de un vecino para celebraciones.
+Puntuación de confianza: muestra quién devuelve a tiempo lo prestado.
+Tienda de segunda mano: venta de objetos que los vecinos ya no usan.
+Coche de barrio: coche compartido para viajes puntuales, reservado entre vecinos.

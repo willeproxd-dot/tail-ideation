@@ -1,0 +1,112 @@
+{
+ "title": "un bar que funcione también por la mañana sin vender café",
+ "typical": [
+  "Bar de desayuno salado: tostadas, huevos y zumos sin café, para quien no toma cafeína.",
+  "Brunch de tés: carta de infusiones, kombucha y tés fríos por la mañana.",
+  "Bar de zumos: zumos exprimidos al momento con fruta de temporada del mercado.",
+  "Mañanas de libro: el bar abre con lectura en voz alta y mesas comunitarias.",
+  "Bar de cocina de mercado: tapas de desayuno con productos del día.",
+  "Club de pilates y bar: clases matinales seguidas de un desayuno ligero.",
+  "Bar de chocolate caliente: carta de chocolates y cacaos de distintas regiones.",
+  "Bar de bocadillos: tortillas y bocadillos para quien sale del gimnasio a primera hora.",
+  "Bar de repostería: bollería, bizcochos y mermeladas caseras sin café.",
+  "Bar de horchata: horchata, batidos y opciones frías y ligeras para empezar el día.",
+  "Bar de zumos y smoothies: una carta de zumos naturales, batidos y bebidas energéticas para empezar el día.",
+  "Desayunos saludables: bowls de yogur, fruta y cereales, tostadas variadas y opciones sin gluten.",
+  "Bar de tés e infusiones: una selección de tés de calidad, matcha y chai como alternativa al café.",
+  "Chocolate caliente artesanal: chocolates a la taza con distintos toppings y especias.",
+  "Coworking matinal: un espacio con wifi y enchufes donde trabajar mientras tomas el desayuno.",
+  "Clases de yoga y desayuno: sesiones de ejercicio suave seguidas de un desayuno incluido.",
+  "Brunch temático: menús especiales los fines de semana con productos locales y de temporada.",
+  "Panadería en directo: pan y bollería recién hechos a la vista del cliente cada mañana.",
+  "Club de lectura matinal: encuentros semanales con libros, tertulia y desayuno compartido.",
+  "Mercado de productores: puestos de agricultores y artesanos que venden productos frescos en el local.",
+  "Bar de zumos y batidos: por la mañana sirve zumos naturales, smoothies y bowls de fruta.",
+  "Desayunos salados: tostadas, bocadillos y huevos acompañados de zumos o infusiones.",
+  "Casa de té: una carta amplia de tés e infusiones de todo el mundo como alternativa al café.",
+  "Chocolatería matinal: chocolate caliente con churros, bizcochos y repostería casera.",
+  "Coworking por las mañanas: el local se alquila como espacio de trabajo con wifi, enchufes y bebidas sin cafeína.",
+  "Panadería-bar: el bar hornea pan y bollería por la mañana y la vende para llevar.",
+  "Clases y talleres: por la mañana el espacio acoge yoga, idiomas o talleres antes de abrir como bar.",
+  "Brunch de fin de semana: brunch con platos completos, zumos y cócteles sin alcohol.",
+  "Kombucha y fermentados: barra de kombucha, kéfir y bebidas fermentadas hechas en el propio local.",
+  "Desayunos para empresas: preparar y repartir desayunos por encargo a oficinas cercanas."
+ ],
+ "ideas": [
+  {
+   "name": "Desayuno de Zumos",
+   "desc": "un bar de zumos naturales, batidos y smoothies recién exprimidos como protagonistas de la mañana.",
+   "grupo": "A"
+  },
+  {
+   "name": "Bar de Tostadas",
+   "desc": "una carta de tostadas dulces y saladas con panes artesanos, mermeladas caseras y toppings a elegir.",
+   "grupo": "A"
+  },
+  {
+   "name": "Coworking Matinal",
+   "desc": "un espacio con enchufes, wifi y mesas grandes donde trabajar por la mañana con una tarifa de consumición mínima.",
+   "grupo": "A"
+  },
+  {
+   "name": "Té y Matcha",
+   "desc": "un bar especializado en infusiones, tés y matcha para quienes buscan una alternativa tranquila al café.",
+   "grupo": "A"
+  },
+  {
+   "name": "Gimnasio y Desayuno",
+   "desc": "un local que ofrece clases cortas de yoga o estiramientos seguidas de un desayuno saludable incluido.",
+   "grupo": "A"
+  },
+  {
+   "name": "Barra de caldos",
+   "desc": "por la mañana se sirven caldos y sopas calientes en taza, como en los desayunos de otros países, con pan y un huevo como acompañamiento.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Lavandería con desayuno",
+   "desc": "lavadoras y secadoras de autoservicio en el local, para que la colada se haga mientras desayunas o trabajas con el portátil.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Trueque de huerto",
+   "desc": "la gente trae excedentes de huertos y balcones por la mañana, se intercambian en el mostrador y el bar prepara tostadas con lo que haya llegado.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Taller de lo roto",
+   "desc": "cada mañana jubilados con manos hábiles arreglan lo que traes, como plancha o cremallera, mientras tomas un desayuno que no lleva café.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Plancha común",
+   "desc": "una plancha en medio del local donde cada cliente se cocina su propio desayuno con ingredientes de un cuenco, con un cocinero que solo orienta.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Caldos del alba",
+   "desc": "el bar sirve caldos y sopas calientes por la mañana como sustituto reconfortante del café.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Barra-taller",
+   "desc": "por la mañana la barra es un taller comunitario donde se arreglan bicis, ropa y pequeños electrodomésticos mientras se desayuna.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Peluquería de barra",
+   "desc": "se corta el pelo y se afeita en el propio local mientras se toma un desayuno de tostadas e infusiones.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Radio de mostrador",
+   "desc": "cada mañana el bar emite en directo un programa local con vecinos invitados que cuentan noticias del barrio.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Liga de dominó matinal",
+   "desc": "tableros de dominó, ajedrez y cartas con una liga continua entre jubilados y estudiantes antes del mediodía.",
+   "grupo": "B15"
+  }
+ ]
+}

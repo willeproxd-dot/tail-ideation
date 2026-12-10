@@ -1,0 +1,10 @@
+Duelo de cartas rápido: un juego de cartas para dos en el que gana quien se queda antes sin cartas combinando colores y números.
+Dados y riesgo: los jugadores tiran dados y deciden si plantarse o seguir arriesgando sus puntos.
+Palabras contrarreloj: con un reloj de arena, hay que adivinar palabras a partir de pistas de tu equipo.
+Mini juego de faroles: cada jugador tiene un rol oculto y hay que descubrir quién miente en pocas rondas.
+Construye la torre: los jugadores colocan piezas por turnos y pierde quien la derribe.
+Bingo de reflejos: se descubren cartas y gana quien antes señale la pareja coincidente.
+Mini mazmorra: un juego cooperativo en el que el grupo intenta escapar de una mazmorra en diez turnos.
+Patrones con fichas: cada jugador tiene que reproducir un patrón con sus fichas antes que el resto.
+Trivial exprés: preguntas rápidas por categorías y gana el primero que llega a cinco aciertos.
+Subasta relámpago: los jugadores pujan por cartas con valores ocultos durante pocas rondas.

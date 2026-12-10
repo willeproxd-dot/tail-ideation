@@ -1,0 +1,10 @@
+Pedido anticipado por app: reservar el menú desde el móvil para recogerlo sin esperar.
+Franjas horarias: asignar turnos de comida escalonados para repartir la afluencia.
+Autoservicio con quioscos: pantallas donde pedir y pagar sin pasar por caja tradicional.
+Pago sin contacto: pagar con móvil o tarjeta universitaria para agilizar cada transacción.
+Menú del día visible: publicar el menú en tiempo real para decidir antes de llegar a la fila.
+Más líneas de servicio: separar zonas de platos calientes, ensaladas y bocadillos.
+Taquillas de recogida: casilleros donde dejar la comida preparada para recogerla con un código.
+Indicador de ocupación: una pantalla que muestra cuánta cola hay en cada momento.
+Descuentos fuera de hora: precios más bajos para quienes comen en las franjas menos concurridas.
+Comida para llevar: un punto rápido de bocadillos y platos fríos para quienes van con prisa.

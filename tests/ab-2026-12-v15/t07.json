@@ -1,0 +1,112 @@
+{
+ "title": "un servicio para que los mayores no se sientan solos los domingos",
+ "typical": [
+  "Llamada de domingo: una persona voluntaria llama cada domingo a la misma hora.",
+  "Comida compartida: vecinos que invitan a almorzar en casa o en un local del barrio.",
+  "Paseo acompañado: un voluntario pasea con el mayor por el parque o el mercado.",
+  "Cine de domingo: sesiones de tarde con película y café en un local del barrio.",
+  "Cocina compartida: taller de cocina en grupo para preparar la comida de la semana.",
+  "Club de lectura: libros elegidos por los propios mayores para comentar en domingo.",
+  "Recados por carta: intercambio de cartas o postales con un niño del colegio.",
+  "Visitas en tandas: un grupo de voluntarios se turna para visitar a cada mayor.",
+  "Teléfono con juegos: llamadas con juegos de palabras o preguntas de memoria.",
+  "Tarde de música: sesiones de baile o canto en un centro cívico.",
+  "Comida dominical compartida: voluntarios que visitan a mayores para comer juntos cada domingo.",
+  "Llamadas de compañía: una red de voluntarios que llaman cada domingo para charlar un rato.",
+  "Paseos acompañados: grupos de caminata guiada por el barrio con parada para tomar un café.",
+  "Tardes de juegos: encuentros de cartas, dominó y bingo en un centro cívico.",
+  "Cine fórum de domingo: proyección de películas clásicas seguida de una charla y merienda.",
+  "Abuelos adoptivos: familias del barrio que incluyen a un mayor en su domingo.",
+  "Taller intergeneracional: jóvenes y mayores aprenden juntos manualidades, cocina o tecnología.",
+  "Videollamadas guiadas: voluntarios que enseñan a usar el móvil para hablar con familiares lejanos.",
+  "Misa o concierto con compañía: un servicio de acompañamiento a actos culturales y religiosos.",
+  "Club de cuentos: mayores que cuentan sus historias de vida a escolares o jóvenes voluntarios.",
+  "Comidas de domingo compartidas: familias voluntarias invitan a una persona mayor a comer a su casa.",
+  "Voluntarios acompañantes: jóvenes que pasan la tarde del domingo paseando o charlando con un mayor.",
+  "Llamada dominical: un servicio de llamadas programadas cada domingo para conversar un rato.",
+  "Club de domingo en el centro cívico: actividades como bingo, baile o cine para mayores del barrio.",
+  "Intercambio intergeneracional: estudiantes que comparten actividades con mayores a cambio de aprender de su experiencia.",
+  "Videollamadas asistidas: ayuda para que los mayores hablen con su familia por videollamada.",
+  "Excursiones de domingo: salidas en grupo a pueblos, museos o mercados con transporte incluido.",
+  "Taller de cocina tradicional: los mayores enseñan sus recetas a otras personas y comen juntos.",
+  "Mascotas visitantes: voluntarios que llevan perros o gatos a visitar a mayores en casa o en residencias.",
+  "Red de vecinos: vecinos que se apuntan para visitar o tomar algo con un mayor de su misma calle."
+ ],
+ "ideas": [
+  {
+   "name": "Comida de Domingo",
+   "desc": "voluntarios que invitan a una persona mayor a comer en su casa o en un local del barrio cada domingo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Paseo Acompañado",
+   "desc": "un servicio de voluntarios que sale a caminar con mayores por el parque y charla con ellos.",
+   "grupo": "A"
+  },
+  {
+   "name": "Llamada del Domingo",
+   "desc": "una red de voluntarios que llama por teléfono cada domingo a mayores que viven solos para conversar un rato.",
+   "grupo": "A"
+  },
+  {
+   "name": "Tarde de Juegos",
+   "desc": "un centro donde los domingos se juntan mayores a jugar a cartas, dominó o bingo con café y merienda.",
+   "grupo": "A"
+  },
+  {
+   "name": "Abuelos Adoptivos",
+   "desc": "familias jóvenes que adoptan a un mayor del barrio y lo incluyen en sus planes de fin de semana.",
+   "grupo": "A"
+  },
+  {
+   "name": "Radio del domingo",
+   "desc": "una emisora comunitaria con los propios mayores como locutores, que cuentan recuerdos del barrio y reciben llamadas de oyentes durante la tarde.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cubierto abierto",
+   "desc": "un registro de hogares que cocinan de más los domingos y dejan una silla libre para un vecino mayor, emparejados por cercanía.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Taller de arreglos",
+   "desc": "un local abierto los domingos donde mayores con oficio (electricistas, costureras) arreglan los objetos rotos que trae el vecindario.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Partida eterna",
+   "desc": "partidas de ajedrez con tablero físico entre un mayor y un adolescente, con una jugada enviada por correo cada semana y encuentro presencial el domingo.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cine de la boda",
+   "desc": "estudiantes de cine digitalizan los álbumes del mayor y proyectan sus fotos en la pared de su casa un domingo, mientras él las narra.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Domingo de punta en blanco",
+   "desc": "una peluquera o barbero ambulante visita los domingos a los mayores para arreglarles el pelo y darles un motivo para vestirse bien.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Taller de arreglos",
+   "desc": "un local abierto en domingo donde jóvenes llevan cosas rotas y son los mayores quienes las diagnostican y reparan como técnicos.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Cocina por teléfono",
+   "desc": "un cocinero novato llama a un mayor para preparar juntos en directo el plato del domingo mientras este le dicta y le regaña.",
+   "grupo": "B15"
+  },
+  {
+   "name": "La vuelta del domingo",
+   "desc": "voluntarios con coche que pasean a un mayor sin destino fijo por carreteras y pueblos que él elige y comenta.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Tablero en la lavandería",
+   "desc": "mesas de dominó y cartas fijas en lavanderías y lugares de paso abiertos en domingo, para que haya partida sin tener que organizar nada.",
+   "grupo": "B15"
+  }
+ ]
+}

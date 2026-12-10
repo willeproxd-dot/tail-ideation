@@ -1,0 +1,5 @@
+Relevo de Dados: dos equipos se pasan un tablero compartido y compiten por construir la ruta más larga con fichas de colores antes de que acabe el reloj de arena.
+Cazafantasmas Express: los jugadores cooperan para atrapar fantasmas en una mansión de cartas que se reordena cada turno.
+Mercado Relámpago: cada jugador compra y vende mercancías a toda prisa en un mercado que cambia de precios cada minuto.
+Torre de Palabras: se apilan fichas con letras formando palabras sin que la torre se caiga, y gana quien coloca la última ficha.
+Isla Menguante: los jugadores intentan escapar de una isla que se hunde casilla a casilla, decidiendo en secreto a quién ayudar y a quién abandonar.

@@ -1,0 +1,10 @@
+Zonas por nivel de ruido: separar áreas de silencio total, de trabajo en grupo y de descanso.
+Salas de estudio en grupo: cabinas cerradas para quienes necesitan hablar.
+Paneles acústicos: materiales absorbentes en techos y paredes para reducir el eco.
+Semáforo de ruido: un medidor visible que se pone en rojo cuando el volumen sube demasiado.
+Moquetas y alfombras: suelos que amortiguen los pasos y el arrastre de sillas.
+Tacos en las sillas: fieltros en las patas para que no hagan ruido al moverlas.
+Cartelería clara: señales que indiquen qué tipo de silencio se espera en cada zona.
+Ruido blanco de fondo: un sonido ambiental suave que enmascare conversaciones y ruidos puntuales.
+Zona de llamadas: un espacio fuera de la sala para hablar por teléfono.
+Préstamo de tapones y auriculares: ofrecer tapones o auriculares con cancelación de ruido en el mostrador.

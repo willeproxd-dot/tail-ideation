@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
 """Juez ciego: similitud por SIGNIFICADO sin embeddings.
 
+MODO RECOMENDADO (v1.5), vecino más cercano: escala a 30+ típicas, dos órdenes, varios jueces.
+  python judge.py nn-prompt ideas.json 1 > p1.txt   y   ... 2 > p2.txt  (orden inverso)
+  Pasa cada prompt a uno o varios jueces nuevos (mejor de modelos distintos) y guarda
+  cada respuesta como resp_orden1_<juez>.txt / resp_orden2_<juez>.txt
+  python judge.py nn-merge ideas.json resp_orden*_*.txt   -> promedia todo en "nn" y "util"
+
+MODO ANTIGUO, todos los pares (solo para pocas típicas):
+
 1) python judge.py prompt ideas.json > prompt.txt   (parecido de mecanismo + utilidad 1-5)
    Baraja todos los textos (tipicas + ideas), los numera sin decir cual es cual
    y guarda el orden en ideas.json ("_judge_order"). Pasa prompt.txt a un modelo
@@ -76,10 +84,88 @@ def merge(path, answer_path):
     print(f"Matriz {n}x{n} guardada en {path}")
 
 
+# ---------- modo "vecino más cercano" (escala a muchas típicas; dos órdenes; varios jueces) ----------
+def nn_layout(data, orden):
+    nt, ni = len(data.get("typical", [])), len(data.get("ideas", []))
+    rng = random.Random(1000 * int(orden) + nt * 31 + ni)
+    T = list(range(nt)); rng.shuffle(T)
+    X = [("i", k) for k in range(ni)] + [("t", k) for k in range(nt)]
+    rng.shuffle(X)
+    if int(orden) % 2 == 0:
+        T.reverse(); X.reverse()
+    return T, X
+
+
+def nn_prompt(path, orden):
+    data = json.load(open(path, encoding="utf-8"))
+    typ = [str(x) for x in data.get("typical", [])]
+    ideas = [f"{i.get('name', '')}: {i.get('desc', '')}" for i in data.get("ideas", [])]
+    T, X = nn_layout(data, orden)
+    tpos = {k: p + 1 for p, k in enumerate(T)}
+    tl = "\n".join(f"T{p + 1}. {typ[k]}" for p, k in enumerate(T))
+    xl = []
+    for p, (kind, k) in enumerate(X):
+        text = ideas[k] if kind == "i" else typ[k]
+        extra = f"  (no la compares con T{tpos[k]}, es ella misma)" if kind == "t" else ""
+        xl.append(f"X{p + 1}. {text}{extra}")
+    xl = "\n".join(xl)
+    tema = data.get("title", "el encargo")
+    print(f"""Eres un evaluador. Tema: {tema}.
+Lista T (referencia):
+{tl}
+
+Lista X (a evaluar):
+{xl}
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{{"X1": {{"t": "T4", "s": 6, "u": 3}}, "X2": ...}} con las {len(X)} ideas X.""")
+
+
+def nn_merge(path, answers):
+    data = json.load(open(path, encoding="utf-8"))
+    nt, ni = len(data.get("typical", [])), len(data.get("ideas", []))
+    S = {("i", k): [] for k in range(ni)} | {("t", k): [] for k in range(nt)}
+    U = {key: [] for key in S}
+    for ans in answers:
+        orden_m = re.search(r"orden(\d+)", ans)
+        if not orden_m:
+            sys.exit(f"El nombre del archivo debe incluir el orden (p. ej. resp_orden1_juez.txt): {ans}")
+        _, X = nn_layout(data, orden_m.group(1))
+        raw = open(ans, encoding="utf-8").read()
+        res = json.loads(re.search(r"\{.*\}", raw, re.S).group(0))
+        if len(res) != len(X):
+            sys.exit(f"{ans}: esperaba {len(X)} ideas y hay {len(res)}.")
+        for p, key in enumerate(X):
+            r = res[f"X{p + 1}"]
+            S[key].append(float(r["s"])); U[key].append(float(r["u"]))
+    mean = lambda v: sum(v) / len(v)
+    data["nn"] = {"typical": [mean(S[("t", k)]) for k in range(nt)],
+                  "ideas": [mean(S[("i", k)]) for k in range(ni)],
+                  "n_respuestas": len(answers)}
+    data["util"] = [mean(U[("t", k)]) for k in range(nt)] + [mean(U[("i", k)]) for k in range(ni)]
+    spread = [max(S[k]) - min(S[k]) for k in S]
+    data["nn"]["desacuerdo_medio"] = round(mean(spread), 2)
+    data.pop("sim", None)
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(answers)} respuestas combinadas · desacuerdo medio entre respuestas: {data['nn']['desacuerdo_medio']} puntos")
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "prompt":
         prompt(sys.argv[2])
     elif len(sys.argv) == 4 and sys.argv[1] == "merge":
         merge(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) == 4 and sys.argv[1] == "nn-prompt":
+        nn_prompt(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 4 and sys.argv[1] == "nn-merge":
+        nn_merge(sys.argv[2], sys.argv[3:])
     else:
         sys.exit(__doc__)

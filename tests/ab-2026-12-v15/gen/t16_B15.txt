@@ -1,0 +1,5 @@
+Eco de visitantes: al salir dejas una frase o pregunta sobre una pieza, y en tu segunda visita el museo te devuelve lo que otros anónimos escribieron sobre esa misma pieza.
+Préstamo de réplica: te llevas a casa una réplica de bolsillo de una pieza del museo y solo se devuelve (y se cambia por otra) volviendo a visitarlo.
+Museo de los vigilantes: cada guarda de sala elige sus tres piezas favoritas y las comenta en un cartel manuscrito, y como los turnos rotan, según el día ves el museo de una persona distinta.
+Sala de luz natural: una sala sin focos donde la luz del sol real cambia el aspecto de las obras según la hora y la estación, con carteles que invitan a volver a las 9 y a las 18.
+Urna del sótano: el visitante vota qué pieza del almacén quiere ver, y cada semana la más votada sube a sala con el nombre de quien la pidió.

@@ -1,0 +1,5 @@
+Autocorrector bilingüe: un teclado que en tus chats con amigos sustituye por su traducción solo algunas palabras que ya has visto, y las va ampliando poco a poco.
+Receta sin traducción: cocinar con recetas escritas solo en el idioma meta con dibujos, de modo que el vocabulario de cocina se aprende porque si no el plato sale mal.
+Contraseña viva: el desbloqueo del móvil pide teclear cada vez una palabra nueva del idioma con su imagen, así que aprendes unas pocas al día sin sentarte a estudiar.
+Doblaje susurrado: una extensión que, mientras ves tus series en castellano, susurra en el idioma meta solo los sustantivos concretos que aparecen en pantalla.
+Mesa prohibida: una regla de cena entre amigos por la que nadie puede pedir un objeto de la mesa si no lo nombra en el idioma meta, con una prenda divertida si falla.

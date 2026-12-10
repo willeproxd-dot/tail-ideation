@@ -1,0 +1,10 @@
+Rueda de tareas: una ruleta semanal que asigna automáticamente quién hace qué y rota para que sea justo.
+Sistema de puntos: cada tarea vale puntos según su dureza y la app equilibra el esfuerzo total de cada persona.
+Recordatorios amistosos: notificaciones suaves con humor que avisan de las tareas pendientes sin generar conflictos.
+Intercambio de tareas: un mercado interno donde puedes cambiar fregar platos por sacar la basura con otro compañero.
+Calendario compartido: una vista semanal con todas las tareas, fechas límite y estado de cada una.
+Lista de la compra común: una lista compartida con gastos que se dividen automáticamente entre todos.
+Retos y logros: insignias y rachas por cumplir tareas a tiempo para hacer el reparto más divertido.
+Verificación con foto: el que termina una tarea sube una foto para que el resto confirme que está hecha.
+Reuniones exprés: un recordatorio mensual para revisar el reparto y ajustar quejas o cambios.
+Ranking del piso: una clasificación amistosa con premios simbólicos, como elegir la película del viernes.

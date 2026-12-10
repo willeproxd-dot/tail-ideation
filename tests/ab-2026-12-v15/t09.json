@@ -1,0 +1,112 @@
+{
+ "title": "una forma de reducir las colas en el comedor de una universidad",
+ "typical": [
+  "Turnos por hora: cada franja tiene un horario asignado con aviso en la app.",
+  "Comida para llevar: pedido en la app y recogida en una ventanilla rápida.",
+  "Doble caja: separar la línea de bebidas y postres de la de platos principales.",
+  "Menú con hora de entrada: cada grupo de clase tiene un turno fijo.",
+  "Pantalla de aforo: muestra en tiempo real la hora con menos afluencia.",
+  "Pedido previo: el bocadillo se reserva y se recoge en un punto alternativo.",
+  "Pago con móvil: tarjeta o móvil en la línea para evitar esperas en caja.",
+  "Mesas con camarero: quien come recibe el servicio sin hacer cola.",
+  "Estaciones de autoservicio: platos preparados que se llevan en el paso.",
+  "Segunda sala: menú idéntico en el edificio de al lado para repartir la gente.",
+  "Pedido anticipado por app: reservar el menú desde el móvil para recogerlo sin esperar.",
+  "Franjas horarias: asignar turnos de comida escalonados para repartir la afluencia.",
+  "Autoservicio con quioscos: pantallas donde pedir y pagar sin pasar por caja tradicional.",
+  "Pago sin contacto: pagar con móvil o tarjeta universitaria para agilizar cada transacción.",
+  "Menú del día visible: publicar el menú en tiempo real para decidir antes de llegar a la fila.",
+  "Más líneas de servicio: separar zonas de platos calientes, ensaladas y bocadillos.",
+  "Taquillas de recogida: casilleros donde dejar la comida preparada para recogerla con un código.",
+  "Indicador de ocupación: una pantalla que muestra cuánta cola hay en cada momento.",
+  "Descuentos fuera de hora: precios más bajos para quienes comen en las franjas menos concurridas.",
+  "Comida para llevar: un punto rápido de bocadillos y platos fríos para quienes van con prisa.",
+  "Pedido anticipado por app: los estudiantes piden y pagan su menú desde el móvil y solo pasan a recogerlo.",
+  "Horarios escalonados: repartir las franjas de comida por grupos o facultades para evitar que todos vayan a la vez.",
+  "Pago sin contacto: cajas de pago con tarjeta o móvil y autopago para agilizar el cobro.",
+  "Varias líneas especializadas: separar colas por tipo de comida, como menú, bocadillos o ensaladas.",
+  "Indicador de afluencia en tiempo real: una web o pantalla que muestra lo llena que está la cola en cada momento.",
+  "Menús preparados para llevar: neveras con platos ya envasados para coger y pagar rápido.",
+  "Más puntos de venta: abrir quioscos o food trucks en otras zonas del campus.",
+  "Bufé libre con pago por peso: autoservicio en el que se paga según lo que pesa el plato.",
+  "Descuentos fuera de hora punta: precios más bajos para quien come antes o después de la hora de más afluencia.",
+  "Reorganizar el flujo: rediseñar el recorrido de bandejas, cubiertos y cajas para que nadie se cruce."
+ ],
+ "ideas": [
+  {
+   "name": "Pedido Anticipado",
+   "desc": "una app para reservar el menú y recogerlo en una franja horaria sin esperar en la cola.",
+   "grupo": "A"
+  },
+  {
+   "name": "Franjas Escalonadas",
+   "desc": "asignar horarios de comida por facultades o grupos para repartir la demanda a lo largo de la hora punta.",
+   "grupo": "A"
+  },
+  {
+   "name": "Menús Rápidos",
+   "desc": "una línea exprés con bocadillos, ensaladas y platos fríos listos para coger y pagar en autoservicio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Pantallas de Espera",
+   "desc": "pantallas que muestran el tiempo de cola en tiempo real para que cada estudiante decida cuándo ir.",
+   "grupo": "A"
+  },
+  {
+   "name": "Autopago con Bandeja",
+   "desc": "cajas de cobro automático que reconocen la bandeja y eliminan el cuello de botella en la caja.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cinta de sushi",
+   "desc": "una cinta giratoria con platos ya montados de los que coges el tuyo y pagas por el color del cuenco, sin esperar a que te sirvan.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Taquillas calientes",
+   "desc": "comidas selladas en casilleros con calor que se abren con el carné, de modo que se recogen sin pasar por ninguna caja.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Salidas escalonadas",
+   "desc": "las facultades acuerdan acabar sus clases con minutos de diferencia según el edificio, repartiendo la llegada al comedor en origen.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Carritos de pasillo",
+   "desc": "carros de comida que recorren los pasillos de las facultades a la hora punta y reparten la demanda fuera del comedor.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cola con tablón",
+   "desc": "convertir la cola en un espacio útil con un buzón de dudas de apuntes y un tablón de intercambio, para que esperar se note menos.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Comedor ambulante",
+   "desc": "carritos con bocadillos y platos fríos recorren los pasillos de las facultades en los cambios de clase para que mucha gente ni llegue a la cola.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Bolsa de turnos",
+   "desc": "cada comensal recibe un número que puede vender o cambiar por créditos del comedor, de modo que pasa antes quien tiene prisa y cobra quien no.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Capitán de mesa",
+   "desc": "una fila aparte para grupos donde una sola persona hace el pedido colectivo de toda la mesa y lo recoge de una vez.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Sala de sobremesa",
+   "desc": "un espacio con sofás y enchufes junto al comedor para los que ya han comido, que libera mesas y acorta la espera por sentarse.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Pinzas de pedido",
+   "desc": "mientras esperas en la fila eliges con una pinza de color qué plato quieres, y la cocina prepara en paralelo lo que ve en la cola.",
+   "grupo": "B15"
+  }
+ ]
+}

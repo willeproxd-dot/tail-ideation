@@ -1,0 +1,112 @@
+{
+ "title": "una campaña para que la gente recicle pilas",
+ "typical": [
+  "Pilas en el móvil: aviso de la app cuando el usuario tira pilas y dónde llevarlas.",
+  "Concurso entre colegios: el aula que más pilas recoja gana una excursión.",
+  "Contenedor en la panadería: pilas usadas a cambio de un descuento en el pan.",
+  "Canje por plantas: cada diez pilas entregadas se regala una semilla o una planta.",
+  "Bolsa en el portal: una bolsa colgada en la puerta del ascensor para juntar pilas del hogar.",
+  "Sorteo entre vecinos: quien entregue pilas en el punto de recogida entra en un sorteo.",
+  "Maletín en la oficina: caja de pilas en cada planta con recordatorio mensual.",
+  "Bote en la farmacia: mensaje visual con el número de personas que ya participan.",
+  "Recogida móvil: un camión que pasa por los barrios cada mes para recoger pilas.",
+  "Cadena de imágenes: cada persona publica en redes dónde ha llevado sus pilas.",
+  "Pilas por puntos: canjear pilas usadas por puntos o descuentos en tiendas colaboradoras.",
+  "Concurso entre colegios: una competición para ver qué centro recoge más pilas en un mes.",
+  "Contenedores llamativos: recipientes con diseños originales en supermercados, escuelas y oficinas.",
+  "Mensaje de impacto: carteles que explican cuánta agua contamina una sola pila.",
+  "Redes sociales y retos: un desafío viral donde la gente sube fotos al depositar pilas.",
+  "Recogida a domicilio: un servicio que recoge las pilas acumuladas en casa a cambio de un pequeño premio.",
+  "Taller educativo: charlas en escuelas con experimentos sobre el daño de las pilas.",
+  "Pilas por plantas: intercambiar una bolsa de pilas por una planta o semillas.",
+  "Alianza con comercios: puntos de recogida en tiendas de electrónica, kioscos y farmacias.",
+  "Mapa interactivo: una web que muestra dónde está el contenedor de pilas más cercano.",
+  "Contenedores en sitios cotidianos: poner puntos de recogida de pilas en supermercados, escuelas y portales.",
+  "Pila por premio: cada cierto número de pilas recicladas se canjea por un descuento o un pequeño regalo.",
+  "Competición entre colegios: los centros compiten por recoger más pilas y el ganador recibe un premio.",
+  "Campaña de datos impactantes: carteles que muestran cuántos litros de agua contamina una sola pila.",
+  "Bote de pilas para casa: regalar un pequeño recipiente para acumular pilas usadas y llevarlas luego al punto limpio.",
+  "Recogida puerta a puerta: un día al mes se recogen las pilas casa por casa junto con otros residuos.",
+  "Mapa de puntos de recogida: una app o web que muestra el contenedor de pilas más cercano.",
+  "Influencers y redes: retos en redes sociales donde la gente muestra cómo recicla sus pilas.",
+  "Mensaje en el envase: incluir en los paquetes de pilas nuevas un recordatorio y dónde reciclarlas.",
+  "Máquinas de reciclaje con recompensa: máquinas que aceptan pilas y devuelven puntos o vales."
+ ],
+ "ideas": [
+  {
+   "name": "Pilas con Premio",
+   "desc": "puntos de recogida en tiendas y supermercados donde cada pila entregada da puntos canjeables por descuentos locales.",
+   "grupo": "A"
+  },
+  {
+   "name": "Reto entre Colegios",
+   "desc": "competición entre colegios del barrio para ver cuál recoge más pilas en un mes, con un trofeo itinerante.",
+   "grupo": "A"
+  },
+  {
+   "name": "El Cajón de las Pilas",
+   "desc": "un cajón de cartón decorado que se reparte en hogares y oficinas para ir acumulando pilas usadas hasta que se llena.",
+   "grupo": "A"
+  },
+  {
+   "name": "Pila Muerta Busca Hogar",
+   "desc": "campaña en redes con humor que muestra a las pilas usadas como mascotas abandonadas que necesitan ser \"adoptadas\" por un punto limpio.",
+   "grupo": "A"
+  },
+  {
+   "name": "Recogida a Domicilio",
+   "desc": "la gente pega una pegatina en el buzón y un voluntario o el cartero pasa a recoger las pilas acumuladas una vez al mes.",
+   "grupo": "A"
+  },
+  {
+   "name": "Amnistía del cajón",
+   "desc": "un día al año se invita a vaciar el cajón de casa donde se acumulan las pilas viejas, sin preguntas ni reproches, con un punto de recogida en cada portal.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cinta de gastada",
+   "desc": "se regala una pegatina roja que se pega en cada pila agotada al sacarla del mando, para que nunca vuelva al cajón mezclada con las buenas y se vea qué toca llevar.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Repartidor de vuelta",
+   "desc": "el repartidor del súper o del paquete se lleva en una bolsita las pilas gastadas al entregar el pedido, aprovechando un viaje que ya existe.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Esquelas",
+   "desc": "cada contenedor lleva una esquela con la fecha de defunción de las pilas que recibe y el vecino firma un pésame divertido, convirtiendo la entrega en un pequeño funeral de barrio.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Guardián de la escalera",
+   "desc": "un bote junto a los buzones que cada semana cuida un vecino distinto, como un turno de basura, y que ese vecino lleva al punto limpio cuando se llena.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cambio de hora",
+   "desc": "aprovechar los dos días del año en que ya cambiamos relojes para una revisión de pilas de relojes, mandos y detectores de humo, con un recordatorio y el punto de entrega en el mismo gesto.",
+   "grupo": "B15"
+  },
+  {
+   "name": "El cartero se las lleva",
+   "desc": "un sobre prepago y rígido que se deja lleno de pilas gastadas en el buzón y que recoge el cartero en su ruta habitual, sin desplazarse a ningún punto limpio.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Pilas de botón, peligro en casa",
+   "desc": "campaña de seguridad infantil con pediatras y farmacias que presenta la pila de botón como un riesgo para bebés y pide retirarla, de modo que el reciclaje llega como consecuencia del miedo y no del medio ambiente.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Inspección de abuelo",
+   "desc": "los nietos reciben una cartilla para revisar mandos, relojes y juguetes de casa de los abuelos y sacar las pilas viejas, convirtiendo la visita familiar en una misión.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Probador de pilas en la ferretería",
+   "desc": "el comercio mide gratis con un voltímetro las pilas dudosas del cajón, devuelve las que aún sirven y se queda con las agotadas, de modo que el cliente ahorra y recicla en el mismo trámite.",
+   "grupo": "B15"
+  }
+ ]
+}

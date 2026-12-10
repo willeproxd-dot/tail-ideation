@@ -1,0 +1,10 @@
+Rueda de tareas: la app asigna las tareas por turnos rotativos cada semana para que nadie repita siempre lo mismo.
+Tareas por puntos: cada tarea vale puntos según su esfuerzo y la app equilibra el total de cada compañero.
+Subasta de tareas: los compañeros pujan con puntos por librarse de las tareas que menos les gustan.
+Recordatorios inteligentes: avisos push cuando toca tu tarea y un aviso al grupo si se queda sin hacer.
+Foto de prueba: para marcar una tarea como hecha hay que subir una foto del resultado.
+Calendario compartido: vista semanal con todas las tareas del piso sincronizada con Google Calendar.
+Intercambio de turnos: si no puedes hacer tu tarea, la ofreces y otro compañero la acepta a cambio de otra.
+Ranking mensual: clasificación de quién ha cumplido más, con un pequeño premio o castigo acordado por el piso.
+Lista de la compra integrada: además de tareas, una lista común y un registro de gastos compartidos.
+Modo vacaciones: si alguien se va unos días, la app redistribuye sus tareas y se las compensa al volver.

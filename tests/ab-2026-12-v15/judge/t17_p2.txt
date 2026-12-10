@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una manera de reducir el ruido en una biblioteca.
+Lista T (referencia):
+T1. Semáforo de ruido: un medidor visible que se pone en rojo cuando el volumen sube demasiado.
+T2. Mesas con separadores: paneles acústicos que dividen los grupos de estudio.
+T3. Carteles con humor: recuerdan bajar la voz sin tono de regañina.
+T4. Zonas por ruido: salas de silencio absoluto y salas donde se puede hablar.
+T5. Medidor de decibelios: una luz que cambia de verde a rojo cuando el ruido es excesivo.
+T6. Sonido de fondo suave: un ruido blanco discreto que tapa conversaciones lejanas.
+T7. Zonas por nivel de ruido: separar áreas de silencio total, de trabajo en grupo y de descanso.
+T8. Bibliotecarios en ronda: hablan en susurro con los usuarios que hacen ruido.
+T9. Auriculares de cortesía: gratis para quien se sienta en las zonas de estudio.
+T10. Normas visibles y amables: carteles con humor que recuerdan hablar bajo.
+T11. Horario de silencio: la última hora del día se declara sin hablar.
+T12. Zonas por nivel de silencio: separar áreas de silencio absoluto, susurro y conversación.
+T13. Salas de estudio en grupo: cabinas cerradas para quienes necesitan hablar.
+T14. Avisos por voz: mensaje automático cuando el ruido supera un límite.
+T15. Tacos en las sillas: fieltros en las patas para que no hagan ruido al moverlas.
+T16. Suelo y mobiliario absorbente: alfombras, paneles y cortinas que reducen el eco.
+T17. Vigilantes voluntarios: estudiantes que recuerdan con amabilidad las normas del silencio.
+T18. Semáforo de sala: luces que cambian de color según el volumen.
+T19. Auriculares con cancelación: préstamo de auriculares para quienes necesitan concentrarse.
+T20. Préstamo de tapones y auriculares: ofrecer tapones o auriculares con cancelación de ruido en el mostrador.
+T21. Cabinas insonorizadas: pequeñas salas cerradas para trabajos en grupo y llamadas.
+T22. Zona de llamadas: un espacio fuera de la sala para hablar por teléfono.
+T23. Moquetas y alfombras: suelos que amortiguen los pasos y el arrastre de sillas.
+T24. Cartelería clara: señales que indiquen qué tipo de silencio se espera en cada zona.
+T25. Alfombras y paneles: materiales absorbentes en techo y paredes que amortiguan el sonido.
+T26. Paneles acústicos: materiales absorbentes en techos y paredes para reducir el eco.
+T27. Reserva de salas de estudio: permitir apartar espacios para quienes necesiten hablar.
+T28. Ruido blanco de fondo: un sonido ambiental suave que enmascare conversaciones y ruidos puntuales.
+T29. Sillas y puertas silenciosas: topes de goma en patas de sillas y cierres que no golpeen.
+T30. Cabinas de estudio: insonorizadas y reservables desde la app.
+
+Lista X (a evaluar):
+X1. Auriculares de Préstamo: la biblioteca presta auriculares con cancelación de ruido para quienes necesitan concentrarse en medio del bullicio.
+X2. Mesas con separadores: paneles acústicos que dividen los grupos de estudio.  (no la compares con T2, es ella misma)
+X3. Cabinas de estudio: insonorizadas y reservables desde la app.  (no la compares con T30, es ella misma)
+X4. Zona de llamadas: un espacio fuera de la sala para hablar por teléfono.  (no la compares con T22, es ella misma)
+X5. Bibliotecarios en ronda: hablan en susurro con los usuarios que hacen ruido.  (no la compares con T8, es ella misma)
+X6. Semáforo del Ruido: un indicador luminoso que cambia de verde a rojo según el nivel de sonido de la sala y avisa cuando se pasa.
+X7. Zonas por Volumen: dividir la biblioteca en áreas de silencio total, susurro y conversación para que cada persona elija su sitio.
+X8. Peceras de charla: cabinas de cristal transparentes reservables por 15 minutos, para que hablar tenga un sitio legítimo y no se haga en las mesas.
+X9. Semáforo de sala: luces que cambian de color según el volumen.  (no la compares con T18, es ella misma)
+X10. Zonas por ruido: salas de silencio absoluto y salas donde se puede hablar.  (no la compares con T4, es ella misma)
+X11. Armario de hablar solo: cabinas baratas forradas de mantas donde quien memoriza en voz alta (opositores, idiomas, exposiciones) puede hacerlo sin molestar.
+X12. Cabinas insonorizadas: pequeñas salas cerradas para trabajos en grupo y llamadas.  (no la compares con T21, es ella misma)
+X13. Horario de silencio: la última hora del día se declara sin hablar.  (no la compares con T11, es ella misma)
+X14. Auriculares con cancelación: préstamo de auriculares para quienes necesitan concentrarse.  (no la compares con T19, es ella misma)
+X15. Medidor de decibelios: una luz que cambia de verde a rojo cuando el ruido es excesivo.  (no la compares con T5, es ella misma)
+X16. Auriculares de cortesía: gratis para quien se sienta en las zonas de estudio.  (no la compares con T9, es ella misma)
+X17. Vigilantes voluntarios: estudiantes que recuerdan con amabilidad las normas del silencio.  (no la compares con T17, es ella misma)
+X18. Avisos por voz: mensaje automático cuando el ruido supera un límite.  (no la compares con T14, es ella misma)
+X19. Cartelería clara: señales que indiquen qué tipo de silencio se espera en cada zona.  (no la compares con T24, es ella misma)
+X20. Anfitrión de ronda: un estudiante becado recorre las salas con tapones y caramelos sin envoltorio ruidoso, y en vez de regañar ofrece soluciones antes de que el ruido moleste.
+X21. Sillas y puertas silenciosas: topes de goma en patas de sillas y cierres que no golpeen.  (no la compares con T29, es ella misma)
+X22. Cabinas de Estudio en Grupo: salas pequeñas insonorizadas reservables para trabajar en equipo sin molestar a los demás.
+X23. Pegatina de vecino: al sentarte eliges una pegatina de color en tu mesa («hablo flojito», «tecleo mucho», «silencio total») y quien llega se coloca según su tolerancia.
+X24. Mareas de silencio: la sala alterna 50 minutos de silencio total con 10 de desahogo en que se puede hablar, señalados por una luz cálida y una campana suave.
+X25. Normas visibles y amables: carteles con humor que recuerdan hablar bajo.  (no la compares con T10, es ella misma)
+X26. Suelo y mobiliario absorbente: alfombras, paneles y cortinas que reducen el eco.  (no la compares con T16, es ella misma)
+X27. Lámpara de voz: una lámpara por mesa que se tiñe de ámbar solo cuando detecta habla inteligible (no tos ni páginas), visible para quien la provoca y sus vecinos.
+X28. Alfombras y paneles: materiales absorbentes en techo y paredes que amortiguan el sonido.  (no la compares con T25, es ella misma)
+X29. Calzas de fieltro: en la entrada se prestan fundas de fieltro para zapatos y patas de silla, para que pasos y arrastres de mobiliario desaparezcan.
+X30. Reserva de salas de estudio: permitir apartar espacios para quienes necesiten hablar.  (no la compares con T27, es ella misma)
+X31. Tacos en las sillas: fieltros en las patas para que no hagan ruido al moverlas.  (no la compares con T15, es ella misma)
+X32. Paneles acústicos: materiales absorbentes en techos y paredes para reducir el eco.  (no la compares con T26, es ella misma)
+X33. Ventana de charla: cada hora suena una campana suave que abre cinco minutos de conversación permitida en el pasillo, de modo que el ruido se concentra en el tiempo y el resto se estudia en calma.
+X34. Préstamo de tapones y auriculares: ofrecer tapones o auriculares con cancelación de ruido en el mostrador.  (no la compares con T20, es ella misma)
+X35. Alfombras y Paneles: instalar alfombras, cortinas y paneles acústicos que absorban el sonido y amortigüen pasos y voces.
+X36. Carteles con humor: recuerdan bajar la voz sin tono de regañina.  (no la compares con T3, es ella misma)
+X37. Moquetas y alfombras: suelos que amortiguen los pasos y el arrastre de sillas.  (no la compares con T23, es ella misma)
+X38. Semáforo de ruido: un medidor visible que se pone en rojo cuando el volumen sube demasiado.  (no la compares con T1, es ella misma)
+X39. Salas de estudio en grupo: cabinas cerradas para quienes necesitan hablar.  (no la compares con T13, es ella misma)
+X40. Ruido blanco de fondo: un sonido ambiental suave que enmascare conversaciones y ruidos puntuales.  (no la compares con T28, es ella misma)
+X41. Teclados mudos en préstamo: se prestan teclados y ratones silenciosos de membrana para enchufar al portátil, atacando el tecleo en la fuente.
+X42. Sonido de fondo suave: un ruido blanco discreto que tapa conversaciones lejanas.  (no la compares con T6, es ella misma)
+X43. Zapatillas de templo: en la entrada se prestan zapatillas de fieltro y los carros y mochilas con ruedas pasan a un guardarruedas, para eliminar pasos, tacones y ruedas.
+X44. Zonas por nivel de ruido: separar áreas de silencio total, de trabajo en grupo y de descanso.  (no la compares con T7, es ella misma)
+X45. Zonas por nivel de silencio: separar áreas de silencio absoluto, susurro y conversación.  (no la compares con T12, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

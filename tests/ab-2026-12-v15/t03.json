@@ -1,0 +1,112 @@
+{
+ "title": "un evento para que los vecinos de un barrio se conozcan",
+ "typical": [
+  "Mesa de vecinos: mesas largas en la calle donde cada uno trae un plato para compartir.",
+  "Paseo de puertas abiertas: los vecinos enseñan sus casas o patios durante una tarde.",
+  "Bingo de barrio: juego con premios donados por tiendas locales y vecinos.",
+  "Biblioteca de calle: intercambio de libros y objetos que se dejan en una caja compartida.",
+  "Taller de arreglos: vecinos que reparan juntos bicis, electrodomésticos y ropa.",
+  "Cine al aire libre: proyección de películas en una pared o plaza, votada por el barrio.",
+  "Mapa humano: cada vecino marca en un mural su casa y una habilidad que puede ofrecer.",
+  "Torneo de barrio: torneo de juegos de mesa en el bar de la esquina.",
+  "Huerto colectivo: un día de siembra y cosecha con quien se acerque.",
+  "Yincana de barrio: equipos por calles que resuelven pistas sobre la historia local.",
+  "Cena de portal: una mesa larga en la calle donde cada vecino trae un plato para compartir.",
+  "Mercadillo de intercambio: un día para cambiar ropa, libros y juguetes que ya no se usan.",
+  "Fiesta de bienvenida: una celebración para los nuevos vecinos con presentaciones y música en directo.",
+  "Torneo de juegos: competiciones de petanca, ajedrez y juegos de mesa para todas las edades.",
+  "Ruta fotográfica: un paseo por el barrio donde se descubren rincones y se comparten historias.",
+  "Cine al aire libre: una proyección en la plaza con palomitas y mantas para todos.",
+  "Taller de oficios: vecinos que enseñan lo que saben, como cocina, costura o bricolaje.",
+  "Huerto comunitario: una jornada para plantar y cuidar un huerto compartido en un solar.",
+  "Concurso de postres: una competición amistosa de recetas del barrio con jurado improvisado.",
+  "Mural colectivo: pintar entre todos una pared del barrio con ideas aportadas por los vecinos.",
+  "Comida popular: una mesa larga en la calle donde cada vecino trae un plato para compartir.",
+  "Mercadillo de intercambio: los vecinos cambian ropa, libros y objetos que ya no usan.",
+  "Fiesta de bienvenida a nuevos vecinos: un encuentro trimestral para presentar a quienes acaban de llegar al barrio.",
+  "Ruta por los portales: un recorrido en el que algunos vecinos abren su casa o su patio y cuentan su historia.",
+  "Torneo de juegos de mesa: una tarde en la plaza con mesas de juegos mezclando edades y vecinos.",
+  "Cine de verano en la plaza: proyección al aire libre con sillas que trae cada uno.",
+  "Huerto comunitario: una jornada para montar y plantar un huerto que luego cuidan entre todos.",
+  "Taller de habilidades: vecinos que enseñan a otros algo que saben hacer, como cocinar, coser o reparar bicis.",
+  "Gymkana de barrio: equipos mixtos que recorren el barrio resolviendo pruebas en comercios y rincones.",
+  "Concierto de balcones: músicos del barrio tocan desde sus balcones mientras los vecinos escuchan en la calle."
+ ],
+ "ideas": [
+  {
+   "name": "Cena de Portales",
+   "desc": "cada vecino cocina un plato y se montan mesas largas en la calle cortada para cenar todos juntos.",
+   "grupo": "A"
+  },
+  {
+   "name": "Mercadillo del Trastero",
+   "desc": "los vecinos sacan objetos que ya no usan para intercambiarlos o regalarlos en la plaza.",
+   "grupo": "A"
+  },
+  {
+   "name": "Gymkana del Barrio",
+   "desc": "un juego de pistas por comercios y rincones del barrio donde se forman equipos de vecinos mezclados.",
+   "grupo": "A"
+  },
+  {
+   "name": "Concierto de Balcones",
+   "desc": "los vecinos con instrumentos tocan desde sus balcones mientras el resto escucha en la calle.",
+   "grupo": "A"
+  },
+  {
+   "name": "Cuéntame tu Calle",
+   "desc": "una tarde donde los más mayores explican la historia del barrio y los jóvenes la graban en vídeo.",
+   "grupo": "A"
+  },
+  {
+   "name": "Pasaporte de portales",
+   "desc": "durante una tarde cada portal, patio o azotea abre con una pequeña sorpresa y los vecinos recorren el barrio con un pasaporte que sella cada comunidad.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cartero inverso",
+   "desc": "cada vecino que se apunta recibe en su buzón una nota, dibujo o receta de otro sorteado, y la fiesta es el encuentro entre remitentes y destinatarios.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Mapa de recuerdos",
+   "desc": "un plano gigante del barrio en la plaza donde la gente clava chinchetas y cuenta anécdotas o enseña fotos antiguas de cada esquina.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Mesas de una pregunta",
+   "desc": "sillas por parejas en la calle con una pregunta distinta cada diez minutos, como citas rápidas pero entre vecinos, y rotación al sonar una campana.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Apagón con velas",
+   "desc": "una hora de la noche en que se apagan las luces de portales y plaza, y los vecinos salen con sillas y velas a charlar sin pantallas.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Cena de portal a ciegas",
+   "desc": "cada escalera cocina un plato que se sirve en otra escalera sin decir quién lo ha hecho, y se adivina al final.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Museo de portal",
+   "desc": "cada vecino expone en su portal un objeto de su vida con su historia, y el barrio lo recorre como una ruta.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Hora de las sillas",
+   "desc": "una tarde al mes todos sacan una silla a la acera durante una hora, sin programa ni organizador.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Ventanas con oficio",
+   "desc": "cada vecino pega en su ventana un cartel de \"sé hacer...\" y un paseo permite pedir o ofrecer ayuda.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Radio del telefonillo",
+   "desc": "durante una tarde, una voz voluntaria llama a los telefonillos para contar un cuento o poner una canción.",
+   "grupo": "B15"
+  }
+ ]
+}

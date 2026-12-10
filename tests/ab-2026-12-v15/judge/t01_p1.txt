@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una app para que los compañeros de piso repartan las tareas de casa.
+Lista T (referencia):
+T1. Rueda de tareas: la app asigna las tareas por turnos rotativos cada semana para que nadie repita siempre lo mismo.
+T2. Rotaria: rueda semanal que reparte las tareas de casa y las cambia cada semana.
+T3. Retos y logros: insignias y rachas por cumplir tareas a tiempo para hacer el reparto más divertido.
+T4. Caja común: fondo para productos compartidos con recordatorios de reposición.
+T5. Foto de prueba: para marcar una tarea como hecha hay que subir una foto del resultado.
+T6. Reuniones exprés: un recordatorio mensual para revisar el reparto y ajustar quejas o cambios.
+T7. Modo vacaciones: si alguien se va unos días, la app redistribuye sus tareas y se las compensa al volver.
+T8. Tareas por puntos: cada tarea vale puntos según su esfuerzo y la app equilibra el total de cada compañero.
+T9. Tareas en pareja: asigna tareas en parejas para que nadie cargue solo con lo pesado.
+T10. Verificación con foto: el que termina una tarea sube una foto para que el resto confirme que está hecha.
+T11. Recado: tablero compartido de tareas con avisos que se cierran al completarse.
+T12. Recordatorios inteligentes: avisos push cuando toca tu tarea y un aviso al grupo si se queda sin hacer.
+T13. Balanza: registra quién hizo cada tarea y calcula quién debe más tiempo de limpieza.
+T14. Rueda de tareas: una ruleta semanal que asigna automáticamente quién hace qué y rota para que sea justo.
+T15. Calendario compartido: una vista semanal con todas las tareas, fechas límite y estado de cada una.
+T16. Turno justo: asigna tareas según horario y disponibilidad de cada compañero.
+T17. Intercambio de turnos: si no puedes hacer tu tarea, la ofreces y otro compañero la acepta a cambio de otra.
+T18. Lista de la compra común: una lista compartida con gastos que se dividen automáticamente entre todos.
+T19. Ranking mensual: clasificación de quién ha cumplido más, con un pequeño premio o castigo acordado por el piso.
+T20. Modo juez: un árbitro automático que decide por votación las disputas de limpieza.
+T21. Puntos de piso: cada tarea vale puntos canjeables por cosas comunes como la compra.
+T22. Recordatorios amistosos: notificaciones suaves con humor que avisan de las tareas pendientes sin generar conflictos.
+T23. Sistema de puntos: cada tarea vale puntos según su dureza y la app equilibra el esfuerzo total de cada persona.
+T24. Subasta de tareas: los compañeros pujan con puntos por librarse de las tareas que menos les gustan.
+T25. Calendario compartido: vista semanal con todas las tareas del piso sincronizada con Google Calendar.
+T26. Lista de la compra integrada: además de tareas, una lista común y un registro de gastos compartidos.
+T27. Ranking del piso: una clasificación amistosa con premios simbólicos, como elegir la película del viernes.
+T28. Brújula de suciedad: cada habitación tiene un indicador de cuánto necesita limpieza.
+T29. Apuesta semanal: quien incumple paga una pequeña penalización acordada de antemano.
+T30. Intercambio de tareas: un mercado interno donde puedes cambiar fregar platos por sacar la basura con otro compañero.
+
+Lista X (a evaluar):
+X1. Caja común: fondo para productos compartidos con recordatorios de reposición.  (no la compares con T4, es ella misma)
+X2. Lista de la compra común: una lista compartida con gastos que se dividen automáticamente entre todos.  (no la compares con T18, es ella misma)
+X3. Trueque de Marrones: permite intercambiar tareas con un compañero, por ejemplo "yo saco la basura si tú limpias el baño".
+X4. Ranking mensual: clasificación de quién ha cumplido más, con un pequeño premio o castigo acordado por el piso.  (no la compares con T19, es ella misma)
+X5. Brújula de suciedad: cada habitación tiene un indicador de cuánto necesita limpieza.  (no la compares con T28, es ella misma)
+X6. Foto de la verdad: cada semana se fotografían cocina y baño y la app propone tareas solo donde hay desorden real, no por turno fijo.
+X7. Parte de traspaso: quien deja una tarea a medias escribe una nota de relevo y la tarea pasa a otro compañero, sin regañinas ni puntos negativos.
+X8. Intercambio de tareas: un mercado interno donde puedes cambiar fregar platos por sacar la basura con otro compañero.  (no la compares con T30, es ella misma)
+X9. Puntos de piso: cada tarea vale puntos canjeables por cosas comunes como la compra.  (no la compares con T21, es ella misma)
+X10. Rueda de tareas: una ruleta semanal que asigna automáticamente quién hace qué y rota para que sea justo.  (no la compares con T14, es ella misma)
+X11. Acta de domingo: cada semana la app redacta un acta breve estilo junta de vecinos con lo hecho y tres acuerdos, para tratar las quejas como un ritual y no como una bronca.
+X12. Turno justo: asigna tareas según horario y disponibilidad de cada compañero.  (no la compares con T16, es ella misma)
+X13. Modo vacaciones: si alguien se va unos días, la app redistribuye sus tareas y se las compensa al volver.  (no la compares con T7, es ella misma)
+X14. Foto Prueba: al terminar una tarea se sube una foto del resultado y los demás la validan con un pulgar.
+X15. Modo juez: un árbitro automático que decide por votación las disputas de limpieza.  (no la compares con T20, es ella misma)
+X16. Recordatorio Amable: avisa con mensajes graciosos y personalizados a quien lleva demasiado tiempo sin cumplir su tarea.
+X17. Rotaria: rueda semanal que reparte las tareas de casa y las cambia cada semana.  (no la compares con T2, es ella misma)
+X18. Puntos de Piso: cada tarea hecha suma puntos y al final del mes quien menos tiene invita a la cena.
+X19. Tareas por puntos: cada tarea vale puntos según su esfuerzo y la app equilibra el total de cada compañero.  (no la compares con T8, es ella misma)
+X20. Guardia de la casa: en vez de una lista, cada día hay un guardián rotatorio que cubre todo lo que surja, como una guardia de hospital.
+X21. Reuniones exprés: un recordatorio mensual para revisar el reparto y ajustar quejas o cambios.  (no la compares con T6, es ella misma)
+X22. Mapa de molestias: en un plano del piso cada compañero toca el rincón que le agobia y la tarea del día sale del punto con más toques, no de un calendario.
+X23. Retos y logros: insignias y rachas por cumplir tareas a tiempo para hacer el reparto más divertido.  (no la compares con T3, es ella misma)
+X24. Ranking del piso: una clasificación amistosa con premios simbólicos, como elegir la película del viernes.  (no la compares con T27, es ella misma)
+X25. Rueda de tareas: la app asigna las tareas por turnos rotativos cada semana para que nadie repita siempre lo mismo.  (no la compares con T1, es ella misma)
+X26. Sistema de puntos: cada tarea vale puntos según su dureza y la app equilibra el esfuerzo total de cada persona.  (no la compares con T23, es ella misma)
+X27. Recado: tablero compartido de tareas con avisos que se cierran al completarse.  (no la compares con T11, es ella misma)
+X28. Apuesta semanal: quien incumple paga una pequeña penalización acordada de antemano.  (no la compares con T29, es ella misma)
+X29. Subasta de tareas: los compañeros pujan con puntos por librarse de las tareas que menos les gustan.  (no la compares con T24, es ella misma)
+X30. Subasta de minutos: cada tarea se adjudica a quien se ofrece a hacerla en menos tiempo real, y la app compara lo prometido con el cronómetro para ajustar la confianza.
+X31. Balanza: registra quién hizo cada tarea y calcula quién debe más tiempo de limpieza.  (no la compares con T13, es ella misma)
+X32. Recordatorios amistosos: notificaciones suaves con humor que avisan de las tareas pendientes sin generar conflictos.  (no la compares con T22, es ella misma)
+X33. Tareas en pareja: asigna tareas en parejas para que nadie cargue solo con lo pesado.  (no la compares con T9, es ella misma)
+X34. Foto de prueba: para marcar una tarea como hecha hay que subir una foto del resultado.  (no la compares con T5, es ella misma)
+X35. Banco de horas del piso: las tareas se pagan en horas y se pueden cambiar por habilidades (uno cocina, otro arregla cosas), con saldo visible.
+X36. Calendario compartido: una vista semanal con todas las tareas, fechas límite y estado de cada una.  (no la compares con T15, es ella misma)
+X37. Mercado de manías: cada uno marca qué tareas odia y cuáles le dan igual, y la app cruza los gustos como un emparejador para que nadie haga lo que más detesta.
+X38. Subasta de marrones: cada semana las tareas se subastan con fichas de favor, y quien más odia una paga más para librarse y otro la cobra.
+X39. Testigo viajero: una sola tarea del día pasa de mano en mano como un relevo, y quien la recibe la hace o la devuelve gastando un comodín que ganó antes.
+X40. Intercambio de turnos: si no puedes hacer tu tarea, la ofreces y otro compañero la acepta a cambio de otra.  (no la compares con T17, es ella misma)
+X41. Calendario compartido: vista semanal con todas las tareas del piso sincronizada con Google Calendar.  (no la compares con T25, es ella misma)
+X42. Rueda de Tareas: una app que asigna las tareas semanales al azar y rota los turnos para que nadie siempre friegue.
+X43. Recordatorios inteligentes: avisos push cuando toca tu tarea y un aviso al grupo si se queda sin hacer.  (no la compares con T12, es ella misma)
+X44. Lista de la compra integrada: además de tareas, una lista común y un registro de gastos compartidos.  (no la compares con T26, es ella misma)
+X45. Verificación con foto: el que termina una tarea sube una foto para que el resto confirme que está hecha.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

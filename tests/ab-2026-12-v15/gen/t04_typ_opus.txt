@@ -1,0 +1,10 @@
+Botella con marcas horarias: una botella con líneas que indican cuánto deberías haber bebido a cada hora.
+Botella inteligente que brilla: se ilumina cuando llevas un rato sin beber para recordártelo.
+App de seguimiento: registras cada vaso y la app te manda recordatorios y muestra tu progreso diario.
+Agua con sabor natural: añadir fruta, pepino o menta al agua para que apetezca más.
+Regla del vaso por hábito: beber un vaso cada vez que haces algo rutinario, como ir al baño o abrir el correo.
+Retos con amigos: competiciones semanales en grupo para ver quién llega antes a su objetivo de agua.
+Fuentes en lugares visibles: más fuentes y dispensadores en oficinas y escuelas para tener el agua siempre a mano.
+Botella siempre a la vista: dejar una botella llena en la mesa de trabajo como recordatorio visual.
+Pajita con contador: una pajita o tapón que mide cuánto bebes y lo sincroniza con el móvil.
+Gamificación con mascota: una planta o mascota virtual que crece si bebes y se marchita si no lo haces.

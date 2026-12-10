@@ -1,0 +1,5 @@
+Mercado de manías: cada uno marca qué tareas odia y cuáles le dan igual, y la app cruza los gustos como un emparejador para que nadie haga lo que más detesta.
+Mapa de molestias: en un plano del piso cada compañero toca el rincón que le agobia y la tarea del día sale del punto con más toques, no de un calendario.
+Testigo viajero: una sola tarea del día pasa de mano en mano como un relevo, y quien la recibe la hace o la devuelve gastando un comodín que ganó antes.
+Subasta de minutos: cada tarea se adjudica a quien se ofrece a hacerla en menos tiempo real, y la app compara lo prometido con el cronómetro para ajustar la confianza.
+Acta de domingo: cada semana la app redacta un acta breve estilo junta de vecinos con lo hecho y tres acuerdos, para tratar las quejas como un ritual y no como una bronca.

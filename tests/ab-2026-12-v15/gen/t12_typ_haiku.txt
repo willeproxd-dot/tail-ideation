@@ -1,0 +1,10 @@
+Tirada rápida: los jugadores colocan fichas en una cuadrícula y gana quien consigue tres seguidas.
+Mercado de frutas: en cada ronda se subastan cartas de fruta y se vende en diez minutos.
+Carrera de pasillo: cartas de movimiento para llegar primero a la meta.
+Asalto al tesoro: cartas de pistas que se reparten y se resuelven por turnos.
+Pirata en alta mar: tablero pequeño con barcos que se hunden según los dados.
+Construcción de torre: cartas de piezas que se apilan sin que la torre se caiga.
+Calle de tiendas: cada jugador abre un puesto y vende durante tres rondas.
+Bosque de setas: recoger setas con cartas y evitar las venenosas.
+Nave espacial: reparte cartas de tripulación y arregla el motor antes de que acabe el tiempo.
+Duelo de palabras: cartas de letras para formar palabras y puntuar.

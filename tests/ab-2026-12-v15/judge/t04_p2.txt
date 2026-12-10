@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una forma de que la gente beba más agua durante el día.
+Lista T (referencia):
+T1. Agua con sabor natural: añadir fruta, pepino o menta al agua para que apetezca más.
+T2. Pulsera de hidratación: detecta el movimiento y avisa cuando toca beber.
+T3. Pausa del café: cada café se acompaña de un vaso de agua obligatorio.
+T4. Botella con recordatorios: luz o vibración que avisa cada hora de beber un trago.
+T5. Reto con amigos: una competición grupal donde cada uno registra su consumo diario.
+T6. Recompensas: ganar puntos o descuentos por cumplir el objetivo de hidratación diaria.
+T7. Botella con marcas horarias: una botella con líneas que indican cuánto deberías haber bebido a cada hora.
+T8. Grifo con filtro: agua fría y con gas en el trabajo para que apetezca más.
+T9. Desafío de 30 días: registro en el móvil con pequeñas recompensas.
+T10. Botella sensor: una botella conectada que mide lo que bebes y se ilumina cuando llevas mucho sin beber.
+T11. Comer agua: fruta y verdura con mucho líquido en las comidas.
+T12. Recordatorios inteligentes: notificaciones en el móvil que avisan cada cierto tiempo para beber un vaso.
+T13. Botella inteligente que brilla: se ilumina cuando llevas un rato sin beber para recordártelo.
+T14. Vaso con marcas de hora: indica cuánto beber según el reloj del día.
+T15. Retos con amigos: competiciones semanales en grupo para ver quién llega antes a su objetivo de agua.
+T16. Agua con sabor natural: añadir rodajas de fruta o hierbas para que resulte más apetecible.
+T17. Educación visual: carteles y pegatinas que muestran los beneficios de beber agua en lugares clave.
+T18. Marcador de litros: tabla en la mesa de trabajo con una pegatina por cada vaso completado.
+T19. Hábito ligado a rutinas: beber un vaso al levantarte, antes de comer y al terminar de trabajar.
+T20. Gamificación con mascota: una planta o mascota virtual que crece si bebes y se marchita si no lo haces.
+T21. Botella con marcas horarias: una botella graduada que indica cuánto deberías haber bebido a cada hora.
+T22. Pajita con contador: una pajita o tapón que mide cuánto bebes y lo sincroniza con el móvil.
+T23. Regla del vaso por hábito: beber un vaso cada vez que haces algo rutinario, como ir al baño o abrir el correo.
+T24. Fuentes en lugares visibles: más fuentes y dispensadores en oficinas y escuelas para tener el agua siempre a mano.
+T25. Juego de equipo: la oficina compite por litros entre departamentos.
+T26. App de seguimiento: registras cada vaso y la app te manda recordatorios y muestra tu progreso diario.
+T27. Fuentes accesibles: más puntos de agua gratis en oficinas, calles y centros educativos.
+T28. Botella siempre a la vista: dejar una botella llena en la mesa de trabajo como recordatorio visual.
+T29. Infusiones frías: preparar tés e infusiones sin azúcar para tener opciones variadas.
+T30. Agua con sabor: infusión de fruta y hierbas que se prepara en la nevera.
+
+Lista X (a evaluar):
+X1. Marcas en la Botella: una botella con horas marcadas en el lateral que indica cuánto deberías llevar bebido en cada momento.
+X2. Pulsera de hidratación: detecta el movimiento y avisa cuando toca beber.  (no la compares con T2, es ella misma)
+X3. Agua con sabor: infusión de fruta y hierbas que se prepara en la nevera.  (no la compares con T30, es ella misma)
+X4. Pajita con contador: una pajita o tapón que mide cuánto bebes y lo sincroniza con el móvil.  (no la compares con T22, es ella misma)
+X5. Grifo con filtro: agua fría y con gas en el trabajo para que apetezca más.  (no la compares con T8, es ella misma)
+X6. Agua con Sabor Natural: infusiones de fruta y hierbas preparadas en la nevera para que beber agua resulte más apetecible.
+X7. Botella Inteligente: una botella con sensor que se ilumina o vibra cuando llevas mucho rato sin beber.
+X8. Semáforo del baño: una tarjeta de colores junto al váter para comparar el color de la orina y saber al instante si hoy vas justo de agua, sin apps ni aparatos.
+X9. Marcador de litros: tabla en la mesa de trabajo con una pegatina por cada vaso completado.  (no la compares con T18, es ella misma)
+X10. Botella con recordatorios: luz o vibración que avisa cada hora de beber un trago.  (no la compares con T4, es ella misma)
+X11. Brindis de pausa: la pausa del café se sustituye por un brindis con agua entre dos compañeros, que se piden cuentas mutuamente.
+X12. Botella con marcas horarias: una botella graduada que indica cuánto deberías haber bebido a cada hora.  (no la compares con T21, es ella misma)
+X13. Comer agua: fruta y verdura con mucho líquido en las comidas.  (no la compares con T11, es ella misma)
+X14. Hábito ligado a rutinas: beber un vaso al levantarte, antes de comer y al terminar de trabajar.  (no la compares con T19, es ella misma)
+X15. Reto con amigos: una competición grupal donde cada uno registra su consumo diario.  (no la compares con T5, es ella misma)
+X16. Desafío de 30 días: registro en el móvil con pequeñas recompensas.  (no la compares con T9, es ella misma)
+X17. Educación visual: carteles y pegatinas que muestran los beneficios de beber agua en lugares clave.  (no la compares con T17, es ella misma)
+X18. Vaso con marcas de hora: indica cuánto beber según el reloj del día.  (no la compares con T14, es ella misma)
+X19. Fuentes en lugares visibles: más fuentes y dispensadores en oficinas y escuelas para tener el agua siempre a mano.  (no la compares con T24, es ella misma)
+X20. Jarra de relevo: una jarra grande compartida en la mesa de la oficina o de casa, y quien la deja vacía tiene que reponerla, así el grupo se hidrata por presión suave.
+X21. Infusiones frías: preparar tés e infusiones sin azúcar para tener opciones variadas.  (no la compares con T29, es ella misma)
+X22. Vaso por Hora: asociar un vaso de agua a hábitos fijos como llegar al trabajo, cada reunión o cada vez que desbloqueas el móvil.
+X23. Botella con fondo secreto: el interior de la botella esconde un dibujo o frase que solo se descubre al llegar al último trago.
+X24. Salado junto a la fuente: un cuenco de frutos secos ligeramente salados al lado del dispensador de agua, que provoca sed y convierte beber en el paso natural siguiente.
+X25. Botella sensor: una botella conectada que mide lo que bebes y se ilumina cuando llevas mucho sin beber.  (no la compares con T10, es ella misma)
+X26. Agua con sabor natural: añadir rodajas de fruta o hierbas para que resulte más apetecible.  (no la compares con T16, es ella misma)
+X27. Mitad para la planta: tienes una planta en la mesa a la que riegas con la mitad de cada vaso que te sirves, y si no bebes, se nota en lo mustia que está.
+X28. Juego de equipo: la oficina compite por litros entre departamentos.  (no la compares con T25, es ella misma)
+X29. Planta que bebe contigo: una maceta de escritorio se riega con la misma cantidad que tú bebes, y si no bebes se marchita.
+X30. Fuentes accesibles: más puntos de agua gratis en oficinas, calles y centros educativos.  (no la compares con T27, es ella misma)
+X31. Retos con amigos: competiciones semanales en grupo para ver quién llega antes a su objetivo de agua.  (no la compares con T15, es ella misma)
+X32. App de seguimiento: registras cada vaso y la app te manda recordatorios y muestra tu progreso diario.  (no la compares con T26, es ella misma)
+X33. Peaje de agua: una jarra con vasos junto a la puerta que cruzas siempre, de modo que beber un sorbo es un gesto automático al pasar.
+X34. Gamificación con mascota: una planta o mascota virtual que crece si bebes y se marchita si no lo haces.  (no la compares con T20, es ella misma)
+X35. Reto de Hidratación: una app con retos diarios y rachas, con amigos que compiten por llegar a la meta de litros.
+X36. Pausa del café: cada café se acompaña de un vaso de agua obligatorio.  (no la compares con T3, es ella misma)
+X37. Regla del vaso por hábito: beber un vaso cada vez que haces algo rutinario, como ir al baño o abrir el correo.  (no la compares con T23, es ella misma)
+X38. Agua con sabor natural: añadir fruta, pepino o menta al agua para que apetezca más.  (no la compares con T1, es ella misma)
+X39. Botella inteligente que brilla: se ilumina cuando llevas un rato sin beber para recordártelo.  (no la compares con T13, es ella misma)
+X40. Botella siempre a la vista: dejar una botella llena en la mesa de trabajo como recordatorio visual.  (no la compares con T28, es ella misma)
+X41. Hielo de colores: cubitos con ingredientes naturales que se disuelven poco a poco y cambian el color y el sabor del agua a lo largo de la mañana.
+X42. Recompensas: ganar puntos o descuentos por cumplir el objetivo de hidratación diaria.  (no la compares con T6, es ella misma)
+X43. Pausa de agua caliente: un ritual como el del té pero con agua caliente en tazas bonitas y termo, pensado para quienes en invierno rechazan el agua fría.
+X44. Botella con marcas horarias: una botella con líneas que indican cuánto deberías haber bebido a cada hora.  (no la compares con T7, es ella misma)
+X45. Recordatorios inteligentes: notificaciones en el móvil que avisan cada cierto tiempo para beber un vaso.  (no la compares con T12, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

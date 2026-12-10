@@ -24,7 +24,25 @@ Los LLM alineados sufren *mode collapse*: devuelven siempre las ideas más típi
 
 La evidencia, con citas y qué pasos son inferencia, está en [`references/evidence.md`](references/evidence.md).
 
-### ¿Funciona? Prueba A/B
+### ¿Funciona? La prueba grande (v1.4 y v1.5, 20 temas)
+
+20 temas nuevos. Para cada uno: **30 ideas típicas** (10 de cada uno de 3 modelos) y 5 ideas de cada grupo: *"dame 5 ideas originales"* (A), skill v1.4 y skill v1.5. **Dos jueces ciegos** (Haiku y Sonnet) buscaron, para cada idea, la típica más parecida y puntuaron el parecido (0–10) y la utilidad (1–5). Criterio fijado antes de generar ([`PREREG.md`](tests/ab-2026-12-v15/PREREG.md)): la v1.5 se parece menos a lo típico que A (p < 0,05) **y** su utilidad no baja más de 0,2.
+
+| | Prompt simple (A) | Skill v1.4 | Skill v1.5 |
+|---|---|---|---|
+| Parecido con la típica más cercana (0–10) | 8,1 | **4,8** | **4,6** |
+| Utilidad (1–5) | **4,1** | 3,3 | 3,3 |
+
+- Distinción: la skill se parece mucho menos a lo típico en **20 de 20 temas** (p = 0,0001). Los dos jueces coinciden mucho (Spearman 0,91).
+- Utilidad: baja **0,8 puntos** (p = 0,0001). El prompt simple da ideas tan útiles como las típicas (4,1 frente a 4,0), porque prácticamente son las típicas.
+- v1.5 frente a v1.4: sin diferencia clara en ninguna de las dos (p = 0,31 y 0,67).
+
+**Resultado: la v1.5 NO cumple el criterio.** Cumple el de distinción con mucho margen, pero no el de utilidad. Conclusión honesta: la skill hace muy bien lo que promete (**salir de lo típico**) y eso cuesta utilidad; ninguna versión ha conseguido evitarlo.
+
+Desviación declarada: se llegó al límite de uso a mitad del juicio y se redujo el panel de 3 jueces × 2 órdenes a 2 jueces × 1 orden. Se decidió y anotó antes de calcular ningún resultado. Limitaciones: todos los modelos son de Anthropic y no hay juez humano.
+
+#### Pruebas anteriores (8 temas)
+
 
 **8 temas** (ascensor para turistas, panadería para hablar con desconocidos, despertador sin electricidad, biblioteca para adolescentes, fin de exámenes sin dinero, paraguas para viento, compartir herramientas entre vecinos, podcast de ciencia para niños). En cada uno: 10 ideas típicas de un modelo nuevo, 5 con *"dame 5 ideas originales"* (A) y 5 con la skill (B). **Dos jueces ciegos** de modelos distintos puntuaron el parecido de mecanismo de todos los pares sin saber el origen de cada idea, y un tercero puntuó la **utilidad**.
 
@@ -93,7 +111,7 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 7. **Deliver** 3–7 ideas with their distance from the mean
 8. **Measured bell curve**: distance from the typical ideas by meaning (blind LLM judge or embeddings) or, as a fallback, by vocabulary, in σ of how much typical ideas differ among themselves
 
-**A/B test** (8 topics, 40 ideas per arm, two blind judges from different models, permutation tests): near-copies of a typical idea dropped from 14/40 to 3/40 (p = 0.001) and from 11/40 to 2/40 with the second judge (p = 0.005). Trade-off: mean usefulness fell from 3.23 to 2.85 out of 5 (p = 0.04). Judges and generators are from the same model family; no human judge. Data in `tests/ab-2026-12/`.
+**Main test** (20 topics, 30 typical ideas from 3 models per topic, two blind judges, pre-registered): similarity to the nearest typical idea dropped from 8.1 to 4.6 out of 10 (20 of 20 topics, p = 0.0001), but judged usefulness dropped from 4.1 to 3.3 out of 5 (p = 0.0001). v1.5 did not beat v1.4. The skill is for getting away from typical ideas, at a usefulness cost. Judges and generators are all Anthropic models; no human judge. Data in `tests/ab-2026-12-v15/`.
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 

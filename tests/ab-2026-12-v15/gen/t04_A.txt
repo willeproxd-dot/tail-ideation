@@ -1,0 +1,5 @@
+Botella Inteligente: una botella con sensor que se ilumina o vibra cuando llevas mucho rato sin beber.
+Reto de Hidratación: una app con retos diarios y rachas, con amigos que compiten por llegar a la meta de litros.
+Agua con Sabor Natural: infusiones de fruta y hierbas preparadas en la nevera para que beber agua resulte más apetecible.
+Vaso por Hora: asociar un vaso de agua a hábitos fijos como llegar al trabajo, cada reunión o cada vez que desbloqueas el móvil.
+Marcas en la Botella: una botella con horas marcadas en el lateral que indica cuánto deberías llevar bebido en cada momento.

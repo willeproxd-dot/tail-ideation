@@ -1,0 +1,5 @@
+Taquilla del portal: una consigna con código en el portal del edificio donde se deja lo prestado, con pizarra de fichas, para intercambiar cosas sin quedar ni usar app.
+Pegatina de buzón: iconos en el buzón indican lo que ofrece cada vecino (taladro, escalera, olla de 20 raciones), y quien necesita algo solo pasea por el portal y llama.
+Peaje en especie: lo prestado vuelve con algo hecho a mano en lugar de dinero, como un bizcocho tras usar la batidora, y la cultura del favor sustituye a la tarifa.
+Objetos con diario: cada herramienta lleva una libreta atada con su historial de usos, consejos y quién la tuvo, de modo que la confianza reside en el objeto y no en la persona.
+Rotación de estación: el día uno de cada mes los objetos grandes (ventilador, hinchable, esquís) pasan por turnos de piso en piso según un calendario del edificio.

@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una manera de que un equipo remoto se sienta equipo.
+Lista T (referencia):
+T1. Cafés virtuales: videollamadas cortas y sin agenda para charlar de temas no laborales.
+T2. Café virtual: encuentro de 15 minutos al azar entre dos personas cada semana.
+T3. Reuniones con ronda personal: empezar las reuniones preguntando cómo está cada uno.
+T4. Club de aficiones: grupos por intereses como cocina, lectura o senderismo.
+T5. Parejas aleatorias: emparejar cada semana a dos personas al azar para una charla de 15 minutos.
+T6. Cajas de bienvenida: enviar un paquete con detalles de la empresa a cada persona nueva.
+T7. Onboarding con mentor: asignar un compañero de referencia a cada nueva incorporación.
+T8. Encuentros presenciales: reunir al equipo en persona una o dos veces al año.
+T9. Vídeo de presentación: cada persona se graba en su rincón de trabajo.
+T10. Compañero de aprendizaje: formar parejas que se enseñan habilidades mutuamente.
+T11. Ronda de inicio: reuniones con cámara opcional y una ronda de cómo estás al empezar.
+T12. Canal social: un canal en Slack o Teams para compartir fotos, aficiones y cosas personales.
+T13. Canal de cosas buenas: cada uno comparte un logro o algo pequeño que le haya salido bien.
+T14. Café virtual semanal: una videollamada informal sin agenda para charlar de cualquier cosa.
+T15. Emparejamientos aleatorios: conectar cada semana a dos compañeros para una charla de veinte minutos.
+T16. Quedadas anuales: fin de semana para conocerse en persona.
+T17. Rituales de equipo: un daily o una reunión semanal con una ronda de cómo está cada uno.
+T18. Rituales de equipo: celebrar cumpleaños, hitos y logros con mensajes, vídeos o pequeños regalos.
+T19. Paquetes sorpresa: enviar a todos el mismo detalle a casa para abrirlo juntos en una llamada.
+T20. Regalo secreto: proyecto que el equipo organiza en pequeños grupos para sorprender a alguien.
+T21. Retos de equipo: un juego semanal de preguntas o trivial al final de la reunión.
+T22. Juegos online en equipo: sesiones de trivial, escape rooms virtuales o videojuegos cooperativos.
+T23. Canal de aficiones: un espacio en el chat para compartir fotos de mascotas, recetas y viajes.
+T24. Juegos online en equipo: sesiones de juegos como trivia o escape rooms virtuales.
+T25. Reconocimientos públicos: un espacio donde agradecer y celebrar los logros de los compañeros.
+T26. Retos compartidos: retos de pasos, lectura o cocina en los que participa todo el equipo.
+T27. Retrospectivas abiertas: espacios periódicos para hablar de lo que funciona y lo que se puede mejorar.
+T28. Mentoría cruzada: personas de distintos departamentos que se acompañan durante unos meses.
+T29. Lista de celebraciones: cumpleaños y logros anunciados en un tablón compartido.
+T30. Encuentros presenciales anuales: reunir al equipo en persona un par de veces al año.
+
+Lista X (a evaluar):
+X1. Club de aficiones: grupos por intereses como cocina, lectura o senderismo.  (no la compares con T4, es ella misma)
+X2. Rituales de equipo: celebrar cumpleaños, hitos y logros con mensajes, vídeos o pequeños regalos.  (no la compares con T18, es ella misma)
+X3. Canal de Rincón Personal: un canal compartido donde cada persona publica fotos de su escritorio, su mascota o su ciudad para conocerse mejor.
+X4. Paquetes sorpresa: enviar a todos el mismo detalle a casa para abrirlo juntos en una llamada.  (no la compares con T19, es ella misma)
+X5. Mentoría cruzada: personas de distintos departamentos que se acompañan durante unos meses.  (no la compares con T28, es ella misma)
+X6. Diccionario propio: el equipo mantiene un glosario de palabras inventadas y bromas internas que solo ellos entienden, y cada mes se vota la mejor entrada nueva para crear identidad con lenguaje.
+X7. Sombra silenciosa: dos compañeros de roles distintos comparten pantalla 30 minutos mientras uno trabaja y el otro solo mira en silencio, para entender de verdad lo que hace el otro.
+X8. Encuentros presenciales anuales: reunir al equipo en persona un par de veces al año.  (no la compares con T30, es ella misma)
+X9. Retos de equipo: un juego semanal de preguntas o trivial al final de la reunión.  (no la compares con T21, es ella misma)
+X10. Café virtual semanal: una videollamada informal sin agenda para charlar de cualquier cosa.  (no la compares con T14, es ella misma)
+X11. Cementerio de proyectos: un pequeño funeral con elogio fúnebre cuando se cancela un proyecto, para reconocer el trabajo hecho y cerrar bien lo que no salió.
+X12. Quedadas anuales: fin de semana para conocerse en persona.  (no la compares con T16, es ella misma)
+X13. Onboarding con mentor: asignar un compañero de referencia a cada nueva incorporación.  (no la compares con T7, es ella misma)
+X14. Juegos en Línea de los Viernes: sesiones cortas de juegos online o trivial en equipo para cerrar la semana con algo de diversión.
+X15. Regalo secreto: proyecto que el equipo organiza en pequeños grupos para sorprender a alguien.  (no la compares con T20, es ella misma)
+X16. Rituales de Equipo: pequeñas costumbres compartidas como una reunión de reconocimientos cada lunes donde se agradecen los logros de los demás.
+X17. Café virtual: encuentro de 15 minutos al azar entre dos personas cada semana.  (no la compares con T2, es ella misma)
+X18. Retiro Anual Presencial: una vez al año todo el equipo se reúne unos días en un lugar agradable para convivir y hacer actividades juntos.
+X19. Encuentros presenciales: reunir al equipo en persona una o dos veces al año.  (no la compares con T8, es ella misma)
+X20. Objeto itinerante: un objeto absurdo viaja por correo de casa en casa con un cuaderno, y cada persona añade algo y lo reenvía, dejando una historia física que pertenece solo al equipo.
+X21. Cajas de bienvenida: enviar un paquete con detalles de la empresa a cada persona nueva.  (no la compares con T6, es ella misma)
+X22. Parte meteorológico: cada lunes cada persona da el tiempo real de su ciudad y su estado interno en una frase, y entre todos se compone un parte del equipo que se lee en voz alta.
+X23. Reuniones con ronda personal: empezar las reuniones preguntando cómo está cada uno.  (no la compares con T3, es ella misma)
+X24. Retrospectivas abiertas: espacios periódicos para hablar de lo que funciona y lo que se puede mejorar.  (no la compares con T27, es ella misma)
+X25. Cafés virtuales: videollamadas cortas y sin agenda para charlar de temas no laborales.  (no la compares con T1, es ella misma)
+X26. Canal de aficiones: un espacio en el chat para compartir fotos de mascotas, recetas y viajes.  (no la compares con T23, es ella misma)
+X27. Ronda de inicio: reuniones con cámara opcional y una ronda de cómo estás al empezar.  (no la compares con T11, es ella misma)
+X28. Lista de celebraciones: cumpleaños y logros anunciados en un tablón compartido.  (no la compares con T29, es ella misma)
+X29. Juegos online en equipo: sesiones de juegos como trivia o escape rooms virtuales.  (no la compares con T24, es ella misma)
+X30. Ciudades hermanas: se emparejan dos miembros como ciudades gemelas y cada mes uno enseña en directo diez minutos de paseo por su barrio al otro.
+X31. Canal de cosas buenas: cada uno comparte un logro o algo pequeño que le haya salido bien.  (no la compares con T13, es ella misma)
+X32. Juegos online en equipo: sesiones de trivial, escape rooms virtuales o videojuegos cooperativos.  (no la compares con T22, es ella misma)
+X33. Vídeo de presentación: cada persona se graba en su rincón de trabajo.  (no la compares con T9, es ella misma)
+X34. Parejas aleatorias: emparejar cada semana a dos personas al azar para una charla de 15 minutos.  (no la compares con T5, es ella misma)
+X35. Presupuesto de barrio cruzado: cada mes el equipo reparte una pequeña cantidad entre causas locales de los barrios de sus miembros, y quien vive allí visita el sitio y lo cuenta a los demás.
+X36. Emparejamientos aleatorios: conectar cada semana a dos compañeros para una charla de veinte minutos.  (no la compares con T15, es ella misma)
+X37. Cuaderno viajero: un cuaderno de papel que viaja por correo postal de miembro en miembro, cada uno añade una página sobre su semana y lo reenvía, hasta que vuelve al primero.
+X38. Paisaje sonoro: cada mañana cada persona sube 15 segundos del sonido real de su ventana a un canal compartido, de modo que el equipo "oye" dónde vive cada uno sin hablar de trabajo.
+X39. Relevo de turno: al acabar su jornada, cada persona deja una nota de voz de un minuto a quien entra después, como el relevo de enfermeras, con lo pendiente y cómo se siente.
+X40. Rituales de equipo: un daily o una reunión semanal con una ronda de cómo está cada uno.  (no la compares con T17, es ella misma)
+X41. Reconocimientos públicos: un espacio donde agradecer y celebrar los logros de los compañeros.  (no la compares con T25, es ella misma)
+X42. Café Virtual Aleatorio: cada semana la herramienta empareja al azar a dos compañeros para una charla informal de 15 minutos sin hablar de trabajo.
+X43. Canal social: un canal en Slack o Teams para compartir fotos, aficiones y cosas personales.  (no la compares con T12, es ella misma)
+X44. Retos compartidos: retos de pasos, lectura o cocina en los que participa todo el equipo.  (no la compares con T26, es ella misma)
+X45. Compañero de aprendizaje: formar parejas que se enseñan habilidades mutuamente.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

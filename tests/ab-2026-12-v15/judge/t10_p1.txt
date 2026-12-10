@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un regalo de cumpleaños que no se pueda comprar.
+Lista T (referencia):
+T1. Carta escrita a mano: una carta personal contando lo que esa persona significa para ti.
+T2. Carta de promesa: vales escritos a mano para experiencias que solo se pueden cumplir juntos.
+T3. Clase particular: enseñarle algo que ame, como cocinar un plato o tocar un instrumento.
+T4. Día sin prisas: plan sin horario, solo con la hora de comer y dormir fijadas.
+T5. Cena cocinada por ti: preparar su comida favorita y montar una cena especial en casa.
+T6. Receta familiar: cocinar juntos un plato con significado y guardar la receta escrita a mano.
+T7. Recrear un recuerdo: volver a un lugar especial y repetir un momento importante que vivisteis juntos.
+T8. Vídeo de amigos y familia: un montaje con mensajes grabados por las personas que quiere.
+T9. Reto de cartas diarias: una nota por cada día durante un mes.
+T10. Búsqueda del tesoro: una gincana con pistas que lleva a lugares importantes para ambos.
+T11. Mapa de lugares compartidos: marcado con cada sitio que habéis visitado juntos.
+T12. Vales de favores: un talonario de vales canjeables por favores como un masaje, una cena o un día sin tareas.
+T13. Álbum de recuerdos: fotos y mensajes recopilados de amigos y familia durante un año.
+T14. Carta de recuerdos: una carta larga y sincera que recoge momentos vividos juntos.
+T15. Canción dedicada: componer o interpretar una canción pensada para esa persona.
+T16. Carta al futuro: para abrir dentro de un año, con predicciones y deseos.
+T17. Día planificado a medida: organizar un día entero con las cosas que más le gustan.
+T18. Cupones de tiempo: vales para cenas, paseos o favores que se canjean cuando quiera.
+T19. Tarro de 365 mensajes: un tarro con notas para leer una cada día del año.
+T20. Canción propia: letra escrita para la persona sobre su historia.
+T21. Clase privada: enseñar algo que solo tú sabes hacer, como cocinar un plato de la familia.
+T22. Día planificado a medida: una jornada entera diseñada con sus actividades favoritas.
+T23. Vídeo de amigos: un montaje con mensajes de familiares y amigos de la persona.
+T24. Álbum de recuerdos hecho a mano: un álbum con fotos, entradas y notas de momentos compartidos.
+T25. Canción o poema propio: componer una canción o escribir un poema dedicado a esa persona.
+T26. Ilustración o retrato hecho por ti: dibujar o pintar algo personal para esa persona.
+T27. Poema personalizado: escribir un poema o relato donde la persona es la protagonista.
+T28. Árbol genealógico ilustrado: cada rama con la historia detrás de la persona.
+T29. Caja de recuerdos: objetos que cada invitado aporta de su pasado con este cumpleaños.
+T30. Álbum de memorias: un álbum con fotos, entradas y anécdotas organizadas cronológicamente.
+
+Lista X (a evaluar):
+X1. Día sin prisas: plan sin horario, solo con la hora de comer y dormir fijadas.  (no la compares con T4, es ella misma)
+X2. Cupones de tiempo: vales para cenas, paseos o favores que se canjean cuando quiera.  (no la compares con T18, es ella misma)
+X3. Vídeo de Amigos: un montaje con mensajes grabados por familiares y amigos de distintos momentos de su vida.
+X4. Tarro de 365 mensajes: un tarro con notas para leer una cada día del año.  (no la compares con T19, es ella misma)
+X5. Árbol genealógico ilustrado: cada rama con la historia detrás de la persona.  (no la compares con T28, es ella misma)
+X6. Reencuentro orquestado: localizar a una persona importante de su pasado, como una profesora de la infancia, y sentarla a su mesa sin avisar.
+X7. Promesa caducada: cumplir por fin algo que le prometiste hace tiempo y nunca hiciste, con la fecha original dicha en voz alta.
+X8. Álbum de memorias: un álbum con fotos, entradas y anécdotas organizadas cronológicamente.  (no la compares con T30, es ella misma)
+X9. Clase privada: enseñar algo que solo tú sabes hacer, como cocinar un plato de la familia.  (no la compares con T21, es ella misma)
+X10. Carta de recuerdos: una carta larga y sincera que recoge momentos vividos juntos.  (no la compares con T14, es ella misma)
+X11. Rincón bautizado: elegir con él un rincón corriente de la ciudad, ponerle nombre propio y marcarlo en un mapa compartido de sitios suyos.
+X12. Carta al futuro: para abrir dentro de un año, con predicciones y deseos.  (no la compares con T16, es ella misma)
+X13. Recrear un recuerdo: volver a un lugar especial y repetir un momento importante que vivisteis juntos.  (no la compares con T7, es ella misma)
+X14. Vale por una Habilidad: un cupón para enseñarle algo que sabes hacer, como cocinar un plato, tocar una canción o hacer surf.
+X15. Canción propia: letra escrita para la persona sobre su historia.  (no la compares con T20, es ella misma)
+X16. Noche de Estrellas: una escapada a un lugar sin contaminación lumínica para ver el cielo con una manta y chocolate caliente.
+X17. Carta de promesa: vales escritos a mano para experiencias que solo se pueden cumplir juntos.  (no la compares con T2, es ella misma)
+X18. Carta de Recuerdos: una carta escrita a mano con los mejores momentos compartidos y lo que significa esa persona para ti.
+X19. Vídeo de amigos y familia: un montaje con mensajes grabados por las personas que quiere.  (no la compares con T8, es ella misma)
+X20. Rival a su altura: dedicar medio año a aprender su afición hasta poder competir con él y regalarle una partida de verdad.
+X21. Receta familiar: cocinar juntos un plato con significado y guardar la receta escrita a mano.  (no la compares con T6, es ella misma)
+X22. Frase cumplida: durante el año apuntas deseos que dijo de pasada y le cumples uno pequeño que creía olvidado.
+X23. Clase particular: enseñarle algo que ame, como cocinar un plato o tocar un instrumento.  (no la compares con T3, es ella misma)
+X24. Poema personalizado: escribir un poema o relato donde la persona es la protagonista.  (no la compares con T27, es ella misma)
+X25. Carta escrita a mano: una carta personal contando lo que esa persona significa para ti.  (no la compares con T1, es ella misma)
+X26. Vídeo de amigos: un montaje con mensajes de familiares y amigos de la persona.  (no la compares con T23, es ella misma)
+X27. Mapa de lugares compartidos: marcado con cada sitio que habéis visitado juntos.  (no la compares con T11, es ella misma)
+X28. Caja de recuerdos: objetos que cada invitado aporta de su pasado con este cumpleaños.  (no la compares con T29, es ella misma)
+X29. Álbum de recuerdos hecho a mano: un álbum con fotos, entradas y notas de momentos compartidos.  (no la compares con T24, es ella misma)
+X30. Aprender lo suyo: aprender una canción o una receta de su familia o de su lengua materna y ofrecérsela en directo.
+X31. Álbum de recuerdos: fotos y mensajes recopilados de amigos y familia durante un año.  (no la compares con T13, es ella misma)
+X32. Día planificado a medida: una jornada entera diseñada con sus actividades favoritas.  (no la compares con T22, es ella misma)
+X33. Reto de cartas diarias: una nota por cada día durante un mes.  (no la compares con T9, es ella misma)
+X34. Cena cocinada por ti: preparar su comida favorita y montar una cena especial en casa.  (no la compares con T5, es ella misma)
+X35. Derecho de veto: un poder simbólico, firmado por el grupo, para anular una vez durante el año cualquier plan colectivo.
+X36. Canción dedicada: componer o interpretar una canción pensada para esa persona.  (no la compares con T15, es ella misma)
+X37. Cápsula de testigos: un audio de diez minutos con las voces de gente que conoció al homenajeado de niño, contando una anécdota que él ya no recuerda.
+X38. Ritual con su nombre: crear con sus amigos una tradición anual que lleva su nombre, como una excursión fija, y comprometerse a repetirla cada año.
+X39. Reencuentro: localizar a un viejo amigo o profesor perdido y organizar un encuentro sorpresa entre los dos.
+X40. Día planificado a medida: organizar un día entero con las cosas que más le gustan.  (no la compares con T17, es ella misma)
+X41. Canción o poema propio: componer una canción o escribir un poema dedicado a esa persona.  (no la compares con T25, es ella misma)
+X42. Día de Plan Perfecto: organizar un día entero a medida con las actividades favoritas del cumpleañero, desde el desayuno hasta la cena.
+X43. Vales de favores: un talonario de vales canjeables por favores como un masaje, una cena o un día sin tareas.  (no la compares con T12, es ella misma)
+X44. Ilustración o retrato hecho por ti: dibujar o pintar algo personal para esa persona.  (no la compares con T26, es ella misma)
+X45. Búsqueda del tesoro: una gincana con pistas que lleva a lugares importantes para ambos.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

@@ -1,6 +1,6 @@
 ---
 name: tail-ideation
-description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures (by meaning, with a blind judge or embeddings) how far each idea is from the typical ones; A/B-tested on 8 topics against a plain prompt (fewer near-copies of typical ideas, at a modest usefulness cost). Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
+description: Generate concepts that are clearly different from the typical "average" ideas any LLM would give (anti mode-collapse), not better ones, with a research-inspired procedure (angles first, over-generate, pick the most spread-out ideas, verbalized sampling) and a bell-curve chart that measures, with a blind judge, how far each idea is from the typical ones. Tested on 20 topics: ideas resemble the typical ones much less (8.1 to 4.6 out of 10) but are judged less useful (4.1 to 3.3 out of 5). Use for original, non-obvious, out-of-the-box ideas, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
@@ -24,6 +24,12 @@ La evidencia de cada paso está en `references/evidence.md`.
 
 ## Procedimiento
 
+### 0. Preguntar antes de proponer
+Si el usuario está presente, hazle **2–3 preguntas cortas** antes de generar: para qué lo
+quiere, qué restricción real tiene y qué ideas se le han ocurrido ya (esas cuentan como
+"media" en el paso 2). Si no está o tiene prisa, supón lo razonable y dilo en una línea.
+Preguntar mejora la calidad y conserva la diversidad y la autoría en estudios con personas.
+
 ### 1. Encuadre (breve)
 Fija: qué concepto se busca, para quién, y 1–3 **restricciones concretas**
 (material, público, presupuesto, una palabra obligatoria...). Restricciones moderadas
@@ -32,46 +38,43 @@ y dila.
 
 ### 2. Mapear la media (y prohibirla)
 Escribe la lista de las **8–10 ideas más obvias** que daría cualquier persona o IA para
-este encargo. Es el "centro de la campana". Quedan **prohibidas**, también sus variantes
-superficiales (mismo mecanismo con otro nombre).
+este encargo, más las que haya dado el usuario. Es el "centro de la campana". Quedan
+**prohibidas**, también sus variantes superficiales (mismo mecanismo con otro nombre).
 
-### 3. Muestreo verbalizado de las colas
-Genera en rondas de 5 ideas, cada una con su **probabilidad estimada** de que un LLM
-típico la propusiera para este encargo. Quédate solo con las de **p < 0,10**
-(baja el umbral a 0,05 si aún salen típicas). Haz 2–4 rondas, cada una
-pidiendo ideas distintas a todas las anteriores.
+### 3. Ángulos primero (no ideas)
+Escribe **6–8 ángulos** de una línea: el *mecanismo* o la *palanca* con la que se
+resolvería el encargo, no la idea terminada. Para cada uno, piensa primero por qué no es
+la media y después estima su **p** (probabilidad de que un LLM típico lo propusiera).
+Quédate con los de **p < 0,10** que no compartan mecanismo entre sí ni con el paso 2.
+Para variar los ángulos, alterna al menos dos palancas:
+- **Personas diversas y corrientes**: una enfermera de noche, un pescador, un niño de 9 años…
+- **Analogía de distancia media** (por defecto): un mecanismo de un campo vecino, no
+  absurdo. Las lejanas, solo en modo "más raras".
+- **Estímulo concreto forzado** o **combinación** de dos conceptos que no suelen ir juntos.
 
-Formato interno:
-```
-<idea p="0.04">…</idea>
-```
+### 4. Generar de más
+Desarrolla **2 ideas por ángulo** (unas 12–16 en total, unas 3 veces las que vas a
+entregar), cada una en 1–2 frases. Aún no las arregles ni las pulas.
 
-### 4. Variar la fuente de las ideas
-En las rondas, alterna al menos dos de estas palancas:
-- **Personas diversas y corrientes**: cómo lo resolvería una enfermera de noche, un
-  pescador, un niño de 9 años, un técnico de ascensores... (mejor que personajes famosos).
-- **Transferencia de dominio**: toma un mecanismo de un campo lejano (biología, logística,
-  música, juegos, rituales...) y trasládalo. Distancia media-alta, no aleatoria.
-- **Estímulo concreto forzado**: un sustantivo concreto al azar que la idea debe incorporar.
-- **Combinación conceptual**: une dos conceptos que normalmente no van juntos.
+### 5. Quitar repetidas y elegir las más separadas
+1. **Deduplica por mecanismo**: si dos ideas funcionan igual, quédate con una.
+2. Puntúa cada superviviente: **Novedad (1–5)** y **Utilidad (1–5)**.
+3. **Elige 5 con selección dispersa (MMR)**: primero la de mayor Novedad × Utilidad; después,
+   en cada paso, la que mejor combine buena nota y **máxima diferencia** con las ya elegidas
+   y con la media (peso ≈ 0,65 a la nota y 0,35 a la diferencia). Así sale un conjunto variado
+   sin obligar a nada.
+4. Descarta lo que sea solo absurdo (Utilidad 1).
 
-### 5. Más audaz y todo distinto
-Con la lista superviviente: (a) hazlas **más atrevidas**, (b) asegúrate de que **no hay
-dos con el mismo mecanismo central**, (c) desarrolla cada una en 2–3 frases.
-No te pongas puntuaciones numéricas de similitud a ti mismo durante este paso.
+### 6. Arreglar solo las elegidas, y volver a medir
+Para cada idea elegida con Utilidad ≤ 3: haz **como mucho 3 rondas** de "¿qué la haría
+viable?" con la regla **arregla, no sustituyas**: cambia el detalle que falla, nunca el
+mecanismo que la hace distinta. Después, **compárala otra vez con la media**: si al
+arreglarla se parece a una idea del paso 2, descártala y sube la siguiente del paso 5.
+(La v1.4 obligaba a tener 2 ideas muy útiles; eso empujaba a arreglar de más y devolvía
+ideas hacia lo típico. Por eso ahora solo se arreglan las elegidas y se vuelven a medir.)
 
-### 6. Reparar la utilidad sin volver a la media
-Puntúa cada idea por separado: **Novedad (1–5)** y **Utilidad/viabilidad (1–5)**.
-- Novedad alta + utilidad baja → intenta **reparar** la viabilidad conservando lo raro.
-- Si al repararla se parece a una idea del paso 2 → descártala.
-- Descarta lo que sea solo absurdo.
-- **Equilibrio en la entrega:** al menos 2 de las ideas finales deben tener Utilidad ≥ 4.
-  La prueba A/B mostró que la skill da ideas más distintas pero algo menos útiles
-  (3,2 → 2,9 sobre 5). Con esta regla (v1.4) la utilidad se igualó a la del prompt simple
-  (3,05 frente a 3,02), pero la reducción de copias solo fue significativa con uno de los dos
-  jueces: se gana utilidad a costa de algo de distinción.
-- Si el usuario prefiere, ajusta el dial: **"más raras"** (umbral p < 0,05, sin mínimo de
-  utilidad) o **"más útiles"** (3 ideas con Utilidad ≥ 4).
+Dial opcional si el usuario lo pide: **"más raras"** (p < 0,05, analogías lejanas, peso 0,5/0,5
+en el paso 5) o **"más útiles"** (peso 0,8/0,2).
 
 ### 7. Entrega
 Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
@@ -81,7 +84,8 @@ Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
 - **Primer paso para probarla**
 
 Opcional, en una línea al final: "Ideas típicas descartadas: …" para que el usuario vea
-el contraste. Si el usuario pide más, repite desde el paso 3 excluyendo todo lo anterior.
+el contraste. Si el usuario pide más, repite desde el paso 3 excluyendo todo lo anterior. Ofrece que el
+usuario elija y combine: suele salir algo mejor que cualquier idea suelta.
 
 ### 8. Campana: cuánto te has alejado de lo típico (medido)
 Después de la lista, muestra una **campana de Gauss**. La posición de cada idea la
@@ -96,13 +100,18 @@ Después de la lista, muestra una **campana de Gauss**. La posición de cada ide
    Si tienes subagentes, pídeselas a uno **nuevo** con un prompt
    normal ("dame 10 ideas para…"); si no, usa las del paso 2.
 2. **Mide por significado** si puedes (por orden de preferencia):
-   - **Juez ciego** (si tienes subagentes): `python scripts/judge.py prompt ideas.json > prompt.txt`,
-     pasa `prompt.txt` a un subagente nuevo, guarda su JSON en `respuesta.txt` y ejecuta
-     `python scripts/judge.py merge ideas.json respuesta.txt`. El juez no sabe qué ideas son tuyas
-     y puntúa a la vez el parecido de mecanismo y la **utilidad** (1–5) de todas, típicas incluidas.
+   - **Juez ciego, vecino más cercano** (si tienes subagentes; recomendado):
+     `python scripts/judge.py nn-prompt ideas.json 1 > p1.txt` y lo mismo con `2` (orden inverso).
+     Pasa cada prompt a un subagente **nuevo** (mejor 2–3 de modelos distintos) y guarda
+     cada respuesta como `resp_orden1_<juez>.txt` / `resp_orden2_<juez>.txt`. Después:
+     `python scripts/judge.py nn-merge ideas.json resp_orden*_*.txt`. Para cada idea, el juez
+     elige la típica más parecida, puntúa el parecido (0–10) y la utilidad (1–5); todo se
+     promedia entre órdenes y jueces. El juez no sabe qué ideas son tuyas.
+   - **Juez de pares** (antiguo, solo con pocas típicas): `judge.py prompt` / `judge.py merge`.
    - **Embeddings**: si `sentence-transformers` está instalado, el script los usa solo.
    - **Palabras** (último recurso): TF-IDF; mide vocabulario, no significado. Dilo.
    - Sin juez, añade a cada idea `"u"` (utilidad 1–5) estimada por ti; la imagen la marca "(est.)".
+   - Cuantas más típicas, mejor referencia: si puedes, pide 10 a cada uno de 2–3 subagentes.
 3. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg`. El subtítulo dice qué
    método se usó. Las típicas medidas entre sí forman la campana (media 0, σ 1); z ≥ 1,6σ = cola.
 4. **Nota de cada idea (0–10)** = media geométrica de **Distinta** (10 × (1 − parecido con la
@@ -126,9 +135,12 @@ Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es u
 
 ## Límites honestos
 - Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales; por eso la campana usa una medida externa.
-- Prueba A/B (dic. 2026; 8 temas, 40 ideas por grupo, 2 jueces ciegos de modelos distintos):
-  casi copias de una idea típica 14/40 → 3/40 (p = 0,001) y 7 de 8 temas mejor; a cambio,
-  la utilidad media baja de 3,2 a 2,9 sobre 5 (p = 0,04). Ver `tests/ab-2026-12/`.
+- **Prueba principal (dic. 2026; 20 temas, 30 típicas de 3 modelos, 2 jueces ciegos, criterio fijado antes):**
+  frente a "dame 5 ideas originales", las ideas se parecen mucho menos a las típicas
+  (8,1 → 4,6 sobre 10, p = 0,0001, 20 de 20 temas), pero el juez las ve **menos útiles**
+  (4,1 → 3,3 sobre 5, p = 0,0001). La v1.5 no mejoró a la v1.4 en ninguna de las dos cosas.
+  Es un intercambio real: esta skill sirve para **salir de lo típico**, no para dar ideas más prácticas.
+  Si el usuario quiere ideas útiles ya, díselo y usa el dial "más útiles". Ver `tests/ab-2026-12-v15/`.
 - Los jueces y los generadores son modelos de la misma empresa; no hay juez humano.
 - La mayoría de estudios usan un modelo y un dominio y miden con embeddings o jueces IA.
 - Pasos 1, 2, 5-reparación y la combinación concreta de palancas son inferencias a partir de

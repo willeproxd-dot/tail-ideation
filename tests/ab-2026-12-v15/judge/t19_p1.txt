@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una forma de que los niños coman más verdura.
+Lista T (referencia):
+T1. Cocinar juntos: que los niños ayuden a preparar los platos con verdura para que tengan más ganas de probarlos.
+T2. Verdura con nombre: platos que llevan el nombre de un héroe infantil.
+T3. Dips y salsas: ofrecer hummus, yogur o guacamole para mojar bastoncitos de verdura.
+T4. Verdura en forma: pasta, croquetas y tortitas con verdura escondida.
+T5. Ir al mercado: llevarlos a elegir la verdura en la compra.
+T6. Cuentos y personajes: libros y dibujos donde las verduras son protagonistas.
+T7. Retos y pegatinas: un calendario donde ganan pegatinas por probar verduras nuevas.
+T8. Huerto en casa: cultivar verduras en macetas para que coman lo que han plantado.
+T9. Degustación de sabores: probar verduras con salsas o especias distintas.
+T10. Ejemplo familiar: comer verduras juntos en la mesa para que imiten a los adultos.
+T11. Plato de colores: el menú se completa con verduras de tres colores distintos.
+T12. Verdura escondida: añadirla triturada en salsas, cremas, hamburguesas o bizcochos.
+T13. Hortaliza a la vista: los niños eligen su verdura en el mercado y la preparan.
+T14. Verduras disfrazadas: esconder verdura triturada en salsas, tortitas, croquetas o batidos.
+T15. Retos con premio: un calendario de pegatinas por cada verdura probada.
+T16. Tabla de pegatinas: cada verdura probada suma una pegatina para premiar el esfuerzo.
+T17. Dar ejemplo: que los adultos coman verdura en la mesa delante de ellos.
+T18. Nombres atractivos: llamar a los alimentos con nombres de superhéroes o dinosaurios.
+T19. Probar sin obligar: ofrecer pequeñas cantidades muchas veces sin forzar.
+T20. Huerto en el balcón: plantar tomates o rábanos para comerlos después.
+T21. Cocina con tiempo: los niños ayudan a lavar, cortar o mezclar en la cocina.
+T22. Platos con formas divertidas: crear caras, animales o paisajes con verduras en el plato.
+T23. Cocinar juntos: dejar que los niños laven, corten y preparen sus propios platos.
+T24. Platos divertidos: presentar la verdura con formas de caras, animales o colores.
+T25. Dips y salsas: ofrecer palitos de verdura con hummus, guacamole o yogur.
+T26. Cuentos y dibujos: usar libros, series o personajes que coman verdura.
+T27. Probar sin presión: ofrecer pequeñas cantidades muchas veces sin obligar a terminar.
+T28. Menú de la semana: elegido en familia, con una verdura nueva cada día.
+T29. Cuento de verduras: historias que presentan cada verdura como un personaje.
+T30. Huerto casero: que cuiden sus propias plantas y prueben lo que han cultivado.
+
+Lista X (a evaluar):
+X1. Verdura en forma: pasta, croquetas y tortitas con verdura escondida.  (no la compares con T4, es ella misma)
+X2. Nombres atractivos: llamar a los alimentos con nombres de superhéroes o dinosaurios.  (no la compares con T18, es ella misma)
+X3. Platos con Cara: presentar las verduras en forma de animales o dibujos divertidos que llamen la atención en el plato.
+X4. Probar sin obligar: ofrecer pequeñas cantidades muchas veces sin forzar.  (no la compares con T19, es ella misma)
+X5. Menú de la semana: elegido en familia, con una verdura nueva cada día.  (no la compares con T28, es ella misma)
+X6. Dueño de una verdura: el niño recibe dos euros en el mercado para elegir una verdura que no conozca, y es su responsabilidad decidir cómo se cocina esa semana.
+X7. Invitado de honor: cada semana un adulto que no es de la familia (vecina, abuelo, tío) cena en casa y come verdura con naturalidad, porque los niños imitan más a quien no les manda.
+X8. Huerto casero: que cuiden sus propias plantas y prueben lo que han cultivado.  (no la compares con T30, es ella misma)
+X9. Cocina con tiempo: los niños ayudan a lavar, cortar o mezclar en la cocina.  (no la compares con T21, es ella misma)
+X10. Verduras disfrazadas: esconder verdura triturada en salsas, tortitas, croquetas o batidos.  (no la compares con T14, es ella misma)
+X11. Tienda del revés: en casa el niño hace de cajero que vende la verdura al adulto con monedas de juguete, y luego se la compra a sí mismo para su plato.
+X12. Tabla de pegatinas: cada verdura probada suma una pegatina para premiar el esfuerzo.  (no la compares con T16, es ella misma)
+X13. Retos y pegatinas: un calendario donde ganan pegatinas por probar verduras nuevas.  (no la compares con T7, es ella misma)
+X14. Verduras Disfrazadas: esconder verduras en salsas, tortillas o croquetas para que se acostumbren al sabor sin darse cuenta.
+X15. Huerto en el balcón: plantar tomates o rábanos para comerlos después.  (no la compares con T20, es ella misma)
+X16. Reto de los Colores: un cartel donde se pegan pegatinas por cada verdura de un color distinto que prueban durante la semana.
+X17. Verdura con nombre: platos que llevan el nombre de un héroe infantil.  (no la compares con T2, es ella misma)
+X18. Cocineros Valientes: involucrar a los niños en preparar recetas sencillas con verduras para que se sientan orgullosos de lo que comen.
+X19. Huerto en casa: cultivar verduras en macetas para que coman lo que han plantado.  (no la compares con T8, es ella misma)
+X20. Tres versiones: cada verdura se prueba cruda, asada y hervida en tres cuencos, y el niño busca «su versión» y la apunta en un cartel de la nevera.
+X21. Cuentos y personajes: libros y dibujos donde las verduras son protagonistas.  (no la compares con T6, es ella misma)
+X22. Chef jefe del plato: el niño elige y corta con cuchillo de nailon una verdura y manda en ese plato, mientras el resto de la familia lo puntúa con tarjetas.
+X23. Dips y salsas: ofrecer hummus, yogur o guacamole para mojar bastoncitos de verdura.  (no la compares con T3, es ella misma)
+X24. Probar sin presión: ofrecer pequeñas cantidades muchas veces sin obligar a terminar.  (no la compares con T27, es ella misma)
+X25. Cocinar juntos: que los niños ayuden a preparar los platos con verdura para que tengan más ganas de probarlos.  (no la compares con T1, es ella misma)
+X26. Cocinar juntos: dejar que los niños laven, corten y preparen sus propios platos.  (no la compares con T23, es ella misma)
+X27. Plato de colores: el menú se completa con verduras de tres colores distintos.  (no la compares con T11, es ella misma)
+X28. Cuento de verduras: historias que presentan cada verdura como un personaje.  (no la compares con T29, es ella misma)
+X29. Platos divertidos: presentar la verdura con formas de caras, animales o colores.  (no la compares con T24, es ella misma)
+X30. Verdura de otro color: zanahorias moradas, remolachas amarillas y tomates negros ponen la rareza en lo visual, para que la verdura parezca un objeto de coleccionista.
+X31. Hortaliza a la vista: los niños eligen su verdura en el mercado y la preparan.  (no la compares con T13, es ella misma)
+X32. Platos con formas divertidas: crear caras, animales o paisajes con verduras en el plato.  (no la compares con T22, es ella misma)
+X33. Degustación de sabores: probar verduras con salsas o especias distintas.  (no la compares con T9, es ella misma)
+X34. Ir al mercado: llevarlos a elegir la verdura en la compra.  (no la compares con T5, es ella misma)
+X35. Plato mudo: la misma verdura aparece en la mesa muchas veces en silencio, sin comentarios, premios ni insistencia de los adultos, hasta que la curiosidad hace el resto.
+X36. Retos con premio: un calendario de pegatinas por cada verdura probada.  (no la compares con T15, es ella misma)
+X37. Diez bocados: cada verdura nueva se ofrece en un solo bocado, sin presión, hasta diez veces, y cada intento sella un carnet de explorador aunque no guste.
+X38. Plato de espera: durante los diez minutos antes de la cena, cuando hay más hambre, la única comida sobre la mesa es un plato de verdura cruda o recién hecha, sin presión.
+X39. Detective de sabores: cata a ciegas con antifaz en la que hay que adivinar la verdura por olor, textura y sonido al morder, y acertar da pistas para un tesoro.
+X40. Dar ejemplo: que los adultos coman verdura en la mesa delante de ellos.  (no la compares con T17, es ella misma)
+X41. Dips y salsas: ofrecer palitos de verdura con hummus, guacamole o yogur.  (no la compares con T25, es ella misma)
+X42. Huerto en Casa: dejar que los niños planten y cuiden sus propias verduras para que luego les apetezca comérselas.
+X43. Verdura escondida: añadirla triturada en salsas, cremas, hamburguesas o bizcochos.  (no la compares con T12, es ella misma)
+X44. Cuentos y dibujos: usar libros, series o personajes que coman verdura.  (no la compares con T26, es ella misma)
+X45. Ejemplo familiar: comer verduras juntos en la mesa para que imiten a los adultos.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

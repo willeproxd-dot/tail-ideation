@@ -1,0 +1,10 @@
+Pilas en el móvil: aviso de la app cuando el usuario tira pilas y dónde llevarlas.
+Concurso entre colegios: el aula que más pilas recoja gana una excursión.
+Contenedor en la panadería: pilas usadas a cambio de un descuento en el pan.
+Canje por plantas: cada diez pilas entregadas se regala una semilla o una planta.
+Bolsa en el portal: una bolsa colgada en la puerta del ascensor para juntar pilas del hogar.
+Sorteo entre vecinos: quien entregue pilas en el punto de recogida entra en un sorteo.
+Maletín en la oficina: caja de pilas en cada planta con recordatorio mensual.
+Bote en la farmacia: mensaje visual con el número de personas que ya participan.
+Recogida móvil: un camión que pasa por los barrios cada mes para recoger pilas.
+Cadena de imágenes: cada persona publica en redes dónde ha llevado sus pilas.

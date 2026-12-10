@@ -1,0 +1,5 @@
+Trastero Común: una plataforma donde los vecinos publican las herramientas y objetos que tienen y otros los piden prestados por horas o días.
+Banco de Herramientas del Barrio: un local con taladros, escaleras y utensilios compartidos que se alquilan por una pequeña cuota.
+Alquila al de Enfrente: una app que muestra en un mapa qué objetos ofrecen los vecinos más cercanos y a qué precio.
+Trueque con Reputación: en lugar de dinero, los vecinos intercambian objetos y se valoran entre sí para generar confianza.
+Taquillas Compartidas: armarios en el portal del edificio donde se dejan y recogen los objetos prestados sin coincidir en horarios.

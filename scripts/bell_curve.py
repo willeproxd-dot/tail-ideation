@@ -128,7 +128,21 @@ def judge_sims(data, n):
     return [[v / scale for v in r] for r in m]
 
 
+def nn_sims(data, nt, ni):
+    nn = data.get("nn")
+    if not nn or len(nn.get("typical", [])) != nt or len(nn.get("ideas", [])) != ni:
+        return None
+    return [v / 10 for v in nn["typical"]], [v / 10 for v in nn["ideas"]]
+
+
 def measured_z(typical, ideas, data):
+    nt = len(typical)
+    nnres = nn_sims(data, nt, len(ideas)) if data.get("method", "auto") in ("auto", "juez") else None
+    if nnres:
+        typ_max, idea_max = nnres
+        typ_d = [1 - m for m in typ_max]
+        mu, sd = mean(typ_d), max(pstdev(typ_d), 0.05)
+        return ([((1 - m) - mu) / sd for m in idea_max], [(d - mu) / sd for d in typ_d], "juez", idea_max)
     texts = list(typical) + [f"{i.get('name', '')}. {i.get('desc', '')}" for i in ideas]
     nt = len(typical)
     method = data.get("method", "auto")

@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: un producto para cuidar plantas cuando te vas de vacaciones.
+Lista T (referencia):
+T1. Riego por goteo con depósito: un depósito que gotea poco a poco agua en la maceta durante días.
+T2. Sensor de humedad: aviso al móvil cuando la tierra de la maceta está seca.
+T3. Gel hidratante: cristales que retienen agua y la liberan gradualmente en el sustrato.
+T4. Calendario de riego: programa en un enchufe que activa una bomba según la hora.
+T5. Sensor de humedad con avisos: un sensor que te avisa en el móvil cuando la planta necesita agua.
+T6. Cortina filtradora de luz: un film que reduce el sol directo y evita que el sustrato se seque.
+T7. Bandeja con bolas de arcilla: una bandeja con agua y arcilla expandida que mantiene la humedad.
+T8. Pinchos de cerámica: conos de barro que se clavan en la tierra y liberan el agua de una botella.
+T9. Pack de vacaciones: planta y maceta preparadas con sensor y cápsulas.
+T10. Maceta con depósito: macetas con reserva de agua integrada y indicador de nivel.
+T11. Servicio de vecino: un conocido riega a cambio de una planta de regalo.
+T12. Sistema de riego inteligente: una bomba conectada al móvil que riega según la humedad de la tierra.
+T13. Riego por mecha: una botella de agua con cuerda que humedece la tierra poco a poco.
+T14. Riego por goteo con temporizador: un sistema conectado al grifo que riega a horas programadas.
+T15. Bandeja autorriego: una base con depósito de agua que las raíces absorben según necesitan.
+T16. Bandeja de grava: agua bajo las macetas que mantiene la humedad del ambiente.
+T17. Bolsas de gel hidratante: geles que se colocan en la tierra y van soltando agua lentamente.
+T18. Sensor de humedad con aviso: un dispositivo que avisa al móvil cuando la planta necesita agua.
+T19. Cúpula de humedad: una campana transparente que reduce la evaporación mientras estás fuera.
+T20. Maceta autorregulable: guarda agua en un depósito inferior que la planta consume.
+T21. Cápsulas de agua: se entierran en la maceta y liberan agua durante semanas.
+T22. Botella invertida: un adaptador que convierte una botella de agua en un depósito de riego lento.
+T23. Conos de cerámica: piezas porosas que se clavan en la tierra y liberan agua poco a poco.
+T24. Macetas autorriego: macetas con reserva de agua en la base que la planta absorbe por capilaridad.
+T25. Mechas de algodón: cordones que llevan el agua desde un recipiente hasta varias macetas.
+T26. Servicio de cuidado de plantas: personas que vienen a casa a regar tus plantas durante las vacaciones.
+T27. Kit de vacaciones: un pack con todo lo necesario, listo para instalar en cinco minutos.
+T28. Plantas de bajo consumo: recomendaciones por habitación según la luz que recibe.
+T29. Foto semanal: la planta se fotografía cada semana y la imagen llega al dueño.
+T30. Mecha de algodón: cuerdas que conectan un recipiente de agua con la maceta por capilaridad.
+
+Lista X (a evaluar):
+X1. Calendario de riego: programa en un enchufe que activa una bomba según la hora.  (no la compares con T4, es ella misma)
+X2. Sensor de humedad con aviso: un dispositivo que avisa al móvil cuando la planta necesita agua.  (no la compares con T18, es ella misma)
+X3. Sensor Inteligente: un pequeño sensor que mide la humedad y activa una bomba con temporizador conectada a una app móvil.
+X4. Cúpula de humedad: una campana transparente que reduce la evaporación mientras estás fuera.  (no la compares con T19, es ella misma)
+X5. Plantas de bajo consumo: recomendaciones por habitación según la luz que recibe.  (no la compares con T28, es ella misma)
+X6. Planta centinela: una planta barata y de reacción rápida se coloca visible desde fuera y se marchita antes que las demás, de modo que el vecino cuidador solo tiene que actuar cuando ella se inclina.
+X7. Kit de letargo: en vez de aportar agua, se reduce lo que la planta necesita con una poda guiada y un reposo en un cajón fresco y oscuro, con instrucciones según la especie.
+X8. Mecha de algodón: cuerdas que conectan un recipiente de agua con la maceta por capilaridad.  (no la compares con T30, es ella misma)
+X9. Cápsulas de agua: se entierran en la maceta y liberan agua durante semanas.  (no la compares con T21, es ella misma)
+X10. Riego por goteo con temporizador: un sistema conectado al grifo que riega a horas programadas.  (no la compares con T14, es ella misma)
+X11. Seguro de esquejes: antes de irte cortas un esqueje de cada planta querida y lo dejas en un frasco con agua, de modo que si la madre no sobrevive tienes una copia.
+X12. Bandeja de grava: agua bajo las macetas que mantiene la humedad del ambiente.  (no la compares con T16, es ella misma)
+X13. Bandeja con bolas de arcilla: una bandeja con agua y arcilla expandida que mantiene la humedad.  (no la compares con T7, es ella misma)
+X14. Bandeja de Capilaridad: una bandeja con tejido absorbente donde se colocan varias macetas para que absorban agua por la base durante días.
+X15. Maceta autorregulable: guarda agua en un depósito inferior que la planta consume.  (no la compares con T20, es ella misma)
+X16. Gel Hidratante: bolitas de hidrogel que se mezclan con el sustrato y liberan humedad lentamente durante semanas.
+X17. Sensor de humedad: aviso al móvil cuando la tierra de la maceta está seca.  (no la compares con T2, es ella misma)
+X18. Mecha Autorregable: un cordón de algodón que conecta la maceta con un depósito de agua para que la planta beba lo que necesite.
+X19. Pinchos de cerámica: conos de barro que se clavan en la tierra y liberan el agua de una botella.  (no la compares con T8, es ella misma)
+X20. Intercambio de calendarios: una plataforma empareja a viajeros con vacaciones en fechas opuestas para que se turnen cuidando las plantas del otro, cada uno en su propia casa.
+X21. Cortina filtradora de luz: un film que reduce el sol directo y evita que el sustrato se seque.  (no la compares con T6, es ella misma)
+X22. Bandera de sed: una balanza mecánica bajo la maceta que levanta una bandera roja cuando la tierra pesa poco, visible desde la calle para que el portero o un vecino sepa cuándo entrar a regar.
+X23. Gel hidratante: cristales que retienen agua y la liberan gradualmente en el sustrato.  (no la compares con T3, es ella misma)
+X24. Kit de vacaciones: un pack con todo lo necesario, listo para instalar en cinco minutos.  (no la compares con T27, es ella misma)
+X25. Riego por goteo con depósito: un depósito que gotea poco a poco agua en la maceta durante días.  (no la compares con T1, es ella misma)
+X26. Conos de cerámica: piezas porosas que se clavan en la tierra y liberan agua poco a poco.  (no la compares con T23, es ella misma)
+X27. Servicio de vecino: un conocido riega a cambio de una planta de regalo.  (no la compares con T11, es ella misma)
+X28. Foto semanal: la planta se fotografía cada semana y la imagen llega al dueño.  (no la compares con T29, es ella misma)
+X29. Macetas autorriego: macetas con reserva de agua en la base que la planta absorbe por capilaridad.  (no la compares con T24, es ella misma)
+X30. Sala de hibernación: una funda opaca y reflectante que baja la luz y la temperatura alrededor de las plantas para que gasten menos agua mientras estás fuera.
+X31. Riego por mecha: una botella de agua con cuerda que humedece la tierra poco a poco.  (no la compares con T13, es ella misma)
+X32. Botella invertida: un adaptador que convierte una botella de agua en un depósito de riego lento.  (no la compares con T22, es ella misma)
+X33. Pack de vacaciones: planta y maceta preparadas con sensor y cápsulas.  (no la compares con T9, es ella misma)
+X34. Sensor de humedad con avisos: un sensor que te avisa en el móvil cuando la planta necesita agua.  (no la compares con T5, es ella misma)
+X35. Cápsula cerrada: una cúpula o bolsa transparente sella la maceta y recrea el ciclo del agua en circuito cerrado, para que la humedad se recicle durante semanas sin intervención.
+X36. Bandeja autorriego: una base con depósito de agua que las raíces absorben según necesitan.  (no la compares con T15, es ella misma)
+X37. Pastillero de plantas: una caja con sobres numerados por día y por planta con la dosis exacta de agua y abono, para que cualquier visita cuide todo en dos minutos sin saber de plantas.
+X38. Olla enterrada: una vasija de cerámica porosa se entierra en la maceta, se llena de agua y la va soltando poco a poco según la sequedad de la tierra, tomando el riego ancestral de los huertos.
+X39. Campana de ciclo cerrado: una cúpula transparente que sella la maceta y recircula su propia humedad, a partir de la idea de los jardines en botella que sobreviven años sin riego.
+X40. Bolsas de gel hidratante: geles que se colocan en la tierra y van soltando agua lentamente.  (no la compares con T17, es ella misma)
+X41. Mechas de algodón: cordones que llevan el agua desde un recipiente hasta varias macetas.  (no la compares con T25, es ella misma)
+X42. Riego por Goteo con Botella: un kit de conos de cerámica que se clavan en la maceta y sueltan agua poco a poco desde una botella invertida.
+X43. Sistema de riego inteligente: una bomba conectada al móvil que riega según la humedad de la tierra.  (no la compares con T12, es ella misma)
+X44. Servicio de cuidado de plantas: personas que vienen a casa a regar tus plantas durante las vacaciones.  (no la compares con T26, es ella misma)
+X45. Maceta con depósito: macetas con reserva de agua integrada y indicador de nivel.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

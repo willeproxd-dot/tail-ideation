@@ -1,0 +1,10 @@
+Rotaria: rueda semanal que reparte las tareas de casa y las cambia cada semana.
+Balanza: registra quién hizo cada tarea y calcula quién debe más tiempo de limpieza.
+Puntos de piso: cada tarea vale puntos canjeables por cosas comunes como la compra.
+Recado: tablero compartido de tareas con avisos que se cierran al completarse.
+Turno justo: asigna tareas según horario y disponibilidad de cada compañero.
+Caja común: fondo para productos compartidos con recordatorios de reposición.
+Modo juez: un árbitro automático que decide por votación las disputas de limpieza.
+Brújula de suciedad: cada habitación tiene un indicador de cuánto necesita limpieza.
+Tareas en pareja: asigna tareas en parejas para que nadie cargue solo con lo pesado.
+Apuesta semanal: quien incumple paga una pequeña penalización acordada de antemano.

@@ -1,0 +1,10 @@
+App de préstamos: una plataforma donde los vecinos publican objetos que pueden prestar o alquilar.
+Biblioteca de herramientas: un espacio comunitario con taladros, escaleras y utensilios compartidos.
+Sistema de valoraciones: reseñas de cada préstamo para generar confianza entre vecinos.
+Depósito solidario: una pequeña fianza que se devuelve al devolver el objeto en buen estado.
+Mapa de objetos cercanos: un mapa que muestra lo disponible a pocos metros de casa.
+Intercambio sin dinero: un sistema de puntos o favores en lugar de pagos en efectivo.
+Taquillas comunitarias: casilleros en el portal para dejar y recoger objetos con un código.
+Seguro básico incluido: cobertura ante roturas para dar tranquilidad a quien presta.
+Catálogo por categorías: secciones como bricolaje, camping, cocina, fiestas y deporte.
+Jornadas de préstamo: ferias mensuales en el barrio para ver qué se ofrece y conocerse.

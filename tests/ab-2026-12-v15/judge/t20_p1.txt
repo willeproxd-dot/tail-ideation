@@ -1,0 +1,90 @@
+Eres un evaluador. Tema: una idea para que una tienda de barrio compita con internet.
+Lista T (referencia):
+T1. Atención personalizada: conocer a los clientes por su nombre y asesorarles mejor que una web.
+T2. Entrega en bici: reparto a domicilio en menos de una hora desde la tienda.
+T3. Asesoramiento experto: dar consejos que una web no puede ofrecer, como probar y ajustar.
+T4. Espacio de encuentro: café, libros y talleres que atraen a clientes frecuentes.
+T5. Tarjeta de fidelización: puntos o descuentos para los clientes habituales.
+T6. Redes sociales cercanas: mostrar novedades y el día a día de la tienda en vídeos cortos.
+T7. Alianzas con otros comercios: promociones conjuntas con otras tiendas del barrio.
+T8. Reparto a domicilio en el día: entregar los pedidos del barrio en pocas horas.
+T9. Recogida sin esperas: pedido online con recogida en mostrador.
+T10. Suscripciones: cestas mensuales con productos seleccionados entregadas en casa.
+T11. Tienda que aprende: recuerda los gustos de cada vecino y avisa de las novedades.
+T12. Tienda online propia: una web sencilla o perfil en marketplaces locales para vender también por internet.
+T13. Tarjeta digital: tarjeta de fidelidad en el móvil que suma puntos en cada compra.
+T14. Trato personalizado: conocer por su nombre a los clientes y recomendarles productos según sus gustos.
+T15. Talleres y eventos: clases, catas y charlas que atraigan a la gente al local.
+T16. Productos locales: productores del barrio, con origen y fecha en cada etiqueta.
+T17. Productos locales y exclusivos: vender artículos de productores de la zona que no están en grandes plataformas.
+T18. Tarjeta de fidelidad vecinal: descuentos y regalos para quienes compran con frecuencia.
+T19. Recogida de pedidos online: servir como punto de recogida de paquetes para atraer gente a la tienda.
+T20. Compra a granel: envases propios y descuento por reutilizarlos.
+T21. Pedidos por WhatsApp: lista de la compra por mensaje y recogida en la tienda.
+T22. Productos exclusivos: ofrecer artículos locales y artesanales que no se encuentran en internet.
+T23. Reparto a domicilio local: entregas en el mismo día en el barrio con bicicleta.
+T24. Pedidos por WhatsApp: recibir encargos por mensaje y tenerlos listos para recoger.
+T25. Talleres y eventos: organizar catas, presentaciones o talleres en la tienda.
+T26. Redes sociales cercanas: mostrar novedades y el día a día de la tienda en Instagram.
+T27. Alianzas con otros comercios: promociones cruzadas y rutas de compras entre negocios del barrio.
+T28. Pack de semana: compra preparada según el consumo habitual de cada hogar.
+T29. Club de socios: cuota anual que da acceso a ofertas exclusivas.
+T30. Tienda online propia: una web sencilla con recogida en tienda o envío rápido.
+
+Lista X (a evaluar):
+X1. Espacio de encuentro: café, libros y talleres que atraen a clientes frecuentes.  (no la compares con T4, es ella misma)
+X2. Tarjeta de fidelidad vecinal: descuentos y regalos para quienes compran con frecuencia.  (no la compares con T18, es ella misma)
+X3. Productos Locales: especializarse en artículos de productores de la zona que no se encuentran fácilmente en las grandes plataformas.
+X4. Recogida de pedidos online: servir como punto de recogida de paquetes para atraer gente a la tienda.  (no la compares con T19, es ella misma)
+X5. Pack de semana: compra preparada según el consumo habitual de cada hogar.  (no la compares con T28, es ella misma)
+X6. Cajón de urgencias: una ventanilla con timbre abierta de noche con lo que se necesita en ese mismo momento (bombilla, pila, medicina sin receta, pegamento), donde internet no llega en tres minutos.
+X7. Fiado con libreta: cuentas mensuales basadas en la confianza, donde el vecino se lleva lo que necesita y paga a fin de mes, algo que ninguna web puede ofrecer.
+X8. Tienda online propia: una web sencilla con recogida en tienda o envío rápido.  (no la compares con T30, es ella misma)
+X9. Pedidos por WhatsApp: lista de la compra por mensaje y recogida en la tienda.  (no la compares con T21, es ella misma)
+X10. Trato personalizado: conocer por su nombre a los clientes y recomendarles productos según sus gustos.  (no la compares con T14, es ella misma)
+X11. Tienda-taller: los sábados el dependiente enseña a usar o arreglar lo que vende (grifo, injerto, bici) y el curso se paga con compra, para vender saber y no solo producto.
+X12. Productos locales: productores del barrio, con origen y fecha en cada etiqueta.  (no la compares con T16, es ella misma)
+X13. Alianzas con otros comercios: promociones conjuntas con otras tiendas del barrio.  (no la compares con T7, es ella misma)
+X14. Talleres y Eventos: organizar clases, catas o encuentros en la tienda para convertirla en un punto de reunión del barrio.
+X15. Compra a granel: envases propios y descuento por reutilizarlos.  (no la compares con T20, es ella misma)
+X16. Tienda Online Propia: crear una web sencilla con catálogo y recogida en tienda para que los vecinos reserven desde casa.
+X17. Entrega en bici: reparto a domicilio en menos de una hora desde la tienda.  (no la compares con T2, es ella misma)
+X18. Reparto en el Barrio: entrega a domicilio en menos de una hora por los vecinos de la zona, más rápida que cualquier envío online.
+X19. Reparto a domicilio en el día: entregar los pedidos del barrio en pocas horas.  (no la compares con T8, es ella misma)
+X20. Consultorio de capturas: el cliente enseña la captura de lo que va a comprar online y el tendero le da una opinión sincera, cobrada con una compra pequeña si le ha servido.
+X21. Redes sociales cercanas: mostrar novedades y el día a día de la tienda en vídeos cortos.  (no la compares con T6, es ella misma)
+X22. Préstamo de prueba: te llevas el producto 48 horas y pagas solo si te lo quedas, algo que internet no puede hacer con confianza personal.
+X23. Asesoramiento experto: dar consejos que una web no puede ofrecer, como probar y ajustar.  (no la compares con T3, es ella misma)
+X24. Alianzas con otros comercios: promociones cruzadas y rutas de compras entre negocios del barrio.  (no la compares con T27, es ella misma)
+X25. Atención personalizada: conocer a los clientes por su nombre y asesorarles mejor que una web.  (no la compares con T1, es ella misma)
+X26. Reparto a domicilio local: entregas en el mismo día en el barrio con bicicleta.  (no la compares con T23, es ella misma)
+X27. Tienda que aprende: recuerda los gustos de cada vecino y avisa de las novedades.  (no la compares con T11, es ella misma)
+X28. Club de socios: cuota anual que da acceso a ofertas exclusivas.  (no la compares con T29, es ella misma)
+X29. Pedidos por WhatsApp: recibir encargos por mensaje y tenerlos listos para recoger.  (no la compares con T24, es ella misma)
+X30. Caja de los jueves: un solo día a la semana se abre una caja limitada de algo raro de la zona, con cuenta atrás en la puerta, de modo que la escasez trae gente a la tienda.
+X31. Tarjeta digital: tarjeta de fidelidad en el móvil que suma puntos en cada compra.  (no la compares con T13, es ella misma)
+X32. Productos exclusivos: ofrecer artículos locales y artesanales que no se encuentran en internet.  (no la compares con T22, es ella misma)
+X33. Recogida sin esperas: pedido online con recogida en mostrador.  (no la compares con T9, es ella misma)
+X34. Tarjeta de fidelización: puntos o descuentos para los clientes habituales.  (no la compares con T5, es ella misma)
+X35. Cuaderno que avisa: el tendero apunta qué compra cada cliente y le avisa de palabra o con una nota cuando, por sus cuentas, ya se le debe de estar acabando.
+X36. Talleres y eventos: clases, catas y charlas que atraigan a la gente al local.  (no la compares con T15, es ella misma)
+X37. Lo de siempre, preparado: la tienda apunta lo que compras cada semana y te deja la bolsa lista con tu nombre, avisando de lo que probablemente te falta.
+X38. Montamos lo que compraste: la tienda ofrece montar, instalar o ajustar lo que el vecino compró en internet, convirtiendo al competidor en fuente de clientes.
+X39. Etiquetas con vecina: los productos llevan notas manuscritas de vecinos reales con piso incluido, como "lo uso para las lentejas", y la recomendación es local y con nombre.
+X40. Productos locales y exclusivos: vender artículos de productores de la zona que no están en grandes plataformas.  (no la compares con T17, es ella misma)
+X41. Talleres y eventos: organizar catas, presentaciones o talleres en la tienda.  (no la compares con T25, es ella misma)
+X42. Trato Personal: ofrecer recomendaciones y asesoramiento cercano que una web no puede dar, recordando los gustos de cada cliente.
+X43. Tienda online propia: una web sencilla o perfil en marketplaces locales para vender también por internet.  (no la compares con T12, es ella misma)
+X44. Redes sociales cercanas: mostrar novedades y el día a día de la tienda en Instagram.  (no la compares con T26, es ella misma)
+X45. Suscripciones: cestas mensuales con productos seleccionados entregadas en casa.  (no la compares con T10, es ella misma)
+
+Para CADA idea X:
+- "t": la idea de la lista T que más se le parece en su MECANISMO CENTRAL (cómo funciona), no en
+  palabras ni en el tema común.
+- "s": cuánto se parecen, de 0 a 10 (0 = nada en común · 5 = comparten la mitad del mecanismo ·
+  10 = la misma idea).
+- "u": su UTILIDAD de 1 a 5 (¿se podría hacer con medios razonables y serviría de verdad?
+  1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil). No premies la originalidad.
+
+Puntúa tú leyendo las ideas, sin reglas automáticas. Responde SOLO con JSON:
+{"X1": {"t": "T4", "s": 6, "u": 3}, "X2": ...} con las 45 ideas X.

@@ -116,3 +116,13 @@ Mismos 8 temas, mismas típicas y mismas 40 ideas del prompt simple; 40 ideas nu
 - Parecido medio con la típica más cercana: −1,17 (p = 0,017) y −1,12 (p = 0,014).
 
 Conclusión: la regla elimina el coste de utilidad, pero la ventaja en copias ya no es concluyente con los dos jueces. Las copias son un recuento binario con poca potencia estadística en n = 40; repetir con más temas aclararía el resultado, pero sería una ampliación decidida después de ver estos datos y habría que declararlo así.
+
+## Prueba principal v1.4 / v1.5 (20 temas, diciembre de 2026)
+
+Diseño preregistrado (tests/ab-2026-12-v15/PREREG.md): 20 temas nuevos; 30 típicas por tema (Haiku, Sonnet y Opus, 10 cada uno); grupos A (prompt simple), v1.4 y v1.5, todos generados con Sonnet; juez de vecino más cercano (judge.py nn). Desviación declarada antes de ver resultados: panel reducido a Haiku y Sonnet, orden 1, por el límite de uso.
+
+- Parecido con la típica más cercana: A 8,09 · v1.4 4,79 · v1.5 4,57 (v1.5 − A = −3,52; Wilcoxon p = 0,0001; 20/20 temas). Por juez: −3,55 (Haiku) y −3,48 (Sonnet). Acuerdo Haiku–Sonnet: Spearman 0,91.
+- Utilidad: A 4,08 · v1.4 3,27 · v1.5 3,25 · típicas 3,96 (v1.5 − A = −0,83; p = 0,0001). Ideas con utilidad ≥ 4: A 92 y 84 de 100 (Haiku y Sonnet), v1.5 55 y 23.
+- v1.5 frente a v1.4: parecido −0,23 (p = 0,31), utilidad −0,03 (p = 0,67).
+
+Criterio 1 cumple; criterio 2 no cumple. El "empate" de utilidad de la prueba v1.4 (8 temas, 10 típicas, juez de pares) no se replicó con una referencia mayor y el juez de vecino más cercano. Interpretación: el prompt simple devuelve casi las mismas ideas que las típicas (parecido 8/10) y conserva su utilidad; la skill sale claramente de ellas y pierde utilidad. Ninguna de las reglas probadas (mínimo de ideas útiles en v1.4; ángulos, sobregeneración, MMR y reparación selectiva en v1.5) ha evitado ese coste.

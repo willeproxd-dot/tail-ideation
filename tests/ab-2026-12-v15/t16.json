@@ -1,0 +1,112 @@
+{
+ "title": "un museo que la gente quiera visitar dos veces",
+ "typical": [
+  "Recorrido rotativo: el itinerario cambia cada seis meses con piezas y temas nuevos.",
+  "Sala de juego: preguntas sobre las obras pensadas para niños y adultos.",
+  "Visita nocturna: música y proyecciones sobre las obras del museo.",
+  "Colección abierta: el público vota qué obra se restaura a continuación.",
+  "Mapa de tesoros: pistas escondidas en el edificio para descubrir en cada visita.",
+  "Taller de creación: a la salida, un taller para llevarse algo hecho a mano.",
+  "Espacio de lectura: libros sobre las piezas y debates de grupo.",
+  "Pase anual: entradas para invitar a amigos y acceso anticipado a las novedades.",
+  "Obras en diálogo: piezas de distintas épocas que se cruzan con temas actuales.",
+  "Audioguía de voces vecinas: vecinos que cuentan la historia del barrio junto a las obras.",
+  "Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya novedades.",
+  "Rutas temáticas: itinerarios distintos cada visita según intereses como misterio, humor o arte oculto.",
+  "Juego de pistas: una aventura con retos que se desbloquea por fases en distintas visitas.",
+  "Entrada válida un año: un abono con descuento que invita a volver las veces que se quiera.",
+  "Visitas nocturnas: abrir con luces especiales, música en directo y actividades al anochecer.",
+  "Realidad aumentada: una app que añade animaciones y datos escondidos en cada sala.",
+  "Talleres con artistas: sesiones prácticas donde el visitante crea sus propias obras.",
+  "Obra elegida por el público: votar qué piezas se exponen o cómo se organiza una sala.",
+  "Sala de descubrimientos: un espacio interactivo para tocar, experimentar y probar.",
+  "Eventos con cena o cine: combinar la visita con proyecciones o gastronomía en el museo.",
+  "Exposiciones rotativas: cambiar parte de la colección cada pocos meses para que siempre haya algo nuevo.",
+  "Recorridos temáticos: varios itinerarios distintos por el mismo museo según tus intereses.",
+  "Experiencias interactivas: salas con realidad aumentada, pantallas táctiles y piezas que se pueden tocar.",
+  "Abono anual económico: un pase barato que invita a volver tantas veces como quieras.",
+  "Eventos nocturnos: noches de museo con música, actividades y bebidas.",
+  "Gymkana o escape room: un juego dentro del museo con pistas repartidas por las salas.",
+  "Talleres y cursos: actividades prácticas relacionadas con las obras que se repiten con distintos temas.",
+  "Visitas guiadas por personajes: actores que hacen de personajes históricos y cuentan la exposición.",
+  "Colección personalizada: una app que recuerda lo que viste y te propone qué ver en la siguiente visita.",
+  "Participación del público: espacios donde los visitantes aportan obras, opiniones o historias que cambian la exposición."
+ ],
+ "ideas": [
+  {
+   "name": "Museo Cambiante",
+   "desc": "las salas se reorganizan cada pocos meses con nuevas piezas y montajes para que cada visita sea distinta.",
+   "grupo": "A"
+  },
+  {
+   "name": "Dos Recorridos, Una Entrada",
+   "desc": "cada entrada incluye dos itinerarios diferentes, uno para hoy y otro para la próxima visita con otro enfoque.",
+   "grupo": "A"
+  },
+  {
+   "name": "Visita Nocturna",
+   "desc": "apertura con luces tenues, música en directo y actividades especiales por la noche que cambian con cada edición.",
+   "grupo": "A"
+  },
+  {
+   "name": "Misterio por Resolver",
+   "desc": "un juego a lo largo de las salas con pistas que no se pueden resolver del todo en una sola visita.",
+   "grupo": "A"
+  },
+  {
+   "name": "Visitante Comisario",
+   "desc": "cada mes un vecino o experto elige sus obras favoritas y monta una ruta personal que el público puede recorrer.",
+   "grupo": "A"
+  },
+  {
+   "name": "Museo de media visita",
+   "desc": "la primera entrada solo abre la mitad de cada sala, y el sello de salida da derecho a un segundo pase gratuito con las otras puertas, que responden a preguntas surgidas en la primera.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Pregunta al yo futuro",
+   "desc": "al salir dejas una apuesta o duda sobre una obra, y cuando vuelves el museo te enseña la respuesta de un conservador y cómo votaron otros visitantes.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Sala que envejece",
+   "desc": "una sala con piezas vivas (óxido, moho, cera, plantas, pan) que cambian cada mes, de modo que el proceso solo se entiende volviendo.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Mismo edificio, otro oficio",
+   "desc": "visitas guiadas por quienes trabajan en él (vigilante, restaurador, electricista, limpiadora), que enseñan el museo desde su tarea y cada una revela cosas distintas.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Lotería del depósito",
+   "desc": "casi toda la colección está en almacén visible, y al entrar una máquina te asigna doce piezas al azar con un cuaderno de coleccionista, así cada visita es otro museo.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Eco de visitantes",
+   "desc": "al salir dejas una frase o pregunta sobre una pieza, y en tu segunda visita el museo te devuelve lo que otros anónimos escribieron sobre esa misma pieza.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Préstamo de réplica",
+   "desc": "te llevas a casa una réplica de bolsillo de una pieza del museo y solo se devuelve (y se cambia por otra) volviendo a visitarlo.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Museo de los vigilantes",
+   "desc": "cada guarda de sala elige sus tres piezas favoritas y las comenta en un cartel manuscrito, y como los turnos rotan, según el día ves el museo de una persona distinta.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Sala de luz natural",
+   "desc": "una sala sin focos donde la luz del sol real cambia el aspecto de las obras según la hora y la estación, con carteles que invitan a volver a las 9 y a las 18.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Urna del sótano",
+   "desc": "el visitante vota qué pieza del almacén quiere ver, y cada semana la más votada sube a sala con el nombre de quien la pidió.",
+   "grupo": "B15"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+App de alquiler vecinal: una plataforma donde los vecinos publican objetos y los alquilan por días.
+Biblioteca de herramientas: un local o trastero comunitario con taladros, escaleras y herramientas para prestar.
+Sistema de valoraciones: puntuaciones y reseñas para generar confianza entre vecinos.
+Seguro incluido: cobertura en cada alquiler por si el objeto se rompe o se pierde.
+Taquillas inteligentes: puntos de entrega y recogida con código para no tener que coincidir en persona.
+Grupo de WhatsApp de préstamos: un grupo sencillo del edificio para pedir y ofrecer cosas.
+Monedas del barrio: un sistema de créditos que ganas prestando y gastas alquilando.
+Packs por ocasión: kits preparados para acampada, fiestas o mudanzas que se alquilan juntos.
+Verificación por dirección: solo pueden unirse personas que viven en el mismo barrio o edificio.
+Alquiler de espacios: además de objetos, alquilar plazas de garaje, trasteros o habitaciones libres.

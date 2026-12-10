@@ -1,0 +1,10 @@
+Subtítulos dobles: series con subtítulos en el idioma que se aprende y en el propio.
+Etiquetas en casa: nombres de objetos cotidianos escritos en el idioma que se aprende.
+Radio de fondo: escuchar podcasts en el idioma mientras se hace otra cosa.
+Música con letras: canciones que se repiten, con traducción al lado.
+Juego de móvil breve: palabras nuevas que se repasan mientras esperas el autobús.
+Mensajes con el idioma: cambiar el idioma del móvil y las redes a la lengua meta.
+Lectura de cómics: viñetas con diálogos cortos y repetidos.
+Mini diario de frases: una frase al día que se repite después en voz alta.
+Charla con nativo: conversación con un amigo que hace preguntas sobre lo que hiciste.
+Cocina en otro idioma: seguir recetas que se leen en la lengua meta.

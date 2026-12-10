@@ -1,0 +1,112 @@
+{
+ "title": "una forma de que la gente beba más agua durante el día",
+ "typical": [
+  "Botella con recordatorios: luz o vibración que avisa cada hora de beber un trago.",
+  "Marcador de litros: tabla en la mesa de trabajo con una pegatina por cada vaso completado.",
+  "Agua con sabor: infusión de fruta y hierbas que se prepara en la nevera.",
+  "Juego de equipo: la oficina compite por litros entre departamentos.",
+  "Vaso con marcas de hora: indica cuánto beber según el reloj del día.",
+  "Comer agua: fruta y verdura con mucho líquido en las comidas.",
+  "Pausa del café: cada café se acompaña de un vaso de agua obligatorio.",
+  "Desafío de 30 días: registro en el móvil con pequeñas recompensas.",
+  "Grifo con filtro: agua fría y con gas en el trabajo para que apetezca más.",
+  "Pulsera de hidratación: detecta el movimiento y avisa cuando toca beber.",
+  "Recordatorios inteligentes: notificaciones en el móvil que avisan cada cierto tiempo para beber un vaso.",
+  "Botella con marcas horarias: una botella graduada que indica cuánto deberías haber bebido a cada hora.",
+  "Agua con sabor natural: añadir rodajas de fruta o hierbas para que resulte más apetecible.",
+  "Reto con amigos: una competición grupal donde cada uno registra su consumo diario.",
+  "Hábito ligado a rutinas: beber un vaso al levantarte, antes de comer y al terminar de trabajar.",
+  "Botella sensor: una botella conectada que mide lo que bebes y se ilumina cuando llevas mucho sin beber.",
+  "Fuentes accesibles: más puntos de agua gratis en oficinas, calles y centros educativos.",
+  "Recompensas: ganar puntos o descuentos por cumplir el objetivo de hidratación diaria.",
+  "Infusiones frías: preparar tés e infusiones sin azúcar para tener opciones variadas.",
+  "Educación visual: carteles y pegatinas que muestran los beneficios de beber agua en lugares clave.",
+  "Botella con marcas horarias: una botella con líneas que indican cuánto deberías haber bebido a cada hora.",
+  "Botella inteligente que brilla: se ilumina cuando llevas un rato sin beber para recordártelo.",
+  "App de seguimiento: registras cada vaso y la app te manda recordatorios y muestra tu progreso diario.",
+  "Agua con sabor natural: añadir fruta, pepino o menta al agua para que apetezca más.",
+  "Regla del vaso por hábito: beber un vaso cada vez que haces algo rutinario, como ir al baño o abrir el correo.",
+  "Retos con amigos: competiciones semanales en grupo para ver quién llega antes a su objetivo de agua.",
+  "Fuentes en lugares visibles: más fuentes y dispensadores en oficinas y escuelas para tener el agua siempre a mano.",
+  "Botella siempre a la vista: dejar una botella llena en la mesa de trabajo como recordatorio visual.",
+  "Pajita con contador: una pajita o tapón que mide cuánto bebes y lo sincroniza con el móvil.",
+  "Gamificación con mascota: una planta o mascota virtual que crece si bebes y se marchita si no lo haces."
+ ],
+ "ideas": [
+  {
+   "name": "Botella Inteligente",
+   "desc": "una botella con sensor que se ilumina o vibra cuando llevas mucho rato sin beber.",
+   "grupo": "A"
+  },
+  {
+   "name": "Reto de Hidratación",
+   "desc": "una app con retos diarios y rachas, con amigos que compiten por llegar a la meta de litros.",
+   "grupo": "A"
+  },
+  {
+   "name": "Agua con Sabor Natural",
+   "desc": "infusiones de fruta y hierbas preparadas en la nevera para que beber agua resulte más apetecible.",
+   "grupo": "A"
+  },
+  {
+   "name": "Vaso por Hora",
+   "desc": "asociar un vaso de agua a hábitos fijos como llegar al trabajo, cada reunión o cada vez que desbloqueas el móvil.",
+   "grupo": "A"
+  },
+  {
+   "name": "Marcas en la Botella",
+   "desc": "una botella con horas marcadas en el lateral que indica cuánto deberías llevar bebido en cada momento.",
+   "grupo": "A"
+  },
+  {
+   "name": "Semáforo del baño",
+   "desc": "una tarjeta de colores junto al váter para comparar el color de la orina y saber al instante si hoy vas justo de agua, sin apps ni aparatos.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Salado junto a la fuente",
+   "desc": "un cuenco de frutos secos ligeramente salados al lado del dispensador de agua, que provoca sed y convierte beber en el paso natural siguiente.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Pausa de agua caliente",
+   "desc": "un ritual como el del té pero con agua caliente en tazas bonitas y termo, pensado para quienes en invierno rechazan el agua fría.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Mitad para la planta",
+   "desc": "tienes una planta en la mesa a la que riegas con la mitad de cada vaso que te sirves, y si no bebes, se nota en lo mustia que está.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Jarra de relevo",
+   "desc": "una jarra grande compartida en la mesa de la oficina o de casa, y quien la deja vacía tiene que reponerla, así el grupo se hidrata por presión suave.",
+   "grupo": "B14"
+  },
+  {
+   "name": "Planta que bebe contigo",
+   "desc": "una maceta de escritorio se riega con la misma cantidad que tú bebes, y si no bebes se marchita.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Peaje de agua",
+   "desc": "una jarra con vasos junto a la puerta que cruzas siempre, de modo que beber un sorbo es un gesto automático al pasar.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Brindis de pausa",
+   "desc": "la pausa del café se sustituye por un brindis con agua entre dos compañeros, que se piden cuentas mutuamente.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Hielo de colores",
+   "desc": "cubitos con ingredientes naturales que se disuelven poco a poco y cambian el color y el sabor del agua a lo largo de la mañana.",
+   "grupo": "B15"
+  },
+  {
+   "name": "Botella con fondo secreto",
+   "desc": "el interior de la botella esconde un dibujo o frase que solo se descubre al llegar al último trago.",
+   "grupo": "B15"
+  }
+ ]
+}

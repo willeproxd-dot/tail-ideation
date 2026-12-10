@@ -1,0 +1,10 @@
+Carrera de dados: los jugadores tiran dados y avanzan por un tablero corto con trampas y atajos.
+Duelo de cartas: un juego de cartas rápido de rondas cortas donde ganas combinando poderes.
+Pirámide de fichas: apilar fichas con equilibrio antes de que se acabe el tiempo.
+Adivina la palabra: describir palabras con gestos y pistas contra un reloj de arena.
+Conquista el mapa: un tablero pequeño donde se conquistan casillas con unidades limitadas.
+Cocina frenética: preparar pedidos con cartas de ingredientes antes que el rival.
+Detectives exprés: resolver un misterio con pistas repartidas entre los jugadores.
+Subasta loca: pujar con monedas limitadas por objetos que valen puntos secretos.
+Laberinto cambiante: un tablero donde las paredes se mueven cada turno.
+Memoria de monstruos: recordar la posición de cartas boca abajo para formar parejas y atacar.
