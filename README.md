@@ -43,6 +43,20 @@ Acuerdo entre los dos jueces: Spearman 0,70.
 
 **Conclusión:** la skill da ideas claramente **más distintas**. El precio es real: son algo **menos útiles** (−0,38 puntos, dentro del margen fijado, pero significativo). Desde la v1.3, el paso 6 pide que al menos 2 ideas finales tengan utilidad ≥ 4; esa regla aún no está probada.
 
+#### v1.4: ¿arregla la regla de utilidad el coste?
+
+Se repitió la prueba con la v1.4: mismos 8 temas, mismas típicas y mismas ideas del prompt simple, y 40 ideas nuevas de la skill. Dos jueces ciegos puntuaron parecido y utilidad. Criterio fijado antes: utilidad (B − A) ≥ −0,2 **y** menos copias con p < 0,05 en **los dos** jueces.
+
+| | Prompt simple | Skill v1.4 | p |
+|---|---|---|---|
+| Utilidad media (juez 1 / juez 2) | 3,02 / 2,80 | **3,05 / 2,88** | 1,0 / 0,72 |
+| Ideas muy útiles (≥ 4) | 11 / 4 | **12 / 10** | — |
+| Casi copias (juez 1) | 13/40 | **5/40** | **0,04** |
+| Casi copias (juez 2) | 9/40 | 4/40 | 0,15 |
+| Parecido medio con la típica más cercana (B − A, juez 1 / juez 2) | — | **−1,2 / −1,1** | **0,02 / 0,01** |
+
+**Resultado: la regla NO queda demostrada con el criterio fijado.** La utilidad se recupera del todo (antes −0,38; ahora +0,05), y las ideas siguen siendo más distintas en parecido medio con los dos jueces, pero la reducción de copias solo es significativa con un juez. Hay menos margen de distinción que en la v1.3 (3/40 copias → 5/40). Datos: [`tests/ab-2026-12-v14/`](tests/ab-2026-12-v14/).
+
 ![A/B ascensor](assets/example-ab.png)
 
 **Límites:** 40 ideas por grupo y una ejecución por tema; los jueces y los generadores son modelos de la misma empresa y no hay juez humano. En los temas nuevos, un mismo subagente escribió las típicas y las del prompt simple, lo que puede hacer que A evite las típicas y favorezca a A. Solo se mide distinción y utilidad, no calidad global. Datos, prompts, respuestas de los jueces y script: [`tests/ab-2026-12/`](tests/ab-2026-12/) (`python tests/ab-2026-12/stats.py`).

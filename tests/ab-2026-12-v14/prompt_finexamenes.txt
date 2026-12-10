@@ -1,0 +1,32 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Torneo de fútbol o voleibol: partido entre equipos de la clase en una pista pública o campus.
+2. Picnic compartido en el parque: cada uno trae algo de casa y se comparte todo en el césped.
+3. Noche de películas en casa: se elige una peli entre todos y se proyecta con un portátil o proyector prestado.
+4. Tarde de juegos de mesa: cada uno lleva los juegos que tenga y se organizan mesas y minitorneos.
+5. Carta al yo de septiembre: cada compañero escribe a mano una carta a quien será dentro de un año, se mezclan en un sobre común y se reparten al azar para que otro la guarde y se la devuelva en la fecha acordada.
+6. Gymkana por la ciudad: pruebas y retos por Barcelona en equipos, sin coste alguno.
+7. Cápsula del tiempo de exámenes: se escriben cartas a la clase del futuro con predicciones sobre notas y se guardan para abrirlas en junio.
+8. Olimpiadas de estudiante: pruebas absurdas como lanzamiento de bolígrafo, carrera de sillas giratorias y maratón de rellenar excels.
+9. Cápsula de la clase 1.º B: se llena una caja con fotos del móvil, audios y frases míticas del curso, se cierra con una fecha de apertura al acabar la carrera y se esconde en algún rincón del campus con permiso.
+10. Museo del desastre: cada uno expone en una mesa del aula un objeto real de su temporada de exámenes (el café, el subrayador muerto, la chuleta no usada) con cartelita de museo y visita guiada de la clase.
+11. Concurso de talentos: cada uno enseña algo (magia, baile, chistes) y se vota al ganador.
+12. Excursión a pie: ruta de senderismo por Collserola con picnic al llegar.
+13. Quedada en la playa: tarde en la playa con juegos, charla y puesta de sol.
+14. Intercambio de caos: cada uno trae un objeto inútil que tiene en casa y se sortea para que otro se lo lleve con una historia inventada.
+15. Cena de platos compartidos: cada persona cocina un plato y se hace una cena colectiva.
+16. Funeral de los apuntes: ceremonia humorística donde se "entierran" o queman los apuntes y se leen elogios fúnebres a las asignaturas.
+17. Funeral de apuntes: se entierran o "despiden" con un ritual absurdo los apuntes y resúmenes más sufridos, con elogios fúnebres de cada asignatura leídos por quien más la odió.
+18. Gymkana inversa: los organizadores esconden pistas por el campus y el resto debe encontrar un tesoro hecho de memes impresos.
+19. Trueque de talentos: una tarde en la que cada persona ofrece 15 minutos de algo que sabe hacer (un truco de cartas, un peinado, tocar tres acordes, cocinar algo con lo que haya) y se paga con otro talento, nunca con dinero.
+20. Karaoke en clase: se monta un karaoke con YouTube y un altavoz para cantar juntos.
+
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...], "util": {"1": u, "2": u, ...}}
+con los 190 pares y las 20 utilidades.

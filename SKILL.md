@@ -67,7 +67,9 @@ Puntúa cada idea por separado: **Novedad (1–5)** y **Utilidad/viabilidad (1�
 - Descarta lo que sea solo absurdo.
 - **Equilibrio en la entrega:** al menos 2 de las ideas finales deben tener Utilidad ≥ 4.
   La prueba A/B mostró que la skill da ideas más distintas pero algo menos útiles
-  (3,2 → 2,9 sobre 5); esta regla intenta compensarlo (aún sin probar).
+  (3,2 → 2,9 sobre 5). Con esta regla (v1.4) la utilidad se igualó a la del prompt simple
+  (3,05 frente a 3,02), pero la reducción de copias solo fue significativa con uno de los dos
+  jueces: se gana utilidad a costa de algo de distinción.
 - Si el usuario prefiere, ajusta el dial: **"más raras"** (umbral p < 0,05, sin mínimo de
   utilidad) o **"más útiles"** (3 ideas con Utilidad ≥ 4).
 

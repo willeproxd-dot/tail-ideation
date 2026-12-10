@@ -1,0 +1,32 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Misión Laboratorio: dos presentadores proponen un experimento casero seguro que los oyentes pueden hacer en casa mientras escuchan.
+2. Preguntas Curiosas: cada episodio responde una pregunta enviada por un niño, como por qué el cielo es azul o cómo vuelan los aviones.
+3. Viaje al Espacio: una nave imaginaria visita un planeta distinto en cada episodio con efectos de sonido y datos curiosos.
+4. El Detective de la Naturaleza: un personaje detective investiga misterios de animales y plantas con pistas sonoras.
+5. Dos Minutos de Dientes: episodios de justo dos minutos que acaban cuando termina el cepillado, con una idea científica pequeña y un cliffhanger que se resuelve en la siguiente cepillada.
+6. Científicos de Ayer y de Hoy: cuenta la vida de científicos famosos de forma divertida y entrevista a científicos reales.
+7. Radio Futuro 2100: un programa falso emitido desde el año 2100 en el que los locutores cuentan inventos que los oyentes de hoy pueden empezar a imaginar.
+8. Experimentos a Ciegas: todo el episodio se entiende solo con sonidos, olores y tacto, y los niños adivinan qué ciencia se esconde en una caja misteriosa.
+9. Partido en Directo desde tu Barriga: dos comentaristas deportivos narran como un partido de fútbol lo que ocurre dentro del cuerpo o de una planta (digestión de un bocadillo, una semilla germinando), con árbitro y repetición de jugadas.
+10. Las Abuelas Tenían Razón (o No): niños entrevistan a abuelos sobre trucos de antes, como predecir lluvia con la rodilla o conservar comida sin nevera, y un científico comprueba qué había de verdad detrás.
+11. Verdadero o Falso: los niños adivinan si una afirmación científica es cierta y luego se explica la respuesta.
+12. Cuentos Científicos: historias de aventuras cortas con personajes en las que la ciencia ayuda a resolver el problema.
+13. Ciencia en la Cocina: explica la ciencia que hay en la comida, como por qué sube el pan o cómo se hace el queso.
+14. El Juicio del Bicho: un tribunal sonoro donde los niños son jurado y deciden si un animal es "culpable" de una fama injusta, como las arañas o los murciélagos.
+15. Planeta Verde: enseña a cuidar el medio ambiente con historias sobre reciclaje, océanos y cambio climático.
+16. Pregunta al Abuelo Átomo: un átomo anciano y gruñón responde las dudas de los niños contando lo que ha vivido en millones de años dentro de cosas distintas.
+17. Misterios de la Casa: cada episodio parte de un sonido raro grabado por un oyente (la nevera, una cañería, el crujido del parqué) y se descubre la física que lo produce, con los niños mandando sus propias grabaciones.
+18. Hoy Mando Yo: cada episodio lo dirige un niño distinto, que elige el tema, hace las preguntas a un científico y decide el final.
+19. Se Equivocaron Muy en Serio: cada capítulo cuenta una teoría famosa que resultó falsa y los niños deben encontrar el fallo antes del final, celebrando el error como parte de hacer ciencia.
+20. Cuerpo Humano en Acción: un viaje por el interior del cuerpo para descubrir cómo funcionan el corazón, el cerebro y el estómago.
+
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...], "util": {"1": u, "2": u, ...}}
+con los 190 pares y las 20 utilidades.

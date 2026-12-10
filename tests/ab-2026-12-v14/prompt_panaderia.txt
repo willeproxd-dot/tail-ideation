@@ -1,0 +1,32 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. La Hogaza Compartida: Un pan gigante que se vende solo para dos personas, que deben ir juntas a recogerlo y decidir cómo repartirlo.
+2. Pan y Charla: Una mesa larga comunitaria donde solo se puede desayunar sentado junto a alguien que no conoces.
+3. Receta Cruzada: Cada cliente deja una receta casera en un buzón y se lleva la de otro, con un horneado conjunto el sábado.
+4. Pregunta del Día: La bolsa del pan lleva impresa una pregunta distinta cada día, y quien la recibe puede pasársela a quien tenga al lado en la cola.
+5. Receta de autor: cada semana el panadero hornea la receta de un cliente (la abuela, el vecino, el repartidor) y esa persona ocupa el banco del autor un par de horas para explicársela a quien la pruebe.
+6. Turno de Amasado: Talleres de amasar a mano en los que se trabaja por parejas aleatorias y cada una se lleva su propio pan.
+7. Trueque de Sabores: Traes un pan o un dulce casero, lo cambias por el de otro cliente en el mostrador y ambos votáis cuál repetiríais.
+8. Mesa del Masa Madre: Una mesa larga y comunal donde se amasa una sola masa entre todos los que pasan, y cada persona que la trabaja deja su nombre en la hogaza final.
+9. Vecinos de miga: un mapa del barrio en la pared donde cada cliente clava un pin en su calle, y cuando dos pines vecinos coinciden en la tienda reciben un pan para llevar a medias a su portal.
+10. La masa madre viajera: una única masa madre compartida pasa cada semana a un cliente distinto, que la alimenta en casa, la devuelve con una nota en el cuaderno de la masa y se la entrega en mano al siguiente de la lista.
+11. Pan Misterio: Un pan sorpresa cuyo ingrediente secreto solo se descubre preguntando entre los clientes quién lo ha probado.
+12. Barra del Vecino: Una barra con taburetes enfrentados y una tarjeta de «hoy invito yo» que premia a quien rompe el hielo.
+13. Cola Conversada: Una pizarra en la cola propone un tema del día y quien lo comenta primero se gana una galleta.
+14. Pregunta al Panadero: Cada mañana hay una barra con una pregunta absurda en la pizarra, y quien la responda en voz alta a otro cliente se lleva un panecillo gratis.
+15. Mitad y Mitad: Cada croissant se vende en dos mitades de sabores distintos, y para completar el tuyo debes encontrar a quien tiene la otra.
+16. Pan de Pareja: Cada hogaza se vende partida en dos mitades y solo se hornea el lote del día completo cuando dos desconocidos se encuentran y juntan sus mitades.
+17. Media hogaza: cada pan se hornea en dos mitades complementarias con una marca en la corteza que solo encaja con su pareja, se venden a clientes distintos y quien quiera el pan entero debe encontrar en la tienda a la persona que tiene la otra mitad.
+18. Cola de la Fournée: Cuando sale la hornada de cada hora suena una campana y los primeros cinco en la fila se reparten un pan caliente que hay que partir entre ellos.
+19. Hornada de tres: cuando suena la campana del horno, el primer pan caliente solo se vende a grupos de tres desconocidos que lo parten y se lo reparten en la barra.
+20. El Pan Pendiente: Pagas un pan para un desconocido, y cuando alguien lo reclama, el panadero los presenta.
+
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...], "util": {"1": u, "2": u, ...}}
+con los 190 pares y las 20 utilidades.

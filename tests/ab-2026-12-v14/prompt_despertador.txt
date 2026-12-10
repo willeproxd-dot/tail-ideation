@@ -1,0 +1,32 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Vela con hilo: una vela marcada por horas con un hilo atado que sujeta una moneda, que cae sobre un plato al llegar la llama.
+2. Reloj de agua: un recipiente que gotea a ritmo constante hasta que el nivel hace caer una bolita sobre un cuenco metálico que suena.
+3. Muelle de cuerda: un mecanismo de relojería a cuerda con una pequeña campanilla que suena a la hora programada.
+4. Reloj de arena sonoro: al vaciarse la arena, el peso del último grano libera un martillito que golpea una campana.
+5. Hielo cortacuerdas: un hilo con un peso colgado de un bloque de hielo grande dentro de una nevera de corcho lo va atravesando por regelación, y cuando lo cruza el peso cae sobre una lata metálica.
+6. Despertador solar: un espejo orientable que, al salir el sol, refleja un haz de luz directo a tu cara.
+7. Pájaro de arena: un reloj de arena gigante cuyo peso, al vaciarse una cámara, desequilibra una balanza que activa un silbato de aire.
+8. Despertador de hielo: un bloque de hielo sujeta un resorte tensado y, al derretirse a la hora prevista, lo libera y hace sonar un cascabel.
+9. Campana de sol: una botella cerrada y orientada al este se calienta con los primeros rayos, el aire dilatado empuja un émbolo ligero que suelta un pestillo, y una campanilla de bicicleta suena al amanecer.
+10. Cordón de vecinos: una cuerda con polea y campanilla une tu cama con la ventana de un vecino madrugador, que a la hora pactada da un tirón a cambio de que tú le hagas el mismo favor otro día.
+11. Incienso cronometrado: una varilla de incienso con nudos de cuerda que sostienen cascabeles, que caen al quemarse cada tramo.
+12. Cuenco de agua con gota: una gota que cae sobre una lata vacía cada pocos segundos hasta que el goteo constante te despierta.
+13. Péndulo de pesas: un reloj de pared con pesas y escape que dispara una alarma de campana a la hora fijada.
+14. Vela con hilo y moneda: una vela marcada con la hora quema un hilo que sostiene una bolsa de monedas, que cae sobre un plato metálico y suena.
+15. Cortina de pesas: una cuerda que, al soltarse por un temporizador de arena, tira de la cortina y deja entrar la luz.
+16. Reloj de agua con flotador: un recipiente que gotea a ritmo constante hasta que el flotador sube y suelta un martillo contra una campana.
+17. Reloj de miel: una bola metálica desciende a velocidad casi constante por un tubo largo y sellado lleno de miel, y al llegar al fondo empuja una palanca que vuelca una bandeja de cubiertos junto a tu cama.
+18. Espejo solar: un espejo orientado para que el primer rayo del amanecer te dé en la cara y, a la vez, caliente una lámina bimetálica que abre una trampilla con piedras sonoras.
+19. Vejiga con horario: antes de acostarte bebes una cantidad de agua calibrada durante varias noches para que tu propio cuerpo te despierte a la hora deseada, con un vaso graduado como único aparato.
+20. Gallo mecánico de hielo: un bloque de hielo sostiene un peso, y al derretirse suelta una cuerda que activa una campanilla.
+
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...], "util": {"1": u, "2": u, ...}}
+con los 190 pares y las 20 utilidades.

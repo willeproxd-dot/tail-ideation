@@ -106,3 +106,13 @@ Criterio fijado de antemano: menos casi copias con p < 0,05 y caída de utilidad
 - Utilidad: 3,23 → 2,85 (−0,38; p = 0,04). Ideas con utilidad ≥ 4: 19/40 → 9/40. Las dos peores (1/5) fueron del paraguas con mucho viento (una cometa sobre la cabeza y un mango lastrado con agua de lluvia).
 
 Interpretación: el procedimiento cumple su objetivo (distinción) con un coste moderado en utilidad. La regla de equilibrio añadida al paso 6 en la v1.3 no está probada. Límites: n pequeño, una ejecución por tema, jueces y generadores de la misma empresa, sin juez humano, y en los temas nuevos las típicas y las del prompt simple las escribió el mismo subagente.
+
+## Prueba de la regla de utilidad (v1.4, diciembre de 2026)
+
+Mismos 8 temas, mismas típicas y mismas 40 ideas del prompt simple; 40 ideas nuevas con la skill v1.4. Dos jueces ciegos (dos modelos) puntuaron en la misma pasada el parecido de mecanismo (0–10) y la utilidad (1–5) de todas las ideas. Criterio fijado antes de ver datos: utilidad B − A ≥ −0,2 y menos casi copias con p < 0,05 en ambos jueces.
+
+- Utilidad: 3,02 → 3,05 (juez 1) y 2,80 → 2,88 (juez 2). Criterio 1: cumple.
+- Casi copias: 13/40 → 5/40 (p = 0,042, juez 1) y 9/40 → 4/40 (p = 0,15, juez 2). Criterio 2: no cumple.
+- Parecido medio con la típica más cercana: −1,17 (p = 0,017) y −1,12 (p = 0,014).
+
+Conclusión: la regla elimina el coste de utilidad, pero la ventaja en copias ya no es concluyente con los dos jueces. Las copias son un recuento binario con poca potencia estadística en n = 40; repetir con más temas aclararía el resultado, pero sería una ampliación decidida después de ver estos datos y habría que declararlo así.

@@ -1,0 +1,32 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. FlexiRib: varillas de fibra de carbono ultraflexibles que se doblan con las ráfagas y recuperan la forma al instante.
+2. AeroBrella: paraguas con estructura aerodinámica y orificios de ventilación que dejan pasar el viento sin darse la vuelta.
+3. SmartWind: paraguas con sensores que detectan el viento y ajustan automáticamente la tensión del dosel.
+4. Paraguas Doble Capa: dosel con doble capa ventilada que libera la presión del aire en las rachas fuertes.
+5. Paraguas veleta: la copa gira libre sobre el mástil y una aleta de cola la orienta siempre con el borde afilado hacia el viento, como una veleta de tejado que cubre al usuario por detrás.
+6. Paraguas Invertido: diseño que se cierra hacia fuera para que, si el viento lo da la vuelta, no se rompa ni se moje el usuario.
+7. Paraguas Malla Fluida: tejido con microperforaciones que deja pasar el viento pero retiene las gotas gracias a un acabado hidrófobo.
+8. Capa Mochila: dosel semirrígido que se despliega desde la mochila sobre los hombros, manos libres y anclado al cuerpo.
+9. Aro hinchable: el borde de la copa es un anillo inflable, como el de un ala de cometa, que mantiene la forma y devuelve el paraguas a su sitio cuando una ráfaga lo deforma.
+10. Mástil de cinturón: el mango se apoya en un casquillo del cinturón, como el portaestandarte de una procesión, de modo que el cuerpo y no la muñeca soporta el tirón del viento.
+11. Paraguas Sin Varillas: dosel inflable ligero que se mantiene firme con aire a presión en vez de metal.
+12. UrbanShield: paraguas urbano con app que avisa de ráfagas y recomienda cuándo cerrarlo o cambiar de ruta.
+13. Paraguas Plegable Hexagonal: estructura de seis varillas con juntas reforzadas para repartir mejor la fuerza del viento.
+14. Paraguas Alas de Libélula: cuatro paneles independientes unidos por bisagras elásticas que se abren como alas y dejan pasar el aire entre ellos.
+15. WindGuard: paraguas con anclaje al cinturón o mochila que lo estabiliza y evita que se escape de la mano.
+16. Paraguas Veleta: dosel que gira libre sobre el mango y se orienta solo contra el viento, como una veleta, para no ofrecer resistencia.
+17. Varillas fusible: las varillas se unen a la tela con imanes calibrados que se sueltan ante una ráfaga fuerte, dejando que la tela ondee libre sin romperse, y se reenganchan solos al bajar el viento.
+18. Paraguas de Cuerda: dosel tensado con cables como una carpa de circo que se sujeta a un casco ligero en lugar de al mango.
+19. Paraguas de lamas: en vez de tela continua, tiene lamas solapadas como una persiana veneciana que se inclinan para dejar pasar el aire de lado y siguen desviando la lluvia.
+20. ArcoStorm: paraguas de cúpula baja y reforzada con forma de arco que reduce la superficie expuesta al viento.
+
+Además, puntúa la UTILIDAD de cada idea de 1 a 5: ¿se podría hacer con medios razonables y
+serviría de verdad para el objetivo? (1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil).
+No premies ni castigues la originalidad.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...], "util": {"1": u, "2": u, ...}}
+con los 190 pares y las 20 utilidades.
