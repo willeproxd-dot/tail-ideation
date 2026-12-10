@@ -1,6 +1,6 @@
 ---
 name: tail-ideation
-description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures how far each idea is from the typical ones. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
+description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures (by meaning, with a blind judge or embeddings) how far each idea is from the typical ones; A/B-tested against a plain prompt. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
@@ -78,26 +78,28 @@ el contraste. Si el usuario pide más, repite desde el paso 3 excluyendo todo lo
 
 ### 8. Campana: cuánto te has alejado de lo típico (medido)
 Después de la lista, muestra una **campana de Gauss**. La posición de cada idea la
-**calcula el script**, no la eliges tú: así la imagen puede salir mal y, por tanto, significa algo.
-1. Escribe un `ideas.json` con **descripciones de una frase** (sin ellas mide peor):
+**calcula el script**, no la eliges tú: así la imagen puede salir mal y significa algo.
+1. Escribe un `ideas.json` con **descripciones de una frase**:
    ```json
    {"title": "...",
-    "typical": ["idea típica + de qué va", ...],
+    "typical": ["Nombre: de qué va", ...],
     "ideas": [{"name": "...", "desc": "de qué va", "p": 0.04}, ...]}
    ```
-   Las `typical` son las del paso 2 (mínimo 4). Si tienes subagentes, mejor pídeselas
-   a uno nuevo con un prompt normal ("dame 10 ideas para…"), para que no las elijas tú.
-2. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg` (solo librería estándar).
-   - Convierte cada texto en un vector (palabras y trigramas) y mide su distancia a la
-     idea típica más parecida. Las típicas medidas entre sí forman la campana (media 0, σ 1).
-   - z > 1,6σ = cola. La p que estimaste se muestra al lado solo como contraste.
-3. Enseña la imagen en su sitio, debajo de la lista (PNG con `rsvg-convert`/`cairosvg`,
-   o el SVG incrustado). Ejemplo: `assets/example.png`.
-4. **Sé honesto con el resultado.** Si una idea cae cerca de lo típico, dilo y, si el
-   usuario quiere, sustitúyela repitiendo el paso 3. No toques la descripción para "subirla".
+   Las `typical` (mínimo 4): si tienes subagentes, pídeselas a uno **nuevo** con un prompt
+   normal ("dame 10 ideas para…"); si no, usa las del paso 2.
+2. **Mide por significado** si puedes (por orden de preferencia):
+   - **Juez ciego** (si tienes subagentes): `python scripts/judge.py prompt ideas.json > prompt.txt`,
+     pasa `prompt.txt` a un subagente nuevo, guarda su JSON en `respuesta.txt` y ejecuta
+     `python scripts/judge.py merge ideas.json respuesta.txt`. El juez no sabe qué ideas son tuyas.
+   - **Embeddings**: si `sentence-transformers` está instalado, el script los usa solo.
+   - **Palabras** (último recurso): TF-IDF; mide vocabulario, no significado. Dilo.
+3. Ejecuta `python scripts/bell_curve.py ideas.json campana.svg`. El subtítulo dice qué
+   método se usó. Las típicas medidas entre sí forman la campana (media 0, σ 1); z ≥ 1,6σ = cola.
+4. Enseña la imagen en su sitio, debajo de la lista (PNG con `rsvg-convert`/`cairosvg`,
+   o el SVG incrustado).
+5. **Sé honesto con el resultado.** Si una idea cae cerca de lo típico, dilo y, si el
+   usuario quiere, haz otra ronda del paso 3. No retoques descripciones para "subirla".
 
-Límite: mide distancia de **vocabulario**. La misma idea con otras palabras puede salir
-lejos, y una idea nueva que usa palabras del tema puede salir cerca. Dilo si pasa.
 Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es una estimación.
 
 ## Ajustes
@@ -109,7 +111,7 @@ Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es u
 
 ## Límites honestos
 - Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales; por eso la campana usa una medida externa.
-- No hay comparación A/B que pruebe que el procedimiento completo da ideas más distintas que un prompt simple; la campana sirve para comprobarlo caso a caso.
+- Prueba A/B (dic. 2026, 3 temas, juez ciego): con la skill, 3/15 ideas eran casi copia de una típica frente a 10/15 con "dame ideas originales"; 4/15 llegaron a la cola frente a 0/15. Muestra pequeña, una sola ejecución y juez de la misma familia de modelos: ver `tests/ab-2026-12/`.
 - La mayoría de estudios usan un modelo y un dominio y miden con embeddings o jueces IA.
 - Pasos 1, 2, 5-reparación y la combinación concreta de palancas son inferencias a partir de
   la evidencia, no un método probado en bloque.

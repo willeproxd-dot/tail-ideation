@@ -1,0 +1,27 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Vela con hilo: una vela marcada por horas con un hilo atado que sujeta una moneda, que cae sobre un plato al llegar la llama.
+2. Reloj de agua: un recipiente que gotea a ritmo constante hasta que el nivel hace caer una bolita sobre un cuenco metálico que suena.
+3. Muelle de cuerda: un mecanismo de relojería a cuerda con una pequeña campanilla que suena a la hora programada.
+4. Reloj de arena sonoro: al vaciarse la arena, el peso del último grano libera un martillito que golpea una campana.
+5. Vejiga calibrada: bebes un volumen de agua medido antes de acostarte, de modo que tu propio cuerpo te despierta a la hora prevista.
+6. Despertador solar: un espejo orientable que, al salir el sol, refleja un haz de luz directo a tu cara.
+7. Pájaro de arena: un reloj de arena gigante cuyo peso, al vaciarse una cámara, desequilibra una balanza que activa un silbato de aire.
+8. Despertador de hielo: un bloque de hielo sujeta un resorte tensado y, al derretirse a la hora prevista, lo libera y hace sonar un cascabel.
+9. Turno de tuberías: un grupo de vecinos se reparte las mañanas y cada uno golpea con una llave la tubería compartida para despertar al siguiente, que a su vez golpea para el que sigue.
+10. Lupa del alba: una lupa fija en la ventana concentra el primer sol sobre un hilo que sostiene un peso, y al quemarse el hilo cae sobre un cencerro, así que suena con el amanecer de cada estación.
+11. Incienso cronometrado: una varilla de incienso con nudos de cuerda que sostienen cascabeles, que caen al quemarse cada tramo.
+12. Cuenco de agua con gota: una gota que cae sobre una lata vacía cada pocos segundos hasta que el goteo constante te despierta.
+13. Péndulo de pesas: un reloj de pared con pesas y escape que dispara una alarma de campana a la hora fijada.
+14. Vela con hilo y moneda: una vela marcada con la hora quema un hilo que sostiene una bolsa de monedas, que cae sobre un plato metálico y suena.
+15. Cortina de pesas: una cuerda que, al soltarse por un temporizador de arena, tira de la cortina y deja entrar la luz.
+16. Reloj de agua con flotador: un recipiente que gotea a ritmo constante hasta que el flotador sube y suelta un martillo contra una campana.
+17. Levadura madre: una masa de levadura en un frasco con tapa móvil sube durante la noche y, al llegar a cierta altura, empuja una palanca que suelta un puñado de cucharas sobre una bandeja metálica.
+18. Espejo solar: un espejo orientado para que el primer rayo del amanecer te dé en la cara y, a la vez, caliente una lámina bimetálica que abre una trampilla con piedras sonoras.
+19. Cubito con cascabel: un bloque de hielo con un cascabel congelado dentro se derrite sobre un colador y, al soltarse, el cascabel cae sobre una lata.
+20. Gallo mecánico de hielo: un bloque de hielo sostiene un peso, y al derretirse suelta una cuerda que activa una campanilla.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...]} con los 190 pares.

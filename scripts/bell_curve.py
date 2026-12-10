@@ -13,8 +13,12 @@ ideas.json:
   "ideas": [{"name": "Idea", "desc": "de que va", "p": 0.04}, ...]
 }
 
-Modo MEDIDO (por defecto si hay >= 4 tipicas):
-  Cada texto se convierte en un vector TF-IDF (palabras + trigramas de letras).
+Modo MEDIDO (por defecto si hay >= 4 tipicas). Similitud, por orden de preferencia:
+  1. "sim": matriz de un juez ciego (ver scripts/judge.py) -> por significado.
+  2. embeddings multilingues si sentence-transformers esta instalado.
+  3. TF-IDF de palabras + trigramas (solo vocabulario).
+  Se puede forzar con "method": "juez" | "embeddings" | "palabras".
+  Con TF-IDF, cada texto se convierte en un vector (palabras + trigramas de letras).
   Distancia de un texto a lo tipico = 1 - su maxima similitud coseno con las
   ideas tipicas. Las tipicas tambien se miden entre si (dejando una fuera) y
   forman la campana: media 0, desviacion 1. Cada idea se coloca en
@@ -98,14 +102,47 @@ def cos(a, b):
     return sum(x * b.get(k, 0.0) for k, x in a.items())
 
 
-def measured_z(typical, ideas):
-    texts = list(typical) + [f"{i.get('name', '')}. {i.get('desc', '')}" for i in ideas]
+def lexical_sims(texts):
     vecs = tfidf(texts)
-    tv, iv = vecs[: len(typical)], vecs[len(typical):]
-    typ_d = [1 - max(cos(tv[j], tv[k]) for k in range(len(tv)) if k != j) for j in range(len(tv))]
+    return [[cos(a, b) for b in vecs] for a in vecs]
+
+
+def embedding_sims(texts):
+    """Embeddings multilingues si sentence-transformers esta instalado; si no, None."""
+    try:
+        from sentence_transformers import SentenceTransformer
+        model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
+        vecs = model.encode(texts, normalize_embeddings=True)
+        return [[float(sum(x * y for x, y in zip(a, b))) for b in vecs] for a in vecs]
+    except Exception:
+        return None
+
+
+def judge_sims(data, n):
+    """Matriz de similitud de un juez ciego (scripts/judge.py merge). Escala 0-10 o 0-1."""
+    m = data.get("sim")
+    if not m or len(m) != n or any(len(r) != n for r in m):
+        return None
+    top = max(max(r) for r in m) or 1
+    scale = 10.0 if top > 1 else 1.0
+    return [[v / scale for v in r] for r in m]
+
+
+def measured_z(typical, ideas, data):
+    texts = list(typical) + [f"{i.get('name', '')}. {i.get('desc', '')}" for i in ideas]
+    nt = len(typical)
+    method = data.get("method", "auto")
+    sims, used = None, None
+    if method in ("auto", "juez"):
+        sims, used = judge_sims(data, len(texts)), "juez"
+    if sims is None and method in ("auto", "embeddings"):
+        sims, used = embedding_sims(texts), "embeddings"
+    if sims is None:
+        sims, used = lexical_sims(texts), "palabras"
+    typ_d = [1 - max(sims[j][k] for k in range(nt) if k != j) for j in range(nt)]
     mu, sd = mean(typ_d), max(pstdev(typ_d), 0.05)
-    idea_d = [1 - max(cos(v, t) for t in tv) for v in iv]
-    return [(d - mu) / sd for d in idea_d], [(d - mu) / sd for d in typ_d]
+    idea_d = [1 - max(sims[nt + i][j] for j in range(nt)) for i in range(len(ideas))]
+    return [(d - mu) / sd for d in idea_d], [(d - mu) / sd for d in typ_d], used
 
 
 def zx(z):
@@ -126,14 +163,19 @@ def build(data):
     typical = [str(t) for t in data.get("typical", [])]
     ideas = list(data.get("ideas", []))
     for i in ideas:
-        i["_p"] = parse_p(i.get("p", 1), i.get("name", "?"))
+        i["_p"] = parse_p(i["p"], i.get("name", "?")) if "p" in i else None
     mode = "medido" if len(typical) >= 4 and ideas else "estimado"
+    if mode == "estimado" and any(i["_p"] is None for i in ideas):
+        sys.exit("Error: sin al menos 4 ideas típicas hace falta 'p' en cada idea.")
 
     if mode == "medido":
-        zs, typ_z = measured_z(typical, ideas)
-        sub = "Distancia medida por vocabulario respecto a las ideas típicas (no la elige el modelo)"
+        zs, typ_z, used = measured_z(typical, ideas, data)
+        mode = f"medido ({used})"
+        sub = {"juez": "Distancia por significado, puntuada por un juez ciego (no la elige quien generó las ideas)",
+               "embeddings": "Distancia por significado (embeddings multilingües), no la elige el modelo",
+               "palabras": "Distancia por vocabulario (no por significado), no la elige el modelo"}[used]
         if not all(i.get("desc") for i in ideas):
-            sub = "Distancia medida por vocabulario · añade 'desc' a cada idea para medir mejor"
+            sub += " · añade 'desc' a cada idea"
     else:
         zs = [N.inv_cdf(1 - i["_p"] / 2) for i in ideas]
         typ_z = [0.0] * len(typical)
@@ -164,7 +206,7 @@ def build(data):
 
     placed = []
     for rank, k in enumerate(order):
-        x, y0 = zx(zs[k]), zy(zs[k])
+        x, y0 = zx(zs[k]), min(zy(zs[k]), Y_BASE - 14)
         y = y0
         step = 26 if y0 < Y_BASE - 150 else -26  # cerca del pico, hacia dentro; en las colas, hacia arriba
         while any(abs(x - px) < 26 and abs(y - py) < 26 for px, py in placed):
@@ -181,7 +223,7 @@ def build(data):
         col, row = rank // rows, rank % rows
         lx, ly = 70 + col * (W / 2 - 20), Y_BASE + 62 + row * 26
         c = color(zs[k])
-        extra = f"{fmt(zs[k], 1)}σ · p≈{fmt(ideas[k]['_p'])}"
+        extra = f"{fmt(zs[k], 1)}σ" + (f" · p≈{fmt(ideas[k]['_p'])}" if ideas[k]["_p"] is not None else "")
         out.append(f'<circle cx="{lx:.1f}" cy="{ly-4:.1f}" r="9" fill="{c}"/>')
         out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">{rank+1}</text>')
         out.append(f'<text x="{lx+16:.1f}" y="{ly:.1f}" font-size="14" fill="#1f2937">{escape(short(ideas[k].get("name", "Idea")))} '
@@ -193,7 +235,7 @@ def build(data):
         out.append(f'<text x="{W/2}" y="{total_h-40}" text-anchor="middle" font-size="15" fill="#1f2937">'
                    f'Distancia media: {fmt(mean(zs), 1)}σ · {tails}/{len(zs)} ideas en la cola (≥{fmt(Z_TAIL, 1)}σ)</text>')
     note = ("σ = cuánto se diferencian las ideas típicas entre sí · p = estimación del modelo, solo como contraste"
-            if mode == "medido" else "p = probabilidad estimada por el modelo de que un LLM típico la propusiera")
+            if mode.startswith("medido") else "p = probabilidad estimada por el modelo de que un LLM típico la propusiera")
     out.append(f'<text x="{W/2}" y="{total_h-18}" text-anchor="middle" font-size="11" fill="#9ca3af">{escape(note)}</text>')
 
     head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {total_h}" '

@@ -85,3 +85,11 @@ Cada paso indica su evidencia. **[Probado]** significa que la técnica se ha med
 ## Nota sobre la campana (v1.1)
 
 La primera versión colocaba cada idea según la p que estimaba el propio modelo. Como el paso 3 solo conserva ideas con p < 0,10, todas acababan en las colas: la imagen no podía salir mal. Desde la v1.1 el script mide la distancia de vocabulario (TF-IDF de palabras y trigramas de letras) de cada idea a la idea típica más parecida, y la expresa en desviaciones típicas de lo que se diferencian las ideas típicas entre sí. En la prueba de control, una idea típica reescrita cayó en −10σ; varias ideas con p≈0,03–0,06 cayeron cerca de 0σ, lo que confirma que la p verbalizada no es fiable por sí sola. Es una medida léxica, no semántica.
+
+## Prueba A/B (v1.2, diciembre de 2026)
+
+Diseño: 3 temas. Para cada uno, un subagente nuevo dio 10 ideas típicas ("dame 10 ideas para…"); otro dio 5 con "dame 5 ideas originales" (A); otro siguió esta skill (pasos 1–7) y dio 5 (B). Todos con el mismo modelo. Un juez ciego (otro subagente) puntuó de 0 a 10 el parecido de **mecanismo** de los 190 pares de cada tema, con el orden barajado y sin saber el origen de cada idea.
+
+Resultados: casi copias de una típica (máximo ≥ 7/10) 10/15 (A) frente a 3/15 (B); ideas en la cola 0/15 frente a 4/15; distancia media −1,87σ frente a +0,09σ (juez) y −2,32σ frente a −0,17σ (palabras). La diversidad interna de cada grupo no mostró una diferencia clara.
+
+Límites: muestra pequeña (n = 15 por grupo, 3 temas, una ejecución), juez de la misma familia de modelos que los generadores, y en un tema el juez puntuó con una regla semiautomática (tipo de temporizador × tipo de salida) más ajustes a mano. Solo mide distinción, no calidad. Datos y script en `tests/ab-2026-12/`.

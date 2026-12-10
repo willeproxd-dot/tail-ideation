@@ -1,0 +1,27 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Traducción por QR: un código en el panel te lleva a una web con todas las instrucciones y avisos en tu idioma.
+2. Pictogramas universales: los botones muestran iconos grandes y claros (planta, parking, hospital, azotea) además del número y el texto.
+3. Pantalla de bienvenida: una pantalla táctil permite elegir idioma con banderas y mostrar la información en ese idioma.
+4. Voz multilingüe: el ascensor anuncia la planta y las incidencias en el idioma que elijas al entrar.
+5. Rayuela de suelo: casillas dibujadas en el suelo de la cabina, una por planta, y se elige saltando o apoyando el pie en la casilla, un gesto casi universal que hasta un niño entiende.
+6. Mapa del edificio: una pantalla muestra qué hay en cada planta con dibujos y puntos de interés turísticos cercanos.
+7. Mapa Vertical: una pared de luz muestra el edificio como un corte transversal animado con tu posición y los puntos de interés de cada planta.
+8. Voz Compartida: un altavoz direccional anuncia las paradas en el idioma de cada pasajero, solo para quien lo necesita, sin molestar al resto.
+9. Mimo de socorro: si se queda parado, una cámara y un panel de caritas y gestos dejan al turista señalar qué le pasa mientras un operador remoto le contesta con pictogramas animados, sin necesitar un idioma común.
+10. Llave que manda: se apoya la tarjeta de la habitación, la entrada del museo o el billete, como en un torno de metro, y el ascensor deduce la planta y va solo.
+11. Traductor de frases clave: un panel muestra frases útiles como "¿dónde está la salida?" en varios idiomas con un toque.
+12. Avisos con símbolos y luces: las alertas de peso máximo, puertas o emergencia se comunican con iconos, luces y sonidos estándar.
+13. Botón de ayuda con intérprete: un botón conecta por vídeo con un intérprete remoto en tu idioma durante emergencias.
+14. Botones Táctiles Universales: cada botón incorpora un icono en relieve y un símbolo del lugar al que lleva (museo, playa, restaurante) para elegir piso sin leer ni una palabra.
+15. Instrucciones animadas: un breve vídeo sin texto explica cómo usar el ascensor, qué hacer si se para y cómo pedir ayuda.
+16. Ascensor Espejo: el espejo se convierte en pantalla con realidad aumentada que superpone, sobre tu reflejo, pictogramas y la traducción de los botones a tu idioma detectado por el móvil.
+17. Botonera de maqueta: una réplica táctil en relieve del edificio, con sus plantas apiladas, en la que se pulsa la habitación o sala que se quiere, sin leer ningún número ni idioma.
+18. Pasaporte de Ascensor: al entrar, escaneas un código QR y el ascensor memoriza tu idioma y tu destino habitual, de modo que en viajes futuros te saluda y te lleva sin tocar nada.
+19. Melodía por planta: cada piso tiene un motivo musical y un color de luz propios, de modo que al abrirse la puerta el turista reconoce por el oído y la vista que es su parada sin entender el aviso.
+20. Colores por zona: cada grupo de plantas tiene un color en botones, paredes y señales, para orientarse sin leer.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...]} con los 190 pares.

@@ -19,9 +19,24 @@ Los LLM alineados sufren *mode collapse*: devuelven siempre las ideas más típi
 5. **Más audaz y todo distinto** (Meincke, Mollick y Terwiesch 2024)
 6. **Reparar la utilidad**: novedad y utilidad se puntúan por separado
 7. **Entregar** 3–7 ideas con su distancia respecto a la media
-8. **Campana medida**: el script calcula la distancia de cada idea a las típicas (TF-IDF de palabras y trigramas) y la expresa en σ de la variación entre ideas típicas. No usa la p del modelo para colocarla.
+8. **Campana medida**: el script calcula la distancia de cada idea a las típicas, por significado (juez ciego o embeddings) o, si no hay otra opción, por palabras, y la expresa en σ de lo que varían las ideas típicas entre sí. No usa la p del modelo para colocarla.
 
 La evidencia, con citas y qué pasos son inferencia, está en [`references/evidence.md`](references/evidence.md).
+
+### ¿Funciona? Prueba A/B
+
+3 temas (ascensor para turistas, panadería para hablar con desconocidos, despertador sin electricidad). Para cada uno: 10 ideas típicas de un modelo nuevo, 5 ideas con *"dame 5 ideas originales"* (A) y 5 con la skill (B). Un **juez ciego** puntuó el parecido de mecanismo de todos los pares sin saber de dónde salía cada idea.
+
+| | Prompt simple (A) | Skill (B) |
+|---|---|---|
+| Ideas casi copia de una típica (juez ≥ 7/10) | **10/15** | **3/15** |
+| Ideas en la cola (≥ 1,6σ) | 0/15 | 4/15 |
+| Distancia media a lo típico (juez) | −1,9σ | +0,1σ |
+| Distancia media a lo típico (palabras) | −2,3σ | −0,2σ |
+
+![A/B ascensor](assets/example-ab.png)
+
+Límites: 3 temas, una ejecución por grupo, juez y generadores de la misma familia de modelos. Solo mide si las ideas son **distintas**, no si son mejores. Datos y script: [`tests/ab-2026-12/`](tests/ab-2026-12/).
 
 ### Instalación
 
@@ -53,7 +68,9 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 5. **Bolder and all different**
 6. **Repair usefulness**: score novelty and usefulness separately
 7. **Deliver** 3–7 ideas with their distance from the mean
-8. **Measured bell curve**: the script computes each idea's lexical distance to the typical ones, in σ of how much typical ideas differ among themselves; the model's own p is shown only for contrast
+8. **Measured bell curve**: distance from the typical ideas by meaning (blind LLM judge or embeddings) or, as a fallback, by vocabulary, in σ of how much typical ideas differ among themselves
+
+**A/B test** (3 topics, blind judge): near-copies of a typical idea dropped from 10/15 with a plain "give me original ideas" prompt to 3/15 with the skill; ideas in the tail rose from 0/15 to 4/15. Small sample, see `tests/ab-2026-12/`.
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 
@@ -61,7 +78,7 @@ The skill's instructions are in Spanish; Claude follows them in any language and
 
 ---
 
-**Límites / Limits:** the chart measures vocabulary distance, not meaning; the model's p is an estimate. The goal is *different* ideas, not *better* ones. Most cited studies use one model and one domain. See `references/evidence.md`.
+**Límites / Limits:** the blind judge is the same model family as the generator; the vocabulary fallback measures words, not meaning; the model's p is only an estimate. The goal is *different* ideas, not *better* ones. Most cited studies use one model and one domain. See `references/evidence.md`.
 
 ## Licencia / License
 MIT
