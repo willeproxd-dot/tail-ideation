@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: celebrar el fin de exámenes con la clase sin gastar dinero.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Funeral de los apuntes: ceremonia humorística donde se "entierran" o queman los apuntes y se leen elogios fúnebres a las asignaturas.
+- Olimpiadas de estudiante: pruebas absurdas como lanzamiento de bolígrafo, carrera de sillas giratorias y maratón de rellenar excels.
+- Intercambio de caos: cada uno trae un objeto inútil que tiene en casa y se sortea para que otro se lo lleve con una historia inventada.
+- Cápsula del tiempo de exámenes: se escriben cartas a la clase del futuro con predicciones sobre notas y se guardan para abrirlas en junio.
+- Máquina de Rube Goldberg del adiós: la clase construye con material reciclado y de papelera una reacción en cadena en la que cada eslabón es de un alumno y el último acciona un cartel de fin de exámenes.
+- Juicio a la asignatura: se sienta en el banquillo a la materia más odiada, con fiscal, defensa y jurado de la clase, y la sentencia se dicta en forma de castigo simbólico y gratuito.
+- Amanecer sin pantallas: la clase sube a un mirador de Barcelona antes del alba, deja los móviles apagados en una caja común y desayuna en silencio hasta que sale el sol.
+- Gymkana inversa: los organizadores esconden pistas por el campus y el resto debe encontrar un tesoro hecho de memes impresos.
+- Radioteatro a ciegas: cada alumno graba con el móvil una escena de un audiodrama oyendo solo los últimos diez segundos de la anterior, y al unirlas se escucha la historia absurda en grupo.
+- Banco de favores: cada alumno ofrece una habilidad (cortar el pelo, explicar derivadas, arreglar un portátil) y se reparte en una subasta donde se puja con promesas de otros favores, no con dinero.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: una biblioteca municipal a la que quieran ir los adolescentes.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Biblioteca viva de personas: en lugar de libros, los adolescentes "piden prestada" a una persona real, como un tatuador, una piloto o un refugiado, para charlar media hora
+- Estantería migratoria: un carro de libros elegidos por adolescentes que cambia de parada cada semana (paradas de autobús, pistas deportivas, vestuarios) y vuelve con las anotaciones de quienes lo han leído, para que la biblioteca esté donde ellos ya están
+- Banco de tiempo de la lonja: una subasta semanal donde los jóvenes pagan con horas, no con dinero, lo que saben hacer (arreglar bicis, peinar, explicar integrales) y la biblioteca lleva el registro de lo que debe y se le debe a cada uno
+- Libros con los márgenes abiertos: ejemplares "de lectura sucia" donde se invita a subrayar, dibujar y discutir en los márgenes, de modo que cada copia acumula las notas de generaciones de adolescentes y prestarla incluye leer a los anteriores
+- Noches de silent disco y lectura: sesiones nocturnas con auriculares donde cada uno escucha su música o audiolibro y lee en comunidad sin molestar
+- Librería de segunda mano gestionada por jóvenes: un mercadillo interno donde los adolescentes venden, intercambian y fijan precios de libros, discos y cómics
+- Taller de reparación y customización: un espacio donde arreglar el móvil, customizar zapatillas o ropa y aprender a reparar cosas con tutores voluntarios
+- Siesta con audiolibro: una sala a media luz con colchonetas donde los adolescentes con sueño atrasado duermen veinte minutos arrullados por un audiolibro y, al despertar, el bibliotecario de guardia les presta la continuación
+- Pleno de bolsillo: los adolescentes investigan un problema real del barrio (horarios del bus, bancos, ruido), lo defienden ante concejales de verdad en un pleno simulado dentro de la biblioteca y el ayuntamiento debe responderles por escrito
+- Escape room literario: salas temáticas donde hay que resolver enigmas basados en novelas para salir, con pistas escondidas entre las estanterías
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

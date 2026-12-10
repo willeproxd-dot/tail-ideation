@@ -1,6 +1,6 @@
 ---
 name: tail-ideation
-description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures (by meaning, with a blind judge or embeddings) how far each idea is from the typical ones; A/B-tested against a plain prompt. Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
+description: Generate concepts that are different from the typical "average" ideas any LLM would give (anti mode-collapse), not necessarily better, with a procedure inspired by research (Verbalized Sampling, serial order effect, constraints, domain transfer) and a bell-curve chart that measures (by meaning, with a blind judge or embeddings) how far each idea is from the typical ones; A/B-tested on 8 topics against a plain prompt (fewer near-copies of typical ideas, at a modest usefulness cost). Use for original, non-obvious, out-of-the-box ideas, concepts, names or brainstorming, or when ideas feel generic or AI-like. También en castellano: ideas distintas, originales, fuera de la caja, que no sean lo de siempre.
 ---
 
 # Tail Ideation: conceptos desde las colas de la distribución
@@ -65,6 +65,11 @@ Puntúa cada idea por separado: **Novedad (1–5)** y **Utilidad/viabilidad (1�
 - Novedad alta + utilidad baja → intenta **reparar** la viabilidad conservando lo raro.
 - Si al repararla se parece a una idea del paso 2 → descártala.
 - Descarta lo que sea solo absurdo.
+- **Equilibrio en la entrega:** al menos 2 de las ideas finales deben tener Utilidad ≥ 4.
+  La prueba A/B mostró que la skill da ideas más distintas pero algo menos útiles
+  (3,2 → 2,9 sobre 5); esta regla intenta compensarlo (aún sin probar).
+- Si el usuario prefiere, ajusta el dial: **"más raras"** (umbral p < 0,05, sin mínimo de
+  utilidad) o **"más útiles"** (3 ideas con Utilidad ≥ 4).
 
 ### 7. Entrega
 Presenta 3–7 ideas finales, ordenadas por novedad × utilidad. Para cada una:
@@ -111,7 +116,10 @@ Sin forma de ejecutar código, no dibujes la campana: da solo la p y di que es u
 
 ## Límites honestos
 - Las probabilidades verbalizadas son estimaciones del modelo, no medidas reales; por eso la campana usa una medida externa.
-- Prueba A/B (dic. 2026, 3 temas, juez ciego): con la skill, 3/15 ideas eran casi copia de una típica frente a 10/15 con "dame ideas originales"; 4/15 llegaron a la cola frente a 0/15. Muestra pequeña, una sola ejecución y juez de la misma familia de modelos: ver `tests/ab-2026-12/`.
+- Prueba A/B (dic. 2026; 8 temas, 40 ideas por grupo, 2 jueces ciegos de modelos distintos):
+  casi copias de una idea típica 14/40 → 3/40 (p = 0,001) y 7 de 8 temas mejor; a cambio,
+  la utilidad media baja de 3,2 a 2,9 sobre 5 (p = 0,04). Ver `tests/ab-2026-12/`.
+- Los jueces y los generadores son modelos de la misma empresa; no hay juez humano.
 - La mayoría de estudios usan un modelo y un dominio y miden con embeddings o jueces IA.
 - Pasos 1, 2, 5-reparación y la combinación concreta de palancas son inferencias a partir de
   la evidencia, no un método probado en bloque.

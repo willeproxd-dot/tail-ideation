@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: una panadería que haga que la gente hable con desconocidos.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Mesa del Masa Madre: Una mesa larga y comunal donde se amasa una sola masa entre todos los que pasan, y cada persona que la trabaja deja su nombre en la hogaza final.
+- Trueque de Sabores: Traes un pan o un dulce casero, lo cambias por el de otro cliente en el mostrador y ambos votáis cuál repetiríais.
+- Madre compartida: una masa madre común en frascos numerados, y para llevarte un trozo tienes que conocer a la persona que se llevó el anterior y apuntar en un cuaderno quién es tu "padre" de masa.
+- Cola de la Fournée: Cuando sale la hornada de cada hora suena una campana y los primeros cinco en la fila se reparten un pan caliente que hay que partir entre ellos.
+- Hornada por quórum: el horno solo enciende la hornada especial cuando hay doce personas apuntadas en la pizarra, así que los clientes esperan juntos y se animan entre ellos a traer a más gente.
+- Pan de Pareja: Cada hogaza se vende partida en dos mitades y solo se hornea el lote del día completo cuando dos desconocidos se encuentran y juntan sus mitades.
+- Pan pista: cada hogaza lleva un ingrediente secreto y a cada cliente le dan una pista distinta, de modo que solo se adivina juntando las pistas con otros compradores, y quien acierta se lleva un bollo.
+- Primer corte: el pan se vende sin cortar y la tradición manda regalar la primera rebanada al siguiente desconocido de la cola, que a cambio deja una frase escrita en la pared de la tienda.
+- Media hogaza: se venden mitades de hogaza con el borde cortado a mano en un patrón único, y el pan sale más barato si encuentras a quien lleva la otra mitad que encaja con la tuya.
+- Pregunta al Panadero: Cada mañana hay una barra con una pregunta absurda en la pizarra, y quien la responda en voz alta a otro cliente se lleva un panecillo gratis.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

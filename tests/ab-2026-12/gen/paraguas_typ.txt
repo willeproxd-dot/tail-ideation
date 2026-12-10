@@ -1,0 +1,10 @@
+AeroBrella: paraguas con estructura aerodinámica y orificios de ventilación que dejan pasar el viento sin darse la vuelta.
+FlexiRib: varillas de fibra de carbono ultraflexibles que se doblan con las ráfagas y recuperan la forma al instante.
+Paraguas Doble Capa: dosel con doble capa ventilada que libera la presión del aire en las rachas fuertes.
+SmartWind: paraguas con sensores que detectan el viento y ajustan automáticamente la tensión del dosel.
+Paraguas Invertido: diseño que se cierra hacia fuera para que, si el viento lo da la vuelta, no se rompa ni se moje el usuario.
+ArcoStorm: paraguas de cúpula baja y reforzada con forma de arco que reduce la superficie expuesta al viento.
+Paraguas Plegable Hexagonal: estructura de seis varillas con juntas reforzadas para repartir mejor la fuerza del viento.
+WindGuard: paraguas con anclaje al cinturón o mochila que lo estabiliza y evita que se escape de la mano.
+Paraguas Sin Varillas: dosel inflable ligero que se mantiene firme con aire a presión en vez de metal.
+UrbanShield: paraguas urbano con app que avisa de ráfagas y recomienda cuándo cerrarlo o cambiar de ruta.

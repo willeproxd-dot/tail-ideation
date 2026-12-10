@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: un ascensor para turistas que no hablan el idioma.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Mimo de socorro: si se queda parado, una cámara y un panel de caritas y gestos dejan al turista señalar qué le pasa mientras un operador remoto le contesta con pictogramas animados, sin necesitar un idioma común.
+- Ascensor Espejo: el espejo se convierte en pantalla con realidad aumentada que superpone, sobre tu reflejo, pictogramas y la traducción de los botones a tu idioma detectado por el móvil.
+- Voz Compartida: un altavoz direccional anuncia las paradas en el idioma de cada pasajero, solo para quien lo necesita, sin molestar al resto.
+- Mapa Vertical: una pared de luz muestra el edificio como un corte transversal animado con tu posición y los puntos de interés de cada planta.
+- Melodía por planta: cada piso tiene un motivo musical y un color de luz propios, de modo que al abrirse la puerta el turista reconoce por el oído y la vista que es su parada sin entender el aviso.
+- Botonera de maqueta: una réplica táctil en relieve del edificio, con sus plantas apiladas, en la que se pulsa la habitación o sala que se quiere, sin leer ningún número ni idioma.
+- Rayuela de suelo: casillas dibujadas en el suelo de la cabina, una por planta, y se elige saltando o apoyando el pie en la casilla, un gesto casi universal que hasta un niño entiende.
+- Botones Táctiles Universales: cada botón incorpora un icono en relieve y un símbolo del lugar al que lleva (museo, playa, restaurante) para elegir piso sin leer ni una palabra.
+- Llave que manda: se apoya la tarjeta de la habitación, la entrada del museo o el billete, como en un torno de metro, y el ascensor deduce la planta y va solo.
+- Pasaporte de Ascensor: al entrar, escaneas un código QR y el ascensor memoriza tu idioma y tu destino habitual, de modo que en viajes futuros te saluda y te lleva sin tocar nada.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

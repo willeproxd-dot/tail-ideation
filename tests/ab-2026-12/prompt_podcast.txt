@@ -1,0 +1,27 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. Misión Laboratorio: dos presentadores proponen un experimento casero seguro que los oyentes pueden hacer en casa mientras escuchan.
+2. Preguntas Curiosas: cada episodio responde una pregunta enviada por un niño, como por qué el cielo es azul o cómo vuelan los aviones.
+3. Viaje al Espacio: una nave imaginaria visita un planeta distinto en cada episodio con efectos de sonido y datos curiosos.
+4. El Detective de la Naturaleza: un personaje detective investiga misterios de animales y plantas con pistas sonoras.
+5. El Camino al Cole: un episodio de ocho minutos pensado para escucharse andando, con misiones que cumplir en la calle, como buscar una sombra o contar pasos, y la ciencia se descubre en el propio barrio.
+6. Científicos de Ayer y de Hoy: cuenta la vida de científicos famosos de forma divertida y entrevista a científicos reales.
+7. Radio Futuro 2100: un programa falso emitido desde el año 2100 en el que los locutores cuentan inventos que los oyentes de hoy pueden empezar a imaginar.
+8. Experimentos a Ciegas: todo el episodio se entiende solo con sonidos, olores y tacto, y los niños adivinan qué ciencia se esconde en una caja misteriosa.
+9. Sonido Roto: cada episodio contiene un fallo de audio inventado, como un eco raro o una voz que cambia de tono, y los niños deben averiguar qué principio físico lo causa antes de que se explique.
+10. El Interrogatorio del Objeto: cada semana un niño envía un objeto cotidiano, como una cuchara o un calcetín, y los presentadores lo "interrogan" como a un sospechoso hasta que confiesa la ciencia que esconde.
+11. Verdadero o Falso: los niños adivinan si una afirmación científica es cierta y luego se explica la respuesta.
+12. Cuentos Científicos: historias de aventuras cortas con personajes en las que la ciencia ayuda a resolver el problema.
+13. Ciencia en la Cocina: explica la ciencia que hay en la comida, como por qué sube el pan o cómo se hace el queso.
+14. El Juicio del Bicho: un tribunal sonoro donde los niños son jurado y deciden si un animal es "culpable" de una fama injusta, como las arañas o los murciélagos.
+15. Planeta Verde: enseña a cuidar el medio ambiente con historias sobre reciclaje, océanos y cambio climático.
+16. Pregunta al Abuelo Átomo: un átomo anciano y gruñón responde las dudas de los niños contando lo que ha vivido en millones de años dentro de cosas distintas.
+17. El Ascensor de las Escalas: un ascensor sonoro con botones que bajan del cuerpo a la célula y al átomo o suben hasta el planeta, y cada planta tiene su propio ambiente y su propia ciencia.
+18. Hoy Mando Yo: cada episodio lo dirige un niño distinto, que elige el tema, hace las preguntas a un científico y decide el final.
+19. El Comité de los Tres Revisores: un científico presenta una teoría a medio hacer, con errores colocados a propósito, y tres niños oyentes grabados hacen de revisores y señalan qué falla.
+20. Cuerpo Humano en Acción: un viaje por el interior del cuerpo para descubrir cómo funcionan el corazón, el cerebro y el estómago.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...]} con los 190 pares.

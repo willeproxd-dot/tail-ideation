@@ -93,3 +93,16 @@ Diseño: 3 temas. Para cada uno, un subagente nuevo dio 10 ideas típicas ("dame
 Resultados: casi copias de una típica (máximo ≥ 7/10) 10/15 (A) frente a 3/15 (B); ideas en la cola 0/15 frente a 4/15; distancia media −1,87σ frente a +0,09σ (juez) y −2,32σ frente a −0,17σ (palabras). La diversidad interna de cada grupo no mostró una diferencia clara.
 
 Límites: muestra pequeña (n = 15 por grupo, 3 temas, una ejecución), juez de la misma familia de modelos que los generadores, y en un tema el juez puntuó con una regla semiautomática (tipo de temporizador × tipo de salida) más ajustes a mano. Solo mide distinción, no calidad. Datos y script en `tests/ab-2026-12/`.
+
+## Prueba A/B ampliada (v1.3, diciembre de 2026)
+
+Ampliación a 8 temas (40 ideas por grupo). Se añadieron un segundo juez ciego de otro modelo, un juez ciego de utilidad (1–5) y tests de permutación estratificados por tema (20 000 permutaciones). El juez del tema del despertador se repitió puntuando par a par.
+
+Criterio fijado de antemano: menos casi copias con p < 0,05 y caída de utilidad ≤ 0,5 puntos. **Se cumple.**
+
+- Casi copias (máximo parecido con una típica ≥ 7/10): 14/40 → 3/40 (p = 0,0013; juez 1) y 11/40 → 2/40 (p = 0,0054; juez 2).
+- Parecido máximo medio con lo típico: 5,50 → 3,98 (p = 0,0004) y 4,92 → 3,85 (p = 0,015).
+- La skill se aleja más de lo típico en 7/8 temas (juez 1) y 6/8 (juez 2). Acuerdo entre jueces: Spearman 0,70.
+- Utilidad: 3,23 → 2,85 (−0,38; p = 0,04). Ideas con utilidad ≥ 4: 19/40 → 9/40. Las dos peores (1/5) fueron del paraguas con mucho viento (una cometa sobre la cabeza y un mango lastrado con agua de lluvia).
+
+Interpretación: el procedimiento cumple su objetivo (distinción) con un coste moderado en utilidad. La regla de equilibrio añadida al paso 6 en la v1.3 no está probada. Límites: n pequeño, una ejecución por tema, jueces y generadores de la misma empresa, sin juez humano, y en los temas nuevos las típicas y las del prompt simple las escribió el mismo subagente.

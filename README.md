@@ -25,18 +25,26 @@ La evidencia, con citas y qué pasos son inferencia, está en [`references/evide
 
 ### ¿Funciona? Prueba A/B
 
-3 temas (ascensor para turistas, panadería para hablar con desconocidos, despertador sin electricidad). Para cada uno: 10 ideas típicas de un modelo nuevo, 5 ideas con *"dame 5 ideas originales"* (A) y 5 con la skill (B). Un **juez ciego** puntuó el parecido de mecanismo de todos los pares sin saber de dónde salía cada idea.
+**8 temas** (ascensor para turistas, panadería para hablar con desconocidos, despertador sin electricidad, biblioteca para adolescentes, fin de exámenes sin dinero, paraguas para viento, compartir herramientas entre vecinos, podcast de ciencia para niños). En cada uno: 10 ideas típicas de un modelo nuevo, 5 con *"dame 5 ideas originales"* (A) y 5 con la skill (B). **Dos jueces ciegos** de modelos distintos puntuaron el parecido de mecanismo de todos los pares sin saber el origen de cada idea, y un tercero puntuó la **utilidad**.
 
-| | Prompt simple (A) | Skill (B) |
-|---|---|---|
-| Ideas casi copia de una típica (juez ≥ 7/10) | **10/15** | **3/15** |
-| Ideas en la cola (≥ 1,6σ) | 0/15 | 4/15 |
-| Distancia media a lo típico (juez) | −1,9σ | +0,1σ |
-| Distancia media a lo típico (palabras) | −2,3σ | −0,2σ |
+Criterio fijado antes de mirar los datos: menos casi copias con p < 0,05 **y** que la utilidad no baje más de 0,5 puntos.
+
+| | Prompt simple (A) | Skill (B) | p (permutación) |
+|---|---|---|---|
+| Casi copias de una típica (juez 1) | 14/40 | **3/40** | 0,001 |
+| Casi copias de una típica (juez 2) | 11/40 | **2/40** | 0,005 |
+| Ideas en la cola (juez 1 / juez 2) | 2/40 · 3/40 | **7/40 · 9/40** | — |
+| Temas en que la skill se aleja más de lo típico | — | **7/8 · 6/8** | — |
+| Utilidad media (1–5) | **3,23** | 2,85 | 0,04 |
+| Ideas muy útiles (≥ 4) | **19/40** | 9/40 | — |
+
+Acuerdo entre los dos jueces: Spearman 0,70.
+
+**Conclusión:** la skill da ideas claramente **más distintas**. El precio es real: son algo **menos útiles** (−0,38 puntos, dentro del margen fijado, pero significativo). Desde la v1.3, el paso 6 pide que al menos 2 ideas finales tengan utilidad ≥ 4; esa regla aún no está probada.
 
 ![A/B ascensor](assets/example-ab.png)
 
-Límites: 3 temas, una ejecución por grupo, juez y generadores de la misma familia de modelos. Solo mide si las ideas son **distintas**, no si son mejores. Datos y script: [`tests/ab-2026-12/`](tests/ab-2026-12/).
+**Límites:** 40 ideas por grupo y una ejecución por tema; los jueces y los generadores son modelos de la misma empresa y no hay juez humano. En los temas nuevos, un mismo subagente escribió las típicas y las del prompt simple, lo que puede hacer que A evite las típicas y favorezca a A. Solo se mide distinción y utilidad, no calidad global. Datos, prompts, respuestas de los jueces y script: [`tests/ab-2026-12/`](tests/ab-2026-12/) (`python tests/ab-2026-12/stats.py`).
 
 ### Instalación
 
@@ -70,7 +78,7 @@ Aligned LLMs suffer from *mode collapse*: they return the most typical ideas, an
 7. **Deliver** 3–7 ideas with their distance from the mean
 8. **Measured bell curve**: distance from the typical ideas by meaning (blind LLM judge or embeddings) or, as a fallback, by vocabulary, in σ of how much typical ideas differ among themselves
 
-**A/B test** (3 topics, blind judge): near-copies of a typical idea dropped from 10/15 with a plain "give me original ideas" prompt to 3/15 with the skill; ideas in the tail rose from 0/15 to 4/15. Small sample, see `tests/ab-2026-12/`.
+**A/B test** (8 topics, 40 ideas per arm, two blind judges from different models, permutation tests): near-copies of a typical idea dropped from 14/40 to 3/40 (p = 0.001) and from 11/40 to 2/40 with the second judge (p = 0.005). Trade-off: mean usefulness fell from 3.23 to 2.85 out of 5 (p = 0.04). Judges and generators are from the same model family; no human judge. Data in `tests/ab-2026-12/`.
 
 The skill's instructions are in Spanish; Claude follows them in any language and answers in yours.
 

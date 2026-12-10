@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: un paraguas para ciudades con mucho viento.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Capa Mochila: dosel semirrígido que se despliega desde la mochila sobre los hombros, manos libres y anclado al cuerpo.
+- Bandada: techo hecho de cinco discos pequeños unidos por imanes que, si una ráfaga arranca uno, se recolocan solos sin que el resto se deforme.
+- Paraguas de Cuerda: dosel tensado con cables como una carpa de circo que se sujeta a un casco ligero en lugar de al mango.
+- Escota: dosel de tela de vela con dos cabos que el usuario tensa o suelta según la racha, como quien trimar una vela, para orientarlo sin oponer resistencia.
+- Paraguas Veleta: dosel que gira libre sobre el mango y se orienta solo contra el viento, como una veleta, para no ofrecer resistencia.
+- Paraguas Alas de Libélula: cuatro paneles independientes unidos por bisagras elásticas que se abren como alas y dejan pasar el aire entre ellos.
+- Cometa Cenital: dosel tipo cometa de tracción atado a una cuerda corta sobre la cabeza que se deja volar, de modo que el viento lo sostiene en lugar de arrancarlo.
+- Cortavientos de Farola: mamparas plegables que cuelgan de farolas y semáforos y se despliegan en esquinas ventosas para crear un refugio compartido en el que se camina sin paraguas propio.
+- Paraguas Malla Fluida: tejido con microperforaciones que deja pasar el viento pero retiene las gotas gracias a un acabado hidrófobo.
+- Lastre de Lluvia: el propio dosel conduce el agua al mango hueco, que se llena y gana peso con la tormenta, igual que el lastre de un barco.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: un podcast de ciencia para niños (concepto y formato).
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- El Camino al Cole: un episodio de ocho minutos pensado para escucharse andando, con misiones que cumplir en la calle, como buscar una sombra o contar pasos, y la ciencia se descubre en el propio barrio.
+- El Comité de los Tres Revisores: un científico presenta una teoría a medio hacer, con errores colocados a propósito, y tres niños oyentes grabados hacen de revisores y señalan qué falla.
+- El Interrogatorio del Objeto: cada semana un niño envía un objeto cotidiano, como una cuchara o un calcetín, y los presentadores lo "interrogan" como a un sospechoso hasta que confiesa la ciencia que esconde.
+- Radio Futuro 2100: un programa falso emitido desde el año 2100 en el que los locutores cuentan inventos que los oyentes de hoy pueden empezar a imaginar.
+- Experimentos a Ciegas: todo el episodio se entiende solo con sonidos, olores y tacto, y los niños adivinan qué ciencia se esconde en una caja misteriosa.
+- El Juicio del Bicho: un tribunal sonoro donde los niños son jurado y deciden si un animal es "culpable" de una fama injusta, como las arañas o los murciélagos.
+- El Ascensor de las Escalas: un ascensor sonoro con botones que bajan del cuerpo a la célula y al átomo o suben hasta el planeta, y cada planta tiene su propio ambiente y su propia ciencia.
+- Pregunta al Abuelo Átomo: un átomo anciano y gruñón responde las dudas de los niños contando lo que ha vivido en millones de años dentro de cosas distintas.
+- Sonido Roto: cada episodio contiene un fallo de audio inventado, como un eco raro o una voz que cambia de tono, y los niños deben averiguar qué principio físico lo causa antes de que se explique.
+- Hoy Mando Yo: cada episodio lo dirige un niño distinto, que elige el tema, hace las preguntas a un científico y decide el final.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

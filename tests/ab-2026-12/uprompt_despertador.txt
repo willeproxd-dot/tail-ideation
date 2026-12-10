@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: un despertador que funcione sin electricidad.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Espejo solar: un espejo orientado para que el primer rayo del amanecer te dé en la cara y, a la vez, caliente una lámina bimetálica que abre una trampilla con piedras sonoras.
+- Turno de tuberías: un grupo de vecinos se reparte las mañanas y cada uno golpea con una llave la tubería compartida para despertar al siguiente, que a su vez golpea para el que sigue.
+- Vejiga calibrada: bebes un volumen de agua medido antes de acostarte, de modo que tu propio cuerpo te despierta a la hora prevista.
+- Lupa del alba: una lupa fija en la ventana concentra el primer sol sobre un hilo que sostiene un peso, y al quemarse el hilo cae sobre un cencerro, así que suena con el amanecer de cada estación.
+- Despertador de hielo: un bloque de hielo sujeta un resorte tensado y, al derretirse a la hora prevista, lo libera y hace sonar un cascabel.
+- Pájaro de arena: un reloj de arena gigante cuyo peso, al vaciarse una cámara, desequilibra una balanza que activa un silbato de aire.
+- Vela con hilo y moneda: una vela marcada con la hora quema un hilo que sostiene una bolsa de monedas, que cae sobre un plato metálico y suena.
+- Reloj de agua con flotador: un recipiente que gotea a ritmo constante hasta que el flotador sube y suelta un martillo contra una campana.
+- Levadura madre: una masa de levadura en un frasco con tapa móvil sube durante la noche y, al llegar a cierta altura, empuja una palanca que suelta un puñado de cucharas sobre una bandeja metálica.
+- Cubito con cascabel: un bloque de hielo con un cascabel congelado dentro se derrite sobre un colador y, al soltarse, el cascabel cae sobre una lata.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

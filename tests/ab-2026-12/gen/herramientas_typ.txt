@@ -1,0 +1,10 @@
+Biblioteca de herramientas del edificio: un trastero común con taladros, escaleras y llaves catalogadas, que los vecinos reservan y devuelven.
+App de préstamo entre vecinos: una aplicación donde cada uno publica lo que tiene y pide prestado lo que necesita, con valoraciones.
+Taller comunitario mensual: una jornada en el garaje donde los vecinos reparan juntos y se enseñan a usar las herramientas.
+Banco de tiempo de bricolaje: los vecinos intercambian horas de ayuda y herramientas en lugar de dinero.
+Armario con taquilla inteligente: una taquilla con código en el portal donde se deja y recoge material sin coincidir.
+Mapa de herramientas del edificio: un listado por puertas que indica quién tiene qué y cuándo está disponible.
+Compra colectiva de herramientas caras: los vecinos se reparten el coste de una hormigonera o una lijadora y la comparten.
+Grupo de WhatsApp de préstamos: un chat del edificio para pedir y ofrecer herramientas de forma rápida.
+Carrito rodante de mantenimiento: un carrito equipado que circula por las plantas según un calendario de reservas.
+Fianza solidaria con puntos: un sistema de puntos por prestar y devolver a tiempo que da prioridad en futuros préstamos.

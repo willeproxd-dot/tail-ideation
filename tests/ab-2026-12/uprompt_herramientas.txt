@@ -1,0 +1,16 @@
+Eres un evaluador práctico. Tema: que los vecinos de un edificio compartan herramientas.
+Puntúa cada idea de 1 a 5 en UTILIDAD: ¿se podría llevar a cabo con medios razonables y serviría de verdad para el objetivo?
+1 = absurda o inviable · 3 = viable con pegas · 5 = viable y muy útil. No premies ni castigues la originalidad: solo utilidad.
+
+- Legado de mudanza: cuando un vecino se va, sus herramientas pasan al fondo común en una despedida ritual donde cada una se entrega a quien más la va a usar.
+- Etiquetas con historia: cada herramienta lleva un código QR con su historial de dueños, arreglos y proyectos en los que participó.
+- Trueque de habilidades: se presta la herramienta junto con el vecino que sabe manejarla, como pareja inseparable.
+- Devolver con obra hecha: quien pide prestado un taladro lo devuelve con un pequeño trabajo hecho con él en casa del dueño, como colgar un cuadro o montar una balda.
+- Banderas de señales: un pañuelo de color en el pomo de cada piso indica qué herramienta se ofrece o se necesita, igual que las banderas de un barco, sin apps ni chats.
+- Relevo de puerta en puerta: una sola herramienta viaja por una cadena fija de vecinos como el testigo de una carrera, y quien termina la cuelga del pomo del siguiente de la lista.
+- Cápsula de reparaciones: una caja sellada por planta con kit básico que se repone entre todos con un pequeño aporte.
+- Herramienta del mes: cada mes un vecino expone en el portal su herramienta más rara y enseña a usarla al resto.
+- Mercadillo de averías: un sábado al mes los vecinos traen objetos rotos y se reparan en público con las herramientas compartidas.
+- Jubilación del taladro: cada herramienta lleva un contador de usos y, al llegar a su cifra, el edificio hace una colecta y una pequeña fiesta para despedirla y comprar su relevo.
+
+Responde SOLO con JSON: {"<nombre exacto de la idea>": puntuación, ...} con las 10 ideas.

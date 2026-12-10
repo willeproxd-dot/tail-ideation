@@ -1,0 +1,27 @@
+Eres un evaluador. Abajo hay 20 ideas numeradas sobre el mismo tema.
+Para CADA par de ideas (i < j), puntúa de 0 a 10 cuánto se parecen en su MECANISMO CENTRAL
+(cómo funcionan), no en las palabras ni en el tema común:
+0 = mecanismos sin nada en común · 5 = comparten la mitad del mecanismo · 10 = la misma idea.
+
+1. App de préstamo entre vecinos: una aplicación donde cada uno publica lo que tiene y pide prestado lo que necesita, con valoraciones.
+2. Biblioteca de herramientas del edificio: un trastero común con taladros, escaleras y llaves catalogadas, que los vecinos reservan y devuelven.
+3. Banco de tiempo de bricolaje: los vecinos intercambian horas de ayuda y herramientas en lugar de dinero.
+4. Taller comunitario mensual: una jornada en el garaje donde los vecinos reparan juntos y se enseñan a usar las herramientas.
+5. Legado de mudanza: cuando un vecino se va, sus herramientas pasan al fondo común en una despedida ritual donde cada una se entrega a quien más la va a usar.
+6. Armario con taquilla inteligente: una taquilla con código en el portal donde se deja y recoge material sin coincidir.
+7. Etiquetas con historia: cada herramienta lleva un código QR con su historial de dueños, arreglos y proyectos en los que participó.
+8. Cápsula de reparaciones: una caja sellada por planta con kit básico que se repone entre todos con un pequeño aporte.
+9. Jubilación del taladro: cada herramienta lleva un contador de usos y, al llegar a su cifra, el edificio hace una colecta y una pequeña fiesta para despedirla y comprar su relevo.
+10. Banderas de señales: un pañuelo de color en el pomo de cada piso indica qué herramienta se ofrece o se necesita, igual que las banderas de un barco, sin apps ni chats.
+11. Carrito rodante de mantenimiento: un carrito equipado que circula por las plantas según un calendario de reservas.
+12. Fianza solidaria con puntos: un sistema de puntos por prestar y devolver a tiempo que da prioridad en futuros préstamos.
+13. Compra colectiva de herramientas caras: los vecinos se reparten el coste de una hormigonera o una lijadora y la comparten.
+14. Trueque de habilidades: se presta la herramienta junto con el vecino que sabe manejarla, como pareja inseparable.
+15. Grupo de WhatsApp de préstamos: un chat del edificio para pedir y ofrecer herramientas de forma rápida.
+16. Herramienta del mes: cada mes un vecino expone en el portal su herramienta más rara y enseña a usarla al resto.
+17. Relevo de puerta en puerta: una sola herramienta viaja por una cadena fija de vecinos como el testigo de una carrera, y quien termina la cuelga del pomo del siguiente de la lista.
+18. Mercadillo de averías: un sábado al mes los vecinos traen objetos rotos y se reparan en público con las herramientas compartidas.
+19. Devolver con obra hecha: quien pide prestado un taladro lo devuelve con un pequeño trabajo hecho con él en casa del dueño, como colgar un cuadro o montar una balda.
+20. Mapa de herramientas del edificio: un listado por puertas que indica quién tiene qué y cuándo está disponible.
+
+Responde SOLO con JSON: {"pairs": [[i, j, puntuación], ...]} con los 190 pares.
